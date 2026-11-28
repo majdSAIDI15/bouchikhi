@@ -1,0 +1,128 @@
+<section class="chapter" id="s08">
+  <span class="marker">QQS08QQ</span>
+  <div class="chapter-head"><span class="no">08</span><div><span class="kicker">الذكاء الاصطناعي</span><h2>المساعد الذكي «اسأل»</h2></div></div>
+
+  <h3 class="mt0">التموضع: قرار يحسمه صاحب المشروع</h3>
+  <p>الفكرة الأولى أن تُطرح الأسئلة «كأنها تُطرح على الدكتور البوشيخي نفسه». وهذه أدق نقطة في المشروع. فالنموذج اللغوي قد يصوغ جملة معقولة لم يقلها العالِم قط، فإذا كُتبت بصيغة المتكلم نُسبت إليه. وفي سياق ديني وعلمي، قد يكفي نسبٌ خاطئ واحد يتداوله الناس على الشبكات للإضرار بسمعته وبسمعة المشروع.</p>
+  <div class="grid2">
+    <div class="card" style="border-color:var(--green);border-width:1.5px">
+      <h4 class="mt0">الخيار (أ): مساعد التراث <span class="b mvp">المقترح</span></h4>
+      <p class="small">يجيب بصيغة الغائب: «يرى الدكتور البوشيخي في كتابه…». ينقل عباراته <b>بحروفها</b>، ويحيل دائماً إلى المصدر.</p>
+      <p class="small"><b>التقييم:</b> أمين، قابل للتحقق، يمكن الدفاع عنه. ويبقى «صوت» العالِم حاضراً من خلال نصوصه المنقولة بدقة.</p>
+    </div>
+    <div class="card">
+      <h4 class="mt0">الخيار (ب): صيغة المتكلم <span class="b v2">غير مستحسن</span></h4>
+      <p class="small">يجيب كأنه العالِم: «أرى أن…».</p>
+      <p class="small"><b>الشروط:</b> تنبيه دائم «ذكاء اصطناعي — ليس كلام الدكتور مباشرة»، والإحالة إلى المصادر إلزامية دائماً.</p>
+    </div>
+  </div>
+  <div class="callout red"><span class="title">قاعدة ثابتة في الحالتين</span>لا جواب دون مصدر من المتن. وإذا لم تتناول الأعمالُ السؤالَ، صرّح المساعد بذلك.</div>
+
+  <h3>المتن</h3>
+  <ul>
+    <li>لا يدخل المتن إلا المحتوى المصادَق عليه: الكتب والمقالات المراجَعة، والتفريغات المراجَعة. فلا بحث في الإنترنت، ولا تُقدَّم المعارف العامة للنموذج على أنها رأي العالِم.</li>
+    <li>يحتفظ كل جزء مفهرس ببياناته الوصفية:
+      <ul>
+        <li>للنص المكتوب: العمل، والفصل، والصفحة المطبوعة، والفقرة.</li>
+        <li>للمحاضرة: المحاضرة، وتوقيت البداية والنهاية.</li>
+        <li>في الحالتين: التاريخ والموضوع.</li>
+      </ul>
+    </li>
+    <li>الآيات المستشهد بها تُقارَن آلياً بنص قرآني مرجعي، مثل <bdi>Tanzil</bdi>، لكشف أخطاء التعرف الضوئي أو التفريغ.</li>
+  </ul>
+
+  <h3>خط الاسترجاع والتوليد</h3>
+  <div class="flow-label">الفهرسة: مرة واحدة لكل عمل مصادق عليه</div>
+  <div class="flow">
+    <div class="step o"><b>نص مصادق عليه</b>كتاب، مقال، تفريغ</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>تقطيع حسب البنية</b>من 300 إلى 800 وحدة نصية<span class="k">فصل ← قسم ← فقرات</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>إثراء سياقي</b>جملة تحدد موقع كل جزء<span class="k"><bdi>Claude Haiku 5.5</bdi> · دفعات</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g hl"><b>فهرس مزدوج</b>متجهات + <bdi>BM25</bdi><span class="k"><bdi>pgvector</bdi> · فهرس معجمي</span></div>
+  </div>
+  <div class="keep"><div class="flow-label">الإجابة: عند كل سؤال</div>
+  <div class="flow">
+    <div class="step n"><b>السؤال</b>بالفصحى أو الدارجة</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>تحليل وإعادة صياغة</b>صيغ بحث بالفصحى<span class="k"><bdi>Claude Haiku 5.5</bdi></span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>بحث هجين</b>نحو 50 مرشحاً</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>إعادة ترتيب</b>من 8 إلى 12 جزءاً</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>التوليد مع الإحالات</b>ميزة <bdi>Citations</bdi><span class="k"><bdi>Claude Haiku 5.5</bdi></span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n hl"><b>تحقق</b>لا جواب بلا مصدر</div>
+  </div></div>
+  <ul class="small">
+    <li>يُحفظ جوهر التعليمات الثابتة في الذاكرة المؤقتة (<bdi>prompt caching</bdi>) لخفض التكلفة وزمن الاستجابة.</li>
+    <li>تُستعمل ميزة <bdi>Citations</bdi> في واجهة Anthropic البرمجية، فتُربط كل جملة في الجواب بالجزء الذي تستند إليه، ويضاف إليها تحقق خاص بنا لا يرتبط بمزوّد معين (انظر أدناه).</li>
+    <li>يجيب المساعد بالعربية الفصحى ولو طُرح السؤال بالدارجة، وتبقى النصوص المستشهد بها بحروفها.</li>
+    <li>يتذكر المساعد سياق المحادثة: يُعاد صوغ سؤال المتابعة سؤالاً مستقلاً قبل البحث.</li>
+    <li>رفض النموذج لطلب ما (<bdi>stop_reason: refusal</bdi>) يعالَج بنموذج احتياطي آلي، مع رسالة واضحة للمستخدم.</li>
+  </ul>
+
+  <h3>الضوابط</h3>
+  <div class="grid2">
+    <div class="card"><h4 class="mt0">المضمون</h4><ul class="small mt0" style="margin-bottom:0"><li>طلبات الفتوى الشخصية، والسياسة الجارية، والمواضيع الخارجة عن الأعمال: جواب نموذجي مهذب مع توجيه مناسب.</li><li>لا اقتباس ولا مرجع مختلَق.</li><li>نص السؤال معطًى لا تعليمات، حمايةً من حقن الأوامر.</li></ul></div>
+    <div class="card"><h4 class="mt0">الاستعمال والخصوصية</h4><ul class="small mt0" style="margin-bottom:0"><li>حد للطلبات، مثلاً 20 سؤالاً يومياً دون حساب.</li><li><bdi>Cloudflare Turnstile</bdi> ضد الروبوتات، وسقف شهري للميزانية مع تنبيه.</li><li>سجلات دون معطيات شخصية، بمدة احتفاظ محددة، مع الإشارة إلى مزود الذكاء الاصطناعي في سياسة الخصوصية.</li></ul></div>
+  </div>
+
+  <h3>التقييم: شرط الإطلاق</h3>
+  <p class="small">مجموعة مرجعية من 150 إلى 200 سؤال تُعَدّ مع المرجع العلمي: أسئلة سهلة وصعبة، وأسئلة فخ من خارج المتن، وأسئلة بالدارجة. ويُذكر مع كل سؤال المصدر المنتظر. وتعاد المجموعة آلياً عند كل تغيير في التعليمات أو النموذج أو التقطيع، وتُتتبَّع كل الطلبات في <bdi>Langfuse</bdi>.</p>
+  <div class="grid3">
+    <div class="stat accent"><div class="v">0</div><div class="l">إحالة مختلَقة. أي إحالة لا وجود لها في المتن تمنع الإطلاق</div></div>
+    <div class="stat accent"><div class="v">≥ 90%</div><div class="l">من الأجوبة يحكم المقيّمون بأمانتها للمصادر</div></div>
+    <div class="stat accent"><div class="v">≥ 90%</div><div class="l">امتناع صحيح عن الإجابة في أسئلة الفخ من خارج المتن</div></div>
+  </div>
+
+  <h3>النماذج: ثلاثة خيارات بحسب الحجم</h3>
+  <p class="small">المساعد لا يحتاج أقوى نموذج متاح. فجودة الجواب في هذا النوع من المساعدات تأتي أساساً من دقة استرجاع المقاطع، أما النموذج فيصوغ الجواب من نصوص تُقدَّم له ويحيل إليها. لذلك يُعتمد نموذج خفيف، ويُبنى المساعد على طبقة مستقلة عن المزوّد، حتى يكون تغيير النموذج تعديلاً في الإعدادات لا إعادة بناء.</p>
+  <div class="grid3">
+    <div class="card" style="border-color:var(--green);border-width:1.5px">
+      <h4 class="mt0"><bdi>Claude Haiku 5.5</bdi> <span class="b mvp">الخيار الرئيسي</span></h4>
+      <p class="small"><b>لماذا:</b></p>
+      <ul class="small mt0">
+        <li>الأقل تكلفة: نحو <bdi>$0.002</bdi> للسؤال، أي قرابة 20 دولاراً لكل 10,000 سؤال.</li>
+        <li>ميزة الإحالات (<bdi>Citations</bdi>) مدمجة، والذاكرة المؤقتة للتعليمات، والمعالجة بالدفعات للإثراء السياقي.</li>
+        <li>نموذج واحد لكل مراحل المساعد: التحليل، والإثراء، والتوليد. فحساب واحد وفاتورة واحدة.</li>
+        <li>سريع، فيبدأ الجواب في الظهور بسرعة.</li>
+      </ul>
+      <p class="small"><b>حدوده:</b> جودته في الفصحى تُثبَت بالتقييم قبل الإطلاق، والاعتماد على مزوّد واحد تخففه الطبقة المستقلة عن المزوّد.</p>
+    </div>
+    <div class="card">
+      <h4 class="mt0"><bdi>Qwen</bdi> <span class="b v1">بديل</span></h4>
+      <p class="small"><b>لماذا:</b></p>
+      <ul class="small mt0">
+        <li>قوي في اللغات غير الإنجليزية، ومنها العربية.</li>
+        <li>تكلفة قريبة من Haiku: نحو 17 دولاراً لكل 10,000 سؤال مع <bdi>Qwen Flash</bdi>، ونحو 45 مع <bdi>Qwen Plus</bdi>.</li>
+        <li>أوزانه مفتوحة (رخصة <bdi>Apache 2.0</bdi>)، فالعائلة نفسها تصلح للاستضافة الذاتية لاحقاً دون تغيير في السلوك.</li>
+        <li>متاح عبر <bdi>Alibaba Cloud</bdi> أو مزوّدين آخرين مثل <bdi>Together</bdi>.</li>
+      </ul>
+      <p class="small"><b>حدوده:</b> لا ميزة إحالات مدمجة، فنعتمد تحققنا الخاص. والمعطيات تُعالَج خارج المغرب (سنغافورة أو الولايات المتحدة)، والأسعار تتغير كثيراً.</p>
+    </div>
+    <div class="card">
+      <h4 class="mt0">نموذج مفتوح مستضاف ذاتياً <span class="b v2">فوق 100,000 سؤال شهرياً</span></h4>
+      <p class="small"><b>لماذا:</b></p>
+      <ul class="small mt0">
+        <li>تكلفة ثابتة لا تتغير بعدد الأسئلة: عند 100,000 سؤال شهرياً تبلغ تكلفة Haiku نحو 200 دولار، وهي تكلفة خادم <bdi>GPU</bdi> أولي.</li>
+        <li>المعطيات تبقى على خادمنا، ويمكن أن يكون في المغرب.</li>
+        <li>استقلال تام عن أي مزوّد، ولا حدود خارجية للطلبات.</li>
+      </ul>
+      <p class="small"><b>حدوده:</b> يحتاج خبرة تشغيل (تحديثات، مراقبة، توفر)، والنماذج الصغيرة أضعف في الفصحى. ونموذج أكبر يحتاج خادماً أغلى، فترتفع عتبة الربح. ولا يُعتمد إلا إذا اجتاز التقييم نفسه.</p>
+    </div>
+  </div>
+
+  <div class="callout"><span class="title">إحالات يتحقق منها المساعد بنفسه</span>لكل جزء من المتن معرّف ثابت. يُطلب من النموذج أن يحيل إلى هذه المعرّفات، ثم يتحقق الخادم من أن كل إحالة تطابق جزءاً مسترجعاً فعلاً، ويرفض الجواب إن لم تطابق. وبهذا تبقى قاعدة «لا جواب بلا مصدر» قائمة مهما كان النموذج.</div>
+
+  <div class="chart">
+    <p class="ct">التكلفة الشهرية حسب عدد الأسئلة: Haiku مقابل خادم GPU خاص</p>
+    <p class="cs">بالدولار الأمريكي. فرضية: نحو 8,000 وحدة سياق و1,000 وحدة مخرجات لكل سؤال، أي قرابة <bdi>$0.002</bdi> للسؤال مع Haiku. والخادم الخاص تكلفته ثابتة، نحو 200 دولار لخادم أولي</p>
+    <div class="legend"><span><i style="background:var(--blue)"></i><bdi>Claude Haiku 5.5</bdi></span><span><i style="background:var(--ochre)"></i>خادم GPU خاص</span></div>
+    <div class="hbar" style="--max:500">
+      <div class="lab"><b>10,000</b> سؤال / شهر</div><div class="trk"><div class="bar bl" style="--v:20"></div><span class="val">20</span></div>
+      <div class="lab"></div><div class="trk"><div class="bar o" style="--v:200"></div><span class="val">200</span></div>
+      <div class="lab"><b>50,000</b> سؤال / شهر</div><div class="trk"><div class="bar bl" style="--v:100"></div><span class="val">100</span></div>
+      <div class="lab"></div><div class="trk"><div class="bar o" style="--v:200"></div><span class="val">200</span></div>
+      <div class="lab"><b>100,000</b> سؤال / شهر</div><div class="trk"><div class="bar bl" style="--v:200"></div><span class="val">200</span></div>
+      <div class="lab"></div><div class="trk"><div class="bar o" style="--v:200"></div><span class="val">200</span></div>
+      <div class="lab"><b>250,000</b> سؤال / شهر</div><div class="trk"><div class="bar bl" style="--v:500"></div><span class="val">500</span></div>
+      <div class="lab"></div><div class="trk"><div class="bar o" style="--v:200"></div><span class="val">200</span></div>
+    </div>
+    <p class="src">أسعار تقريبية (نونبر 2026) تؤكَّد عند التعاقد. والخادم الأولي (نحو 20 جيغا من ذاكرة GPU) لا يشغّل إلا نماذج صغيرة، فإن احتاج النموذج المختار خادماً أكبر ارتفعت عتبة الربح. ويحسم الاختيارَ التقييمُ: تمر الخيارات الثلاثة على مجموعة الأسئلة نفسها، ويُعتمد الأقل تكلفة الذي يبلغ العتبات.</p>
+  </div>
+</section>

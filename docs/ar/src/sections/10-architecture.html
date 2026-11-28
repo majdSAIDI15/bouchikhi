@@ -1,0 +1,98 @@
+<section class="chapter" id="s10">
+  <span class="marker">QQS10QQ</span>
+  <div class="chapter-head"><span class="no">10</span><div><span class="kicker">كيف سنبني</span><h2>البنية التقنية</h2></div></div>
+
+  <h3 class="mt0">المخطط العام</h3>
+  <div class="layers">
+    <div class="layer tint-n">
+      <div class="lt">المستخدمون</div>
+      <div class="boxes">
+        <div class="box"><b>متصفح الهاتف والحاسوب</b><span class="k">واجهة عربية</span></div>
+        <div class="box"><b>التطبيق التقدمي</b><span class="k"><bdi>PWA</bdi> قابل للتثبيت</span></div>
+        <div class="box"><b>محركات البحث والشبكات</b><span class="k">بيانات منظمة · صور مشاركة</span></div>
+        <div class="box"><b>فريق التحرير</b><span class="k">لوحة الإدارة</span></div>
+      </div>
+    </div>
+    <div class="down"><svg><use href="#arrow-down"/></svg></div>
+    <div class="layer tint-n">
+      <div class="lt">الحافة — <bdi>Vercel</bdi> و<bdi>Cloudflare</bdi> (العرض المجاني)</div>
+      <div class="boxes">
+        <div class="box"><b>DNS</b><span class="k">Cloudflare، دون وكيل</span></div>
+        <div class="box"><b>CDN</b><span class="k">شبكة Vercel العالمية</span></div>
+        <div class="box"><b>WAF</b><span class="k">جدار حماية Vercel</span></div>
+        <div class="box"><b>Turnstile</b><span class="k">Cloudflare، مكافحة الروبوتات</span></div>
+      </div>
+    </div>
+    <div class="down"><svg><use href="#arrow-down"/></svg></div>
+    <div class="layer tint-g">
+      <div class="lt">التطبيق — <bdi>Next.js</bdi> + <bdi>TypeScript</bdi> (على <bdi>Vercel</bdi>)</div>
+      <div class="boxes">
+        <div class="box"><b>الموقع العام</b><span class="k">صفحات ثابتة ومحدَّثة تدريجياً <bdi>(SSG/ISR)</bdi></span></div>
+        <div class="box"><b>واجهات API</b><span class="k">المحتوى، الحساب، البحث</span></div>
+        <div class="box"><b>خدمة المحادثة</b><span class="k">بث الأجوبة · الاسترجاع</span></div>
+        <div class="box"><b>لوحة الإدارة</b><span class="k"><bdi>Payload CMS 3</bdi> مدمج</span></div>
+      </div>
+    </div>
+    <div class="down"><svg><use href="#arrow-down"/></svg></div>
+    <div class="layer tint-b">
+      <div class="lt">البيانات والخدمات</div>
+      <div class="boxes">
+        <div class="box"><b>PostgreSQL + pgvector</b><span class="k">المحتوى، الحسابات، المتجهات</span></div>
+        <div class="box"><b>Meilisearch</b><span class="k">البحث النصي</span></div>
+        <div class="box"><b>Cloudflare R2</b><span class="k">PDF، صوت، صور، مسوحات</span></div>
+        <div class="box"><b>Claude Haiku</b><span class="k">Anthropic · بديل: Qwen</span></div>
+        <div class="box"><b>Resend</b><span class="k">البريد</span></div>
+      </div>
+    </div>
+    <div class="down"><svg style="transform:rotate(180deg)"><use href="#arrow-down"/></svg></div>
+    <div class="layer tint-o">
+      <div class="lt">خط المعالجة — <bdi>Python</bdi> (مهام في الخلفية على خادم <bdi>VPS</bdi>): يكتب المحتوى والأجزاء والمتجهات في قاعدة البيانات</div>
+      <div class="boxes">
+        <div class="box"><b>التعرف الضوئي</b></div>
+        <div class="box"><b>التفريغ الصوتي</b></div>
+        <div class="box"><b>الهيكلة</b><span class="k">الصيغة المحورية</span></div>
+        <div class="box"><b>الإثراء السياقي</b></div>
+        <div class="box"><b>المتجهات</b></div>
+        <div class="box"><b>التقييم</b></div>
+      </div>
+    </div>
+  </div>
+
+  <h3>اختيار التقنيات</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:17%">الطبقة</th><th style="width:27%">الاختيار</th><th>السبب</th><th style="width:16%">البديل</th></tr></thead>
+    <tbody>
+      <tr><td><b>إطار الويب</b></td><td><bdi>Next.js (App Router)</bdi>، <bdi>React</bdi>، <bdi>TypeScript</bdi> صارم</td><td>عرض من الخادم وصفحات ثابتة لفهرسة محركات البحث والسرعة، وبث للمحادثة، ومنظومة ناضجة</td><td><bdi>Nuxt</bdi>، <bdi>SvelteKit</bdi>، <bdi>Astro</bdi></td></tr>
+      <tr><td><b>التنسيق والمكونات</b></td><td><bdi>Tailwind CSS v4</bdi>، <bdi>Radix UI</bdi> / <bdi>shadcn/ui</bdi>، <bdi>Motion</bdi></td><td>خصائص منطقية تخدم الاتجاه من اليمين إلى اليسار، ومكونات متاحة للجميع، ونظام تصميم مترجم إلى كود</td><td><bdi>CSS Modules</bdi></td></tr>
+      <tr><td><b>إدارة المحتوى</b></td><td><bdi>Payload CMS 3</bdi> داخل تطبيق Next.js</td><td>مفتوح المصدر، بلغة TypeScript، يعمل مع PostgreSQL، ويدعم مكونات إدارة مخصصة مثل منصة المراجعة</td><td><bdi>Strapi</bdi>، <bdi>Sanity</bdi></td></tr>
+      <tr><td><b>قاعدة البيانات</b></td><td><bdi>PostgreSQL 16+</bdi> مع <bdi>pgvector</bdi>، على Neon (مجاني دون 1 جيغا) أو Supabase</td><td>قاعدة واحدة للمحتوى والحسابات والمتجهات، وهي كافية لهذا الحجم</td><td><bdi>Qdrant</bdi> منفصل</td></tr>
+      <tr><td><b>البحث النصي</b></td><td><bdi>Meilisearch</bdi></td><td>مفتوح المصدر ومجاني، مستضاف على خادمنا. نتائج فورية، وتسامح مع الأخطاء، وتطبيع للعربية، ومرشحات</td><td><bdi>Typesense</bdi>، <bdi>OpenSearch</bdi></td></tr>
+      <tr><td><b>المتجهات وإعادة الترتيب</b></td><td><bdi>BGE-M3</bdi> و<bdi>bge-reranker-v2-m3</bdi>، مستضافان على خادمنا</td><td>مفتوحا المصدر ومجانيان مهما كثرت الأسئلة، وجودتهما جيدة بالعربية</td><td><bdi>Cohere</bdi> إذا تفوّق في المقارنة</td></tr>
+      <tr><td><b>النموذج اللغوي</b></td><td><bdi>Claude Haiku 5.5</bdi> عبر حزمة Anthropic الرسمية، خلف طبقة مستقلة عن المزوّد</td><td>أقل تكلفة، وإحالات مدمجة، وذاكرة مؤقتة للتعليمات</td><td><bdi>Qwen</bdi>، ثم نموذج مفتوح مستضاف ذاتياً فوق 100,000 سؤال شهرياً</td></tr>
+      <tr><td><b>خط المعالجة</b></td><td><bdi>Python 3.12</bdi> مع طابور مهام بسيط</td><td>منظومة التعرف الضوئي والتفريغ ومعالجة العربية، مثل <bdi>CAMeL Tools</bdi></td><td>—</td></tr>
+      <tr><td><b>الفيديو</b></td><td><bdi>lite-youtube</bdi>، ثم <bdi>Bunny Stream</bdi> أو <bdi>Mux</bdi> عند الحاجة</td><td>لا تكلفة بث في البداية</td><td>—</td></tr>
+      <tr><td><b>المراقبة</b></td><td><bdi>Sentry</bdi>، <bdi>Langfuse</bdi>، <bdi>Umami</bdi> (العروض المجانية)</td><td>الأخطاء، وتتبع الذكاء الاصطناعي، وقياس الزيارات مع احترام الخصوصية ودون ملفات تعريف الارتباط</td><td>—</td></tr>
+      <tr><td><b>الاختبارات</b></td><td><bdi>Vitest</bdi>، <bdi>Playwright</bdi>، <bdi>axe-core</bdi>، <bdi>Lighthouse CI</bdi></td><td>اختبارات الوحدات، والمسارات الكاملة، والصور المرجعية بالوضعين الفاتح والداكن، والولوج، والأداء</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <h3>نموذج البيانات</h3>
+  <div class="grid4">
+    <div class="card"><h4 class="mt0">المحتوى المكتوب</h4><p class="small"><b>العمل</b> (كتاب/مقال، حالة المعالجة) ← <b>القسم</b> ← <b>الكتلة</b> (فقرة، حاشية، آية… مع معرّف ثابت والصفحة الأصلية)</p></div>
+    <div class="card"><h4 class="mt0">المحاضرات</h4><p class="small"><b>المحاضرة</b> (الفيديو، الصوت، المدة، المكان، السلسلة) ← <b>مقطع التفريغ</b> (بداية، نهاية، نص، متحدث)</p></div>
+    <div class="card"><h4 class="mt0">التنظيم</h4><p class="small"><b>الموضوع</b>، <b>السلسلة</b>، <b>المسار</b>، <b>المصطلح</b> <span class="b v2">V2</span>، <b>المقولة المختارة</b></p></div>
+    <div class="card"><h4 class="mt0">الذكاء الاصطناعي</h4><p class="small"><b>الجزء</b> (نص، سياق، مصدر، متجه) · <b>المحادثة</b> · <b>الرسالة</b> مع إحالاتها · <b>التقييم</b></p></div>
+    <div class="card"><h4 class="mt0">المستخدم</h4><p class="small"><b>المستخدم</b> · <b>التقدم</b> · <b>العلامة</b> · <b>التظليل</b> · <b>الملاحظة</b></p></div>
+    <div class="card"><h4 class="mt0">التحرير</h4><p class="small"><b>مهمة المراجعة</b> (صفحة أو مقطع، الحالة، المراجع، المصادِق) · <b>سجل التدقيق</b></p></div>
+    <div class="card" style="grid-column: span 2"><h4 class="mt0">مبدأ أساسي</h4><p class="small">المعرّفات الثابتة للكتل والمقاطع هي التي تجعل كل شيء قابلاً للاستشهاد: الروابط الدائمة، وإحالات المساعد، والتظليل، ونتائج البحث كلها تشير إليها. ولا تتغير هذه المعرّفات عند تصحيح نص.</p></div>
+  </div>
+
+  <h3>هيكل المستودع</h3>
+<pre class="code">apps/web/          <span class="c"># Next.js + Payload: الموقع، لوحة الإدارة، API، المحادثة</span>
+pipeline/          <span class="c"># Python: التعرف الضوئي، التفريغ، الهيكلة، الفهرسة، التقييم</span>
+packages/design/   <span class="c"># رموز نظام التصميم المصدَّرة من Figma</span>
+eval/              <span class="c"># مجموعة الأسئلة المرجعية ونتائج التقييم</span>
+infra/             <span class="c"># البنية كشيفرة (Terraform) وملفات Docker</span>
+docs/              <span class="c"># دفتر التحملات وسجل القرارات المعمارية (ADR)</span>
+.github/workflows/ <span class="c"># خطوط CI/CD</span></pre>
+</section>

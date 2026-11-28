@@ -1,0 +1,228 @@
+<section class="chapter" id="s14">
+  <span class="marker">QQS14QQ</span>
+  <div class="chapter-head"><span class="no">14</span><div><span class="kicker">خطة العمل</span><h2>تفصيل المهام حسب المسارات</h2></div></div>
+
+  <p class="lead">تتوزع المهام على 12 مساراً تضم 125 مهمة. ولكل مهمة رمز، ومخرَج قابل للتحقق، وأولوية، والمهامُّ التي تعتمد عليها. ولا تحدد هذه الوثيقة مدداً للمهام، فتُقدَّر بعد الجرد وتشكيل الفريق.</p>
+
+
+  <!-- 14.1 -->
+  <h3>14.1 التأطير والحوكمة <span class="tag">GOV · صاحب المشروع</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">GOV-01</td><td>تعيين المرجع العلمي وفريق المراجعين</td><td>قائمة الفريق وأدواره</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-02</td><td>الحسم في تموضع المساعد (الخيار أ أو ب)</td><td>محضر قرار موقع</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-03</td><td>اختيار اسم المنصة وحجز النطاق</td><td>اسم ونطاق محجوز</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-04</td><td>اعتماد الميزانية: الفريق، البنية، الذكاء الاصطناعي، المراجعة</td><td>ميزانية مفصلة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-05</td><td>اعتماد دفتر التحملات في إصداره 1.0</td><td>وثيقة معتمدة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-02, COL-02, COL-03</td></tr>
+      <tr><td class="code">GOV-06</td><td>إعداد أدوات القيادة: لوحة المهام، سجل القرارات المعمارية</td><td>لوحة مهام وسجل ADR</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-07</td><td>المتابعة الأسبوعية والتقرير الشهري</td><td>محاضر وتقارير</td><td class="c"><span class="b cont">مستمر</span></td><td class="code">—</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.2 -->
+  <h3>14.2 جمع المحتوى <span class="tag">COL · صاحب المشروع ومنسق المحتوى</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">COL-01</td><td>إعداد نموذج جرد المتن في جدول مشترك</td><td>نموذج الجرد</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">COL-02</td><td>جرد الكتب والمقالات: العنوان، السنة، الناشر، الصيغة، الحجم</td><td>جرد مكتمل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-01</td></tr>
+      <tr><td class="code">COL-03</td><td>جرد المحاضرات: القنوات، الروابط، المدة، جودة الصوت</td><td>جرد مكتمل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-01</td></tr>
+      <tr><td class="code">COL-04</td><td>طلب الملفات الرقمية الأصلية من الناشرين</td><td>ملفات المصدر</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-02</td></tr>
+      <tr><td class="code">COL-05</td><td>رقمنة الكتب غير المتوفرة رقمياً (مسح بدقة 400 dpi)</td><td>صور الصفحات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-02</td></tr>
+      <tr><td class="code">COL-06</td><td>تنزيل التسجيلات الصوتية والمرئية بأفضل جودة متاحة</td><td>أرشيف الوسائط</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-03</td></tr>
+      <tr><td class="code">COL-07</td><td>جمع الصور والوثائق السيرية</td><td>أرشيف السيرة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">COL-08</td><td>جمع البيانات الوصفية: الأغلفة، الفهارس، التواريخ، الأماكن</td><td>بيانات وصفية كاملة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-02, COL-03</td></tr>
+      <tr><td class="code">COL-09</td><td>أرشفة المصادر الأصلية بنسختين، إحداهما خارجية</td><td>أرشيف آمن</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-05, COL-06</td></tr>
+      <tr><td class="code">COL-10</td><td>ترتيب الأعمال في موجات نشر حسب الأولوية</td><td>خطة الموجات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-02, COL-03</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.3 -->
+  <h3>14.3 إعداد البيانات ومعالجتها <span class="tag">DAT · مهندس البيانات والذكاء الاصطناعي، مع المحرر</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">DAT-01</td><td>تعريف الصيغة المحورية ومخططها <bdi>(JSON Schema)</bdi></td><td>مواصفة ومخطط</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">DAT-02</td><td>مقارنة محركات التعرف الضوئي على 20 صفحة</td><td>تقرير المقارنة والاختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-05</td></tr>
+      <tr><td class="code">DAT-03</td><td>مقارنة محركات التفريغ الصوتي على 30 دقيقة</td><td>تقرير المقارنة والاختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-06</td></tr>
+      <tr><td class="code">DAT-04</td><td>سكربت تحويل نتيجة التعرف الضوئي إلى الصيغة المحورية: العناوين، الفقرات، الحواشي، الصفحات</td><td>سكربت مختبَر</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-01, DAT-02</td></tr>
+      <tr><td class="code">DAT-05</td><td>سكربت تحويل ملفات Word وPDF النصية إلى الصيغة المحورية</td><td>سكربت مختبَر</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-01</td></tr>
+      <tr><td class="code">DAT-06</td><td>سكربت التفريغ: مقاطع مؤقتة ومعالجة لاحقة بالذكاء الاصطناعي</td><td>سكربت مختبَر</td><td class="c"><span class="b v1">V1</span></td><td class="code">DAT-03</td></tr>
+      <tr><td class="code">DAT-07</td><td>التحقق الآلي من الآيات مقابل نص قرآني مرجعي</td><td>أداة وتقرير</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-04</td></tr>
+      <tr><td class="code">DAT-08</td><td>دليل المراجعة وتكوين المراجعين</td><td>دليل وجلسة تكوين</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-01</td></tr>
+      <tr><td class="code">DAT-09</td><td>المراجعة والمصادقة على دفعات حسب الموجات</td><td>نصوص مصادق عليها</td><td class="c"><span class="b cont">مستمر</span></td><td class="code">DAT-08, BE-05</td></tr>
+      <tr><td class="code">DAT-10</td><td>أمر لاستيراد الصيغة المحورية إلى قاعدة البيانات، تمكن إعادته دون تكرار</td><td>أمر الاستيراد</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-01, BE-02</td></tr>
+      <tr><td class="code">DAT-11</td><td>معالجة الصور: الأغلفة وصور الصفحات بصيغتَي AVIF وWebP وبأحجام متعددة</td><td>خط معالجة الصور</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-08</td></tr>
+      <tr><td class="code">DAT-12</td><td>الملخصات والفصول المؤقتة: يولّدها الذكاء الاصطناعي ثم يُصادَق عليها</td><td>ملخصات معتمدة</td><td class="c"><span class="b v1">V1</span></td><td class="code">DAT-06</td></tr>
+      <tr><td class="code">DAT-13</td><td>تحرير السيرة والخط الزمني والمسارات الموضوعية</td><td>نصوص تحريرية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-07</td></tr>
+      <tr><td class="code">DAT-14</td><td>بيانات تجريبية لبيئات التطوير والاختبار</td><td>مجموعة بيانات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-01</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.4 -->
+  <h3>14.4 تصميم تجربة المستخدم والواجهات <bdi>UX/UI</bdi> <span class="tag">UX · المصمم</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">UX-01</td><td>مقابلات مع 5 مستخدمين مستهدفين، وتحليل 5 مكتبات رقمية مرجعية</td><td>تقرير البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">UX-02</td><td>الشخصيات ورحلات المستخدم</td><td>خرائط الرحلات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-01</td></tr>
+      <tr><td class="code">UX-03</td><td>هيكلة المعلومات وخريطة الموقع</td><td>شجرة الموقع</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-02</td></tr>
+      <tr><td class="code">UX-04</td><td>لوحات الإلهام: اتجاهان أو ثلاثة</td><td>لوحات واختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">UX-05</td><td>الهوية: الشعار، الألوان، الخطوط، مع اختبارات قراءة بالعربية</td><td>دليل الهوية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-04</td></tr>
+      <tr><td class="code">UX-06</td><td>نظام التصميم في Figma: الرموز، المكونات، الاتجاهان، الوضعان</td><td>مكتبة Figma</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-05</td></tr>
+      <tr><td class="code">UX-07</td><td>المخططات الهيكلية لكل القوالب</td><td>ملف Figma</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-03</td></tr>
+      <tr><td class="code">UX-08</td><td>النماذج عالية الدقة للهاتف والحاسوب</td><td>ملف Figma</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-06, UX-07</td></tr>
+      <tr><td class="code">UX-09</td><td>نموذج تفاعلي للمسارات الأربعة واختباره مع المستخدمين</td><td>نموذج وتقرير اختبار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-08</td></tr>
+      <tr><td class="code">UX-10</td><td>الزخارف الهندسية، وحالات الفراغ والخطأ والتحميل</td><td>مكتبة رسوم SVG</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-05</td></tr>
+      <tr><td class="code">UX-11</td><td>مواصفات الحركة والتفاعلات الدقيقة</td><td>وثيقة الحركة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-08</td></tr>
+      <tr><td class="code">UX-12</td><td>قوالب صور المشاركة وبطاقات الاقتباس</td><td>قوالب</td><td class="c"><span class="b v1">V1</span></td><td class="code">UX-05</td></tr>
+      <tr><td class="code">UX-13</td><td>تصدير رموز التصميم إلى الكود</td><td>ملف الرموز</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-06</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.5 -->
+  <h3>14.5 الواجهة الأمامية <bdi>Frontend</bdi> <span class="tag">FE · مطور الواجهة الأمامية</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">FE-01</td><td>تهيئة Next.js وTypeScript وTailwind وأدوات التدقيق والتنسيق</td><td>هيكل المشروع</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-01</td></tr>
+      <tr><td class="code">FE-02</td><td>دمج رموز التصميم، والوضعين الفاتح والداكن، والاتجاه من اليمين إلى اليسار</td><td>نظام السمات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-13, FE-01</td></tr>
+      <tr><td class="code">FE-03</td><td>مكتبة المكونات الأساسية، متاحة للجميع ومختبَرة</td><td>مكونات وStorybook</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-02</td></tr>
+      <tr><td class="code">FE-04</td><td>نصوص الواجهة في ملف مستقل، وتنسيق التواريخ والأرقام بالعربية</td><td>نصوص الواجهة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-01</td></tr>
+      <tr><td class="code">FE-05</td><td>القوالب: الرئيسية، السيرة، الفهارس، صفحة العمل</td><td>صفحات منشورة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-03, BE-04</td></tr>
+      <tr><td class="code">FE-06</td><td>القارئ: الإعدادات، الفهرس، الحواشي، الآيات، الصفحات الأصلية، روابط الفقرات، زر «استشهد»</td><td>القارئ</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-03, BE-04</td></tr>
+      <tr><td class="code">FE-07</td><td>صفحة المحاضرة: المشغل، الفصول، الاستئناف، الرابط المؤقت</td><td>صفحة المحاضرة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-03</td></tr>
+      <tr><td class="code">FE-08</td><td>التفريغ المتزامن مع الفيديو</td><td>مكون التفريغ</td><td class="c"><span class="b v1">V1</span></td><td class="code">FE-07, DAT-06</td></tr>
+      <tr><td class="code">FE-09</td><td>البحث الشامل (Ctrl+K)، وصفحة النتائج، والمرشحات</td><td>واجهة البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-07</td></tr>
+      <tr><td class="code">FE-10</td><td>واجهة المحادثة: البث، الإحالات، لوحة المصادر، التقييم، المشاركة</td><td>واجهة «اسأل»</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">FE-11</td><td>تطبيق ويب تقدمي قابل للتثبيت، والقراءة دون اتصال في V2</td><td>تطبيق PWA</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-05</td></tr>
+      <tr><td class="code">FE-12</td><td>الحساب الشخصي: التقدم، العلامات، التظليل، الملاحظات</td><td>صفحة «حسابي»</td><td class="c"><span class="b v1">V1</span></td><td class="code">BE-09, BE-10</td></tr>
+      <tr><td class="code">FE-13</td><td>تحسين الأداء: الخطوط، الصور، تقسيم الشيفرة</td><td>ميزانية الأداء محققة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-06</td></tr>
+      <tr><td class="code">FE-14</td><td>البيانات المنظمة وصور المشاركة بالعربية</td><td>تهيئة محركات البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-05</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.6 -->
+  <h3>14.6 الواجهة الخلفية <bdi>Backend</bdi> <span class="tag">BE · مطور الواجهة الخلفية</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">BE-01</td><td>تثبيت Payload CMS 3 داخل Next.js مع PostgreSQL</td><td>نظام إدارة محتوى يعمل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-01, CLD-03</td></tr>
+      <tr><td class="code">BE-02</td><td>نمذجة البيانات: الأعمال، الأقسام، الكتل، المحاضرات، المقاطع، المواضيع…</td><td>مخطط وهجرات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-01, DAT-01</td></tr>
+      <tr><td class="code">BE-03</td><td>الأدوار والصلاحيات وسجل التدقيق</td><td>نظام الصلاحيات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-02</td></tr>
+      <tr><td class="code">BE-04</td><td>واجهات API العامة للمحتوى، مع التخزين المؤقت والتحديث التدريجي</td><td>واجهات موثقة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-02</td></tr>
+      <tr><td class="code">BE-05</td><td>منصة المراجعة في لوحة الإدارة: المسح مقابل النص، والصوت مقابل التفريغ</td><td>أداة المراجعة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-03</td></tr>
+      <tr><td class="code">BE-06</td><td>لوحة متابعة خط المعالجة</td><td>لوحة المتابعة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-02</td></tr>
+      <tr><td class="code">BE-07</td><td>الفهرسة في Meilisearch مع تطبيع العربية والمزامنة عند النشر</td><td>فهرس البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-02, CLD-04</td></tr>
+      <tr><td class="code">BE-08</td><td>رفع الملفات إلى R2 بروابط موقعة وأحجام صور متعددة</td><td>خدمة التخزين</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-05</td></tr>
+      <tr><td class="code">BE-09</td><td>المصادقة: رابط سحري بالبريد ودخول Google</td><td>نظام الدخول</td><td class="c"><span class="b v1">V1</span></td><td class="code">BE-12</td></tr>
+      <tr><td class="code">BE-10</td><td>واجهات الحساب الشخصي: التقدم، العلامات، الملاحظات، التصدير، الحذف</td><td>واجهات الحساب</td><td class="c"><span class="b v1">V1</span></td><td class="code">BE-09</td></tr>
+      <tr><td class="code">BE-11</td><td>حد الطلبات، وTurnstile، وسقف ميزانية الذكاء الاصطناعي</td><td>طبقة الحماية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-02</td></tr>
+      <tr><td class="code">BE-12</td><td>البريد الإلكتروني: روابط الدخول والنشرة البريدية</td><td>خدمة البريد</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">BE-13</td><td>خلاصة RSS للبودكاست، وخرائط الموقع</td><td>خلاصات</td><td class="c"><span class="b v1">V1</span></td><td class="code">BE-04</td></tr>
+      <tr><td class="code">BE-14</td><td>طابور المهام في الخلفية: الفهرسة، المتجهات، الإشعارات</td><td>طابور المهام</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-06</td></tr>
+      <tr><td class="code">BE-15</td><td>توثيق الواجهات البرمجية واختبارات التكامل</td><td>توثيق واختبارات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-04</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.7 -->
+  <h3>14.7 الذكاء الاصطناعي <span class="tag">AI · مهندس البيانات والذكاء الاصطناعي</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">AI-01</td><td>مجموعة التقييم المرجعية (150 إلى 200 سؤال) مع المرجع العلمي</td><td>مجموعة التقييم</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-01</td></tr>
+      <tr><td class="code">AI-02</td><td>التقطيع حسب البنية، والإثراء السياقي بالدفعات</td><td>أجزاء مفهرسة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-10</td></tr>
+      <tr><td class="code">AI-03</td><td>تقييم BGE-M3 وbge-reranker على مجموعة التقييم، ومقارنتهما بـCohere</td><td>تقرير واختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-01, AI-02</td></tr>
+      <tr><td class="code">AI-04</td><td>الفهرسة بـpgvector وBM25، والبحث الهجين وإعادة الترتيب</td><td>محرك الاسترجاع</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-03</td></tr>
+      <tr><td class="code">AI-05</td><td>تحليل الأسئلة وإعادة صياغتها: فصحى ودارجة</td><td>وحدة التحليل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-04</td></tr>
+      <tr><td class="code">AI-06</td><td>طبقة مستقلة عن المزوّد، والتوليد مع الإحالات والتحقق منها، والذاكرة المؤقتة والبث، وقاعدة «لا جواب بلا مصدر»</td><td>خدمة الإجابة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-04</td></tr>
+      <tr><td class="code">AI-07</td><td>«اسأل هذا الكتاب أو هذه المحاضرة»: بحث مقيد بعمل واحد</td><td>ميزة منشورة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">AI-08</td><td>الضوابط: الأسئلة الخارجة عن الموضوع، طلبات الفتوى، حقن التعليمات</td><td>الضوابط</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">AI-09</td><td>التتبع في Langfuse، ولوحة الإشراف</td><td>المراقبة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">AI-10</td><td>التقييم الآلي في خط التكامل، ومقارنة Haiku وQwen، وبلوغ العتبات</td><td>تقرير التقييم والاختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-01, OPS-06</td></tr>
+      <tr><td class="code">AI-11</td><td>البحث بالمعنى داخل محرك بحث الموقع</td><td>ميزة منشورة</td><td class="c"><span class="b v1">V1</span></td><td class="code">AI-04</td></tr>
+      <tr><td class="code">AI-12</td><td>استخراج المصطلحات المرشحة لمعجم المفاهيم</td><td>قائمة مرشحة</td><td class="c"><span class="b v2">V2</span></td><td class="code">AI-04</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.8 -->
+  <h3>14.8 البنية السحابية والاستضافة <span class="tag">CLD · مطور الواجهة الخلفية و DevOps</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">CLD-01</td><td>إنشاء الحسابات وتنظيمها مع المصادقة الثنائية: Cloudflare، Vercel، Neon أو Supabase، Anthropic</td><td>حسابات مؤمّنة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-03</td></tr>
+      <tr><td class="code">CLD-02</td><td>النطاق، وDNS على Cloudflare (دون وكيل)، وجدار حماية Vercel</td><td>نطاق مفعَّل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-03</td><td>PostgreSQL مع pgvector في أوروبا: البدء على Neon المجاني، والانتقال إلى Supabase المدفوع إن تجاوزت البيانات 1 جيغا بعد الجرد</td><td>قاعدة البيانات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-04</td><td>تثبيت Meilisearch على الخادم (Docker)، ومفاتيح بصلاحيات محدودة، ولقطة أسبوعية</td><td>محرك البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-05</td><td>تخزين R2: حاويات عامة، وخاصة، وأرشيفية</td><td>التخزين</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-06</td><td>خادم VPS لخط Python ونموذجَي المتجهات وإعادة الترتيب، مع Docker وتقوية الأمان</td><td>الخادم</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-07</td><td>البيئات الثلاث (تطوير، ما قبل الإنتاج، إنتاج) وإدارة الأسرار</td><td>البيئات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-03, CLD-04, CLD-05</td></tr>
+      <tr><td class="code">CLD-08</td><td>النسخ الاحتياطي اليومي، واختبار الاسترجاع</td><td>خطة النسخ</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-07</td></tr>
+      <tr><td class="code">CLD-09</td><td>المراقبة والتنبيهات: التوفر، الأخطاء، التكاليف</td><td>لوحات وتنبيهات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-07</td></tr>
+      <tr><td class="code">CLD-10</td><td>البنية كشيفرة (Terraform) للموارد الأساسية</td><td>ملفات IaC</td><td class="c"><span class="b v1">V1</span></td><td class="code">CLD-07</td></tr>
+      <tr><td class="code">CLD-11</td><td>خطة الاستمرارية واستبدال المزودين</td><td>وثيقة</td><td class="c"><span class="b v1">V1</span></td><td class="code">CLD-08</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.9 -->
+  <h3>14.9 التكامل والنشر المستمران <bdi>CI/CD</bdi> <span class="tag">OPS · مطور الواجهة الخلفية و DevOps</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">OPS-01</td><td>مستودع Git، واستراتيجية الفروع، وحماية الفرع الرئيسي</td><td>مستودع جاهز</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">OPS-02</td><td>خط التكامل: التثبيت، التدقيق، الأنواع، الاختبارات، البناء</td><td>سير عمل GitHub Actions</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-01</td></tr>
+      <tr><td class="code">OPS-03</td><td>بيئة معاينة لكل طلب دمج، مع فرع قاعدة بيانات</td><td>معاينات آلية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-02, CLD-03</td></tr>
+      <tr><td class="code">OPS-04</td><td>اختبارات المسارات والانحدار البصري في خط التكامل</td><td>مهمة CI</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-03</td></tr>
+      <tr><td class="code">OPS-05</td><td>Lighthouse CI وaxe كبوابتي جودة</td><td>بوابات الجودة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-03</td></tr>
+      <tr><td class="code">OPS-06</td><td>تقييم المساعد في خط التكامل عند تغيير خط الذكاء الاصطناعي</td><td>بوابة جودة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-02</td></tr>
+      <tr><td class="code">OPS-07</td><td>النشر الآلي: الفرع الرئيسي إلى ما قبل الإنتاج، والوسم إلى الإنتاج، مع التراجع</td><td>خط النشر</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-07</td></tr>
+      <tr><td class="code">OPS-08</td><td>هجرات قاعدة البيانات الآمنة داخل خط النشر</td><td>هجرات آلية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-07</td></tr>
+      <tr><td class="code">OPS-09</td><td>بناء صور Docker لخط Python ونشرها</td><td>صور Docker</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-06</td></tr>
+      <tr><td class="code">OPS-10</td><td>فحص التبعيات والأسرار والكود (Dependabot، CodeQL)</td><td>فحوص أمنية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-01</td></tr>
+      <tr><td class="code">OPS-11</td><td>الإصدارات الدلالية وسجل التغييرات الآلي</td><td>إصدارات موسومة</td><td class="c"><span class="b v1">V1</span></td><td class="code">OPS-07</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.10 -->
+  <h3>14.10 الجودة والاختبارات <span class="tag">QA · فريق التطوير والمرجع العلمي</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">QA-01</td><td>خطة الاختبار ومعايير القبول لكل ميزة</td><td>خطة الاختبار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">QA-02</td><td>اختبارات المسارات الأساسية الكاملة</td><td>مجموعة اختبارات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-04</td></tr>
+      <tr><td class="code">QA-03</td><td>تدقيق الولوج: آلياً، وبقارئات الشاشة بالعربية</td><td>تقرير الولوج</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-13</td></tr>
+      <tr><td class="code">QA-04</td><td>اختبارات الأداء على أجهزة متوسطة وبشبكة 4G</td><td>تقرير الأداء</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-13</td></tr>
+      <tr><td class="code">QA-05</td><td>اختبار التحمل للبحث والمحادثة</td><td>تقرير التحمل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">QA-06</td><td>الاستلام مع المرجع العلمي: المحتوى والمساعد</td><td>محضر الاستلام</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-10</td></tr>
+      <tr><td class="code">QA-07</td><td>النسخة التجريبية المغلقة مع 30 إلى 50 مختبِراً</td><td>تقرير الملاحظات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">QA-06</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.11 -->
+  <h3>14.11 الأمن وحماية المعطيات <span class="tag">SEC · مطور الواجهة الخلفية وصاحب المشروع</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">SEC-01</td><td>رؤوس الأمان وسياسة CSP</td><td>إعدادات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-01</td></tr>
+      <tr><td class="code">SEC-02</td><td>المصادقة الثنائية للوحة الإدارة، وسجل التدقيق</td><td>إعدادات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-03</td></tr>
+      <tr><td class="code">SEC-03</td><td>تدقيق أمني وفق قائمة OWASP Top 10</td><td>تقرير التدقيق</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-15</td></tr>
+      <tr><td class="code">SEC-04</td><td>سياسة الخصوصية، والتصريح لدى اللجنة الوطنية <bdi>(CNDP)</bdi></td><td>وثائق وتصريح</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">SEC-05</td><td>إخفاء الهوية ومدد الاحتفاظ في سجلات المحادثة</td><td>إعدادات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-09</td></tr>
+      <tr><td class="code">SEC-06</td><td>الإشعارات القانونية وشروط الاستعمال</td><td>صفحات قانونية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">SEC-04</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.12 -->
+  <h3>14.12 الإطلاق والتشغيل <span class="tag">RUN · صاحب المشروع</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">RUN-01</td><td>خطة الإطلاق: الإعلان، الشبكات الاجتماعية، الشركاء الأكاديميون</td><td>خطة الإطلاق</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">RUN-02</td><td>صفحة «كيف يعمل المساعد؟»</td><td>صفحة منشورة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-02</td></tr>
+      <tr><td class="code">RUN-03</td><td>تكوين فريق التحرير على لوحة الإدارة</td><td>دليل وجلسة تكوين</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-05</td></tr>
+      <tr><td class="code">RUN-04</td><td>دليل التشغيل: الحوادث، النسخ الاحتياطي، التكاليف</td><td>دليل التشغيل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-09</td></tr>
+      <tr><td class="code">RUN-05</td><td>مراجعة شهرية للمؤشرات، وللأسئلة التي لم يجد لها المساعد جواباً</td><td>تقرير شهري</td><td class="c"><span class="b cont">مستمر</span></td><td class="code">AI-09</td></tr>
+    </tbody>
+  </table>
+</section>

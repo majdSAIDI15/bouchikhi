@@ -1,0 +1,76 @@
+<section class="chapter" id="s15">
+  <span class="marker">QQS15QQ</span>
+  <div class="chapter-head"><span class="no">15</span><div><span class="kicker">من يفعل ماذا، ومتى</span><h2>الفريق والجدول الزمني</h2></div></div>
+
+  <h3 class="mt0">الفريق الأدنى</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:22%">الدور</th><th>المسؤوليات</th><th style="width:16%">المسارات</th><th style="width:19%">الالتزام</th></tr></thead>
+    <tbody>
+      <tr><td><b>صاحب المشروع</b><span class="sub">ومنسق المحتوى</span></td><td>التأطير، وجمع المحتوى، والتحرير، والإطلاق</td><td class="code">GOV, COL, RUN</td><td>مستمر</td></tr>
+      <tr><td><b>المرجع العلمي</b></td><td>المصادقة على المحتوى وعلى سلوك المساعد، ومجموعة التقييم</td><td class="code">DAT-09, AI-01, QA-06</td><td>حضور منتظم طوال المشروع</td></tr>
+      <tr><td><b>مصمم UX/UI</b><span class="sub">خبرة بالعربية والاتجاه من اليمين</span></td><td>البحث، والهوية، ونظام التصميم، والنماذج</td><td class="code">UX</td><td>متفرغ خلال مرحلة التصميم، ثم حسب الحاجة</td></tr>
+      <tr><td><b>مطور الواجهة الأمامية</b></td><td>القوالب، والقارئ، والبحث، والمحادثة، والأداء</td><td class="code">FE, QA</td><td>متفرغ عند تقدم التصميم</td></tr>
+      <tr><td><b>مطور الواجهة الخلفية و DevOps</b></td><td>نظام إدارة المحتوى، والواجهات البرمجية، ومنصة المراجعة، والسحابة، وCI/CD، والأمن</td><td class="code">BE, CLD, OPS, SEC</td><td>متفرغ بعد التأطير</td></tr>
+      <tr><td><b>مهندس البيانات والذكاء الاصطناعي</b></td><td>المعالجة، والتعرف الضوئي، والتفريغ، والاسترجاع والتوليد، والتقييم</td><td class="code">DAT, AI</td><td>متفرغ بعد التأطير</td></tr>
+      <tr><td><b>المراجعون</b></td><td>مراجعة النصوص والتفريغات</td><td class="code">DAT-09</td><td>3 إلى 6 أشخاص بدوام جزئي</td></tr>
+    </tbody>
+  </table>
+
+  <h3>المحطات</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:8%">المحطة</th><th style="width:28%">الحدث</th><th>معيار الاجتياز</th></tr></thead>
+    <tbody>
+      <tr><td><b>م1</b></td><td>انتهاء التأطير</td><td>الجرد منطلق، وقرار المساعد متخذ، ودفتر التحملات معتمد</td></tr>
+      <tr><td><b>م2</b></td><td>اعتماد التصميم</td><td>نظام التصميم والنماذج مصادق عليها، والمسارات الأربعة مختبرة مع المستخدمين</td></tr>
+      <tr><td><b>م3</b></td><td>اكتمال وظائف MVP</td><td>الموقع ولوحة الإدارة والبحث تعمل في ما قبل الإنتاج، ومحتوى الموجة 1 منشور</td></tr>
+      <tr><td><b>م4</b></td><td>جاهزية المساعد</td><td>بلوغ عتبات التقييم في الفصل 08، ومصادقة المرجع العلمي</td></tr>
+      <tr><td><b>م5</b></td><td>الإطلاق العام</td><td>بوابات الجودة كلها ناجحة، وملاحظات النسخة التجريبية معالجة، وخطة الإطلاق جاهزة</td></tr>
+    </tbody>
+  </table>
+  <h3>مخطط غانت</h3>
+  <div class="chart">
+    <p class="ct">تسلسل المسارات حتى الإطلاق العام</p>
+    <p class="cs">يُقرأ من اليمين إلى اليسار. يبيّن ترتيب المسارات وتداخلها، لا مدداً محددة. فالمدة الفعلية تتوقف على نتائج الجرد (COL-02 وCOL-03) وعلى حجم الفريق المتاح.</p>
+    <div class="legend">
+      <span><i style="background:var(--green)"></i>المنتج والتقنية</span>
+      <span><i style="background:var(--ochre)"></i>المحتوى</span>
+      <span><i style="background:var(--blue)"></i>الذكاء الاصطناعي</span>
+      <span><i style="background:var(--neutral)"></i>القيادة والجودة</span>
+      <span><i style="background:transparent;border:1.5px dashed var(--ochre)"></i>نشاط مستمر</span>
+      <span><i style="background:var(--ink);width:9px;height:9px;transform:rotate(45deg);border-radius:0"></i>محطة</span>
+    </div>
+    <div class="gantt">
+      <div class="grid"><i style="--w:3"></i><i style="--w:12"></i><i style="--w:20"></i></div>
+      <div class="row head"><div class="lab muted">المرحلة</div>
+        <div class="months">
+          <span style="grid-column:span 3">التأطير</span><span style="grid-column:span 9">التصميم والأسس</span>
+          <span style="grid-column:span 8">البناء</span><span style="grid-column:span 6">التجريب والإطلاق</span>
+        </div>
+      </div>
+      <div class="row"><div class="lab"><b>التأطير والحوكمة</b></div><div class="trk"><div class="bar n" style="--s:1;--e:3"></div></div></div>
+      <div class="row"><div class="lab"><b>جمع المحتوى</b></div><div class="trk"><div class="bar o" style="--s:2;--e:10"></div></div></div>
+      <div class="row"><div class="lab"><b>إعداد البيانات ومعالجتها</b></div><div class="trk"><div class="bar o" style="--s:4;--e:26"></div></div></div>
+      <div class="row"><div class="lab"><b>المراجعة على موجات</b><span class="k">مستمرة</span></div><div class="trk"><div class="bar ghost" style="--s:8;--e:26"></div></div></div>
+      <div class="row"><div class="lab"><b>تصميم UX/UI</b></div><div class="trk"><div class="bar g" style="--s:3;--e:12"></div></div></div>
+      <div class="row"><div class="lab"><b>السحابة و CI/CD</b></div><div class="trk"><div class="bar g" style="--s:5;--e:10"></div></div></div>
+      <div class="row"><div class="lab"><b>الواجهة الخلفية</b></div><div class="trk"><div class="bar g" style="--s:6;--e:20"></div></div></div>
+      <div class="row"><div class="lab"><b>الواجهة الأمامية</b></div><div class="trk"><div class="bar g" style="--s:8;--e:22"></div></div></div>
+      <div class="row"><div class="lab"><b>الذكاء الاصطناعي</b></div><div class="trk"><div class="bar bl" style="--s:12;--e:24"></div></div></div>
+      <div class="row"><div class="lab"><b>الأمن وحماية المعطيات</b></div><div class="trk"><div class="bar g" style="--s:18;--e:24"></div></div></div>
+      <div class="row"><div class="lab"><b>الجودة والاختبارات</b></div><div class="trk"><div class="bar n" style="--s:14;--e:26"></div></div></div>
+      <div class="row"><div class="lab"><b>النسخة التجريبية المغلقة</b></div><div class="trk"><div class="bar n" style="--s:21;--e:25"></div></div></div>
+      <div class="row"><div class="lab"><b>الإطلاق</b></div><div class="trk"><div class="bar n" style="--s:24;--e:26"></div></div></div>
+      <div class="row ms-row" style="border-bottom:none"><div class="lab"><b>المحطات</b></div>
+        <div class="trk">
+          <i class="ms" style="--w:3"></i><span class="msl" style="--w:3">م1</span>
+          <i class="ms" style="--w:12"></i><span class="msl" style="--w:12">م2</span>
+          <i class="ms" style="--w:20"></i><span class="msl" style="--w:20">م3</span>
+          <i class="ms" style="--w:24"></i><span class="msl" style="--w:24">م4</span>
+          <i class="ms" style="--w:25.6"></i><span class="msl" style="--w:25.6">م5</span>
+        </div>
+      </div>
+    </div>
+    <p class="src">م5 = الإطلاق العام، ويستمر العمل بعده على مزايا V1 ثم V2. وتُحدَّد التواريخ بعد الجرد وتشكيل الفريق.</p>
+  </div>
+
+</section>

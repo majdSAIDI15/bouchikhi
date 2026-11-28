@@ -1,0 +1,71 @@
+<section class="chapter" id="s11">
+  <span class="marker">QQS11QQ</span>
+  <div class="chapter-head"><span class="no">11</span><div><span class="kicker">البنية السحابية</span><h2>الاستضافة السحابية والبيئات</h2></div></div>
+
+  <p class="lead">المقترح خدمات سحابية مُدارة، لأن عبء تشغيلها قليل على فريق صغير. وتُستضاف في منطقة أوروبا (فرانكفورت أو باريس) لقربها من المغرب ولانسجامها مع قواعد حماية المعطيات. ولكل مكوّن بديل جاهز، حتى لا يرتهن المشروع لأي مزوّد.</p>
+
+  <h3 class="mt0">البيئات الأربع</h3>
+  <div class="flow">
+    <div class="step n"><b>التطوير المحلي</b><bdi>Docker Compose</bdi><span class="k">PostgreSQL، Meilisearch، MinIO، بيانات تجريبية</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>المعاينة</b>لكل طلب دمج<span class="k"><bdi>Vercel Preview</bdi> + فرع قاعدة بيانات مستقل</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>ما قبل الإنتاج</b><bdi>staging</bdi><span class="k">نسخة مطابقة للإنتاج، يُنشر فيها كل دمج في main</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g hl"><b>الإنتاج</b><bdi>production</bdi><span class="k">يُنشر عند وسم إصدار، مع إمكانية التراجع الفوري</span></div>
+  </div>
+
+  <h3>الخدمات والتكلفة الشهرية التقديرية</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:21%">الخدمة</th><th>الدور</th><th style="width:20%">المنطقة</th><th class="c" style="width:13%">الدولار / شهر</th></tr></thead>
+    <tbody>
+      <tr><td><b>Anthropic API</b></td><td><bdi>Claude Haiku 5.5</bdi> للمساعد (نحو 10,000 سؤال)</td><td>—</td><td class="c num">≈ 20</td></tr>
+      <tr><td><b>Neon</b> <span class="sub">أو Supabase</span></td><td>PostgreSQL + pgvector. يُحسم بعد الجرد: عرض Neon المجاني إذا بقيت البيانات دون 1 جيغا، وإلا Supabase المدفوع</td><td>فرانكفورت <bdi>(eu-central-1)</bdi></td><td class="c num">0 أو ≈ 25</td></tr>
+      <tr><td><b>Vercel Pro</b></td><td>استضافة تطبيق Next.js، والمعاينات، والتراجع الفوري</td><td>شبكة عالمية، والوظائف في فرانكفورت <bdi>(fra1)</bdi></td><td class="c num">≈ 40</td></tr>
+      <tr><td><b>Sentry + Langfuse</b></td><td>الأخطاء وتتبع طلبات الذكاء الاصطناعي، على العرضين المجانيين: 5,000 خطأ شهرياً في Sentry، و50,000 وحدة شهرياً في Langfuse (نحو 10,000 سؤال). ولا يُدفع إلا عند تجاوزهما (نحو 26 و29 دولاراً)</td><td>أوروبا</td><td class="c num">0</td></tr>
+      <tr><td><b>Resend + Umami</b></td><td>البريد الإلكتروني وقياس الزيارات، على العرضين المجانيين: 100 رسالة يومياً في Resend، و100,000 حدث شهرياً في Umami Cloud (أو Umami مستضاف على خادمنا). ولا يُدفع إلا عند تجاوزهما (نحو 20 دولاراً لكل منهما)</td><td>أوروبا</td><td class="c num">0</td></tr>
+      <tr><td><b>Cloudflare</b> <span class="sub">العرض المجاني</span></td><td>DNS وTurnstile، وتخزين R2: 10 جيغا مجاناً، ثم 0.015 دولار للجيغا، دون رسوم تنزيل. أما التخزين المؤقت والحماية فيوفرهما Vercel</td><td>عالمي</td><td class="c num">0 – 1</td></tr>
+      <tr><td><b>VPS</b> <span class="sub">Hetzner أو OVH</span></td><td>خط معالجة Python وطابور المهام، ومحرك البحث <bdi>Meilisearch</bdi>، ونموذجا المتجهات وإعادة الترتيب، وكلها مفتوحة المصدر ومجانية (8 معالجات، 16 جيغا)</td><td>ألمانيا أو فرنسا</td><td class="c num">≈ 20</td></tr>
+      <tr><td><b>المتجهات وإعادة الترتيب</b></td><td>BGE-M3 وbge-reranker-v2-m3 على الخادم نفسه، فلا تكلفة لكل سؤال. والحساب الأولي لمتجهات المتن يُنجز مرة واحدة</td><td>—</td><td class="c num">0</td></tr>
+      <tr><td><b>النطاق</b></td><td>اسم النطاق (تكلفة سنوية مقسومة)</td><td>—</td><td class="c num">≈ 2</td></tr>
+      <tr><td colspan="3"><b>المجموع التقديري</b></td><td class="c num"><b>≈ 85 إلى 110</b></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout green"><span class="title">قاعدة البيانات: قرار يُتخذ بعد الجرد</span>يبدأ التطوير على عرض Neon المجاني. وبعد جمع المحتوى وفهرسته يُقاس حجم القاعدة: <b>دون 1 جيغا</b> يبقى المشروع على Neon المجاني (0 دولار)، و<b>فوقه</b> ينتقل إلى Supabase المدفوع (نحو 25 دولاراً شهرياً). ويُراقَب أيضاً حد الحوسبة في العرض المجاني (100 ساعة شهرياً لكل مشروع): إذا اقترب منه الاستهلاك بسبب الزيارات، يُنتقل إلى Supabase قبل بلوغه. والانتقال سهل، تصدير ثم استيراد، لأن Payload يستعمل PostgreSQL القياسي. ويمكن خفض الحجم بتخزين المتجهات بنصف الدقة (<bdi>halfvec</bdi>).</div>
+
+  <div class="chart">
+    <p class="ct">توزيع التكلفة الشهرية حسب الخدمة</p>
+    <p class="cs">بالدولار الأمريكي، عند الإطلاق ومع نحو 10,000 سؤال شهرياً. مع Haiku 5.5 صار الذكاء الاصطناعي (بالأزرق) جزءاً صغيراً من المجموع، ومعظم التكلفة للبنية</p>
+    <div class="hbar" style="--max:40">
+      <div class="lab">Vercel<span class="k">التطبيق</span></div><div class="trk"><div class="bar" style="--v:40"></div><span class="val">40</span></div>
+      <div class="lab">Neon أو Supabase<span class="k">قاعدة البيانات</span></div><div class="trk"><div class="bar" style="--v:25;opacity:.55"></div><span class="val">0 – 25</span></div>
+      <div class="lab">VPS<span class="k">المعالجة والبحث</span></div><div class="trk"><div class="bar" style="--v:20"></div><span class="val">20</span></div>
+      <div class="lab">Anthropic API<span class="k">المساعد الذكي</span></div><div class="trk"><div class="bar bl" style="--v:20"></div><span class="val">20</span></div>
+      <div class="lab">النطاق</div><div class="trk"><div class="bar" style="--v:2"></div><span class="val">2</span></div>
+      <div class="lab">Cloudflare R2<span class="k">الملفات</span></div><div class="trk"><div class="bar" style="--v:1"></div><span class="val">0 – 1</span></div>
+      <div class="lab">Sentry، Langfuse، Resend، Umami<span class="k">المراقبة والبريد والإحصاءات</span></div><div class="trk"><span class="val" style="margin-inline-start:8px">مجاني (0)</span></div>
+      <div class="lab">المتجهات<span class="k">وإعادة الترتيب، على الخادم</span></div><div class="trk"><span class="val" style="margin-inline-start:8px">مجاني (0)</span></div>
+    </div>
+    <p class="src">أسعار تقريبية ينبغي التحقق منها عند التعاقد. ولا تشمل التكاليف الفريقَ ولا كلفة التفريغ والتعرف الضوئي، فهي تُدفع مرة واحدة وتبقى ضعيفة مقارنة بعمل المراجعة.</p>
+  </div>
+
+  <div class="callout"><span class="title">البديل: خادم واحد مستضاف ذاتياً</span>يمكن تشغيل كل شيء، ما عدا Claude وCloudflare، على خادم <bdi>VPS</bdi> واحد بأداتَي <bdi>Docker Compose</bdi> و<bdi>Coolify</bdi>. تصبح البنية بنحو 60 إلى 80 دولاراً شهرياً، بالإضافة إلى الذكاء الاصطناعي. لكن الفريق يتحمل حينها التحديثات والنسخ الاحتياطي والمراقبة. ويُنصح بهذا الخيار إذا كانت الميزانية هي القيد الأول.</div>
+
+  <h3>النسخ الاحتياطي والاستمرارية</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:22%">العنصر</th><th>الآلية</th><th style="width:16%">الاحتفاظ</th></tr></thead>
+    <tbody>
+      <tr><td>قاعدة البيانات</td><td>استرجاع لحظي من المزود، مع نسخة يومية آلية نحو R2، ونسخة أسبوعية خارج المزود</td><td>7 أيام / 30 يوماً / 12 أسبوعاً</td></tr>
+      <tr><td>الملفات (R2)</td><td>حفظ النسخ المتتابعة لكل ملف، ومزامنة أسبوعية نحو تخزين خارجي</td><td>30 يوماً / 12 أسبوعاً</td></tr>
+      <tr><td>فهرس البحث</td><td>يُعاد بناؤه من قاعدة البيانات بأمر واحد، مع لقطة أسبوعية</td><td>4 أسابيع</td></tr>
+      <tr><td>المصادر الأصلية</td><td>نسختان، إحداهما خارج الموقع: مسوحات، وتسجيلات، وملفات الناشرين</td><td>دائم</td></tr>
+      <tr><td>الأهداف</td><td>فقدان معطيات لا يتجاوز 24 ساعة (<bdi>RPO</bdi>)، وعودة الخدمة في أقل من 4 ساعات (<bdi>RTO</bdi>)، مع اختبار استرجاع كل ثلاثة أشهر</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <h3>المراقبة والتنبيهات</h3>
+  <div class="grid4">
+    <div class="card"><h4 class="mt0">التوفر</h4><p class="small">فحص خارجي كل دقيقة للصفحات الأساسية وللمحادثة، مع تنبيه فوري.</p></div>
+    <div class="card"><h4 class="mt0">الأخطاء</h4><p class="small"><bdi>Sentry</bdi> للواجهة والخادم وخط المعالجة.</p></div>
+    <div class="card"><h4 class="mt0">الذكاء الاصطناعي</h4><p class="small"><bdi>Langfuse</bdi>: زمن الاستجابة، والتكلفة لكل سؤال، والأجوبة السيئة التقييم.</p></div>
+    <div class="card"><h4 class="mt0">الميزانية</h4><p class="small">سقوف إنفاق لدى المزودين، وتنبيه عند بلوغ 80% من الميزانية الشهرية.</p></div>
+  </div>
+</section>

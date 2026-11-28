@@ -1,0 +1,1305 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دفتر التحملات — منصة الدكتور الشاهد البوشيخي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="zl" width="18" height="18" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#b47a1c" stroke-width="0.7" opacity="0.55">
+        <path d="M9 0 L18 9 L9 18 L0 9 Z"/><path d="M4.5 4.5 H13.5 V13.5 H4.5 Z"/><circle cx="9" cy="9" r="1.6"/>
+      </g>
+    </pattern>
+    <symbol id="arrow" viewBox="0 0 14 14"><path d="M12 7 H2 M6 3 L2 7 L6 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="arrow-down" viewBox="0 0 14 20"><path d="M7 1 V18 M3 14 L7 18 L11 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+<section class="chapter cont" id="toc">
+  <div class="chapter-head"><div><span class="kicker">دفتر التحملات — الإصدار 0.2</span><h2>الفهرس</h2></div></div>
+  <ol class="toc">
+    <li><span class="tn">01</span><span class="tt">ملخص تنفيذي<span class="k">الرؤية، الأرقام الأساسية، القرارات المهيكلة</span></span><span class="tp" data-for="S01"></span></li>
+    <li><span class="tn">02</span><span class="tt">السياق والأهداف<span class="k">الأهداف الستة، الفئات المستهدفة، ما هو خارج النطاق</span></span><span class="tp" data-for="S02"></span></li>
+    <li><span class="tn">03</span><span class="tt">المتطلبات المسبقة<span class="k">الجرد، المرجع العلمي</span></span><span class="tp" data-for="S03"></span></li>
+    <li><span class="tn">04</span><span class="tt">مبادئ تجربة المستخدم</span><span class="tp" data-for="S04"></span></li>
+    <li><span class="tn">05</span><span class="tt">الهوية البصرية ونظام التصميم<span class="k">الألوان، الخطوط، الزخارف، المخرجات</span></span><span class="tp" data-for="S05"></span></li>
+    <li><span class="tn">06</span><span class="tt">النطاق الوظيفي<span class="k">خريطة الموقع والوظائف حسب الأولوية</span></span><span class="tp" data-for="S06"></span></li>
+    <li><span class="tn">07</span><span class="tt">تصور أولي للواجهات<span class="k">القارئ، صفحة المحاضرة، المساعد</span></span><span class="tp" data-for="S07"></span></li>
+    <li><span class="tn">08</span><span class="tt">المساعد الذكي «اسأل»<span class="k">التموضع، خط الاسترجاع والتوليد، الضوابط، التقييم، التكلفة</span></span><span class="tp" data-for="S08"></span></li>
+    <li><span class="tn">09</span><span class="tt">جمع المحتوى ومعالجته<span class="k">المسار الحرج: الرقمنة، التفريغ، المراجعة</span></span><span class="tp" data-for="S09"></span></li>
+    <li><span class="tn">10</span><span class="tt">البنية التقنية<span class="k">المخطط العام، اختيار التقنيات، نموذج البيانات</span></span><span class="tp" data-for="S10"></span></li>
+    <li><span class="tn">11</span><span class="tt">الاستضافة السحابية والبيئات<span class="k">الخدمات، البيئات، النسخ الاحتياطي، التكلفة الشهرية</span></span><span class="tp" data-for="S11"></span></li>
+    <li><span class="tn">12</span><span class="tt">التكامل والنشر المستمران <bdi>CI/CD</bdi><span class="k">خط الإنتاج، الفروع، بوابات الجودة</span></span><span class="tp" data-for="S12"></span></li>
+    <li><span class="tn">13</span><span class="tt">المتطلبات غير الوظيفية<span class="k">الأداء، الولوج، الأمن، حماية المعطيات، الاستدامة</span></span><span class="tp" data-for="S13"></span></li>
+    <li><span class="tn">14</span><span class="tt">تفصيل المهام حسب المسارات<span class="k">125 مهمة في 12 مساراً، مع المخرجات والأولويات</span></span><span class="tp" data-for="S14"></span></li>
+    <li><span class="tn">15</span><span class="tt">الفريق والجدول الزمني<span class="k">الأدوار، مخطط غانت، المحطات</span></span><span class="tp" data-for="S15"></span></li>
+    <li><span class="tn">16</span><span class="tt">المخاطر<span class="k">مصفوفة الاحتمال والأثر، الإجراءات الوقائية</span></span><span class="tp" data-for="S16"></span></li>
+    <li><span class="tn">17</span><span class="tt">مؤشرات النجاح والأسئلة المفتوحة</span><span class="tp" data-for="S17"></span></li>
+  </ol>
+
+  <div class="grid2" style="margin-top:18px">
+    <div class="card ivory">
+      <h4>عن هذه الوثيقة</h4>
+      <p class="small">تحدد هذه الوثيقة ما يجب بناؤه، ولماذا، وكيف، وبأي ترتيب. وهي موجهة إلى صاحب المشروع وإلى الفريق المكلف بالتصميم والتطوير. وهي مسودة قابلة للتعديل بعد الجرد وبعد القرارات المطلوبة في الفصل 17.</p>
+    </div>
+    <div class="card ivory">
+      <h4>دلالة الأولويات</h4>
+      <p class="small" style="line-height:2.1">
+        <span class="b mvp">MVP</span> ضروري للإطلاق العام<br>
+        <span class="b v1">V1</span> المرحلة التي تلي الإطلاق العام<br>
+        <span class="b v2">V2</span> مرحلة لاحقة<br>
+        <span class="b cont">مستمر</span> نشاط متواصل طوال المشروع
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="s01">
+  <span class="marker">QQS01QQ</span>
+  <div class="chapter-head"><span class="no">01</span><div><span class="kicker">نظرة عامة</span><h2>ملخص تنفيذي</h2></div></div>
+
+  <p class="lead">يهدف المشروع إلى إنشاء منصة رقمية مرجعية تجمع التراث العلمي لفضيلة الدكتور الشاهد البوشيخي، من محاضرات وكتب ومقالات، وتجعله سهل القراءة والاستماع والبحث والاستشهاد. وتضم المنصة مساعداً ذكياً اسمه «اسأل»، لا يعتمد إلا على كتاباته ومحاضراته. يجيب المساعد عن الأسئلة المطروحة بلغة طبيعية، ويحيل في كل جواب إلى الصفحة الدقيقة من الكتاب أو إلى اللحظة الدقيقة من المحاضرة.</p>
+  <p>والطموح أن تكون المنصة مكتبة رقمية عربية في مستوى أفضل المنتجات التحريرية، لا مجرد موقع تعريفي. ويشمل هذا الطموح المظهر البصري، والأداء التقني، وتجربة الاستخدام.</p>
+
+  <h3>القرارات المهيكلة المقترحة</h3>
+  <table class="tbl">
+    <thead><tr><th style="width:24%">الموضوع</th><th>المقترح</th></tr></thead>
+    <tbody>
+      <tr><td><b>اللغة</b></td><td>العربية وحدها في هذه المرحلة (من اليمين إلى اليسار)، ولا واجهة بالفرنسية أو الإنجليزية</td></tr>
+      <tr><td><b>تقنيات الويب</b></td><td><bdi>Next.js</bdi> و<bdi>TypeScript</bdi> و<bdi>Tailwind</bdi>، مع نظام إدارة المحتوى <bdi>Payload CMS</bdi> مدمجاً، وقاعدة بيانات <bdi>PostgreSQL</bdi></td></tr>
+      <tr><td><b>البحث</b></td><td><bdi>Meilisearch</bdi> للبحث النصي مع تطبيع الكتابة العربية، و<bdi>pgvector</bdi> للبحث بالمعنى</td></tr>
+      <tr><td><b>الذكاء الاصطناعي</b></td><td>توليد معزَّز بالاسترجاع (<bdi>RAG</bdi>) هجين، يصوغ الأجوبةَ فيه نموذج <bdi>Claude Haiku 5.5</bdi>، و<bdi>Qwen</bdi> بديلاً، والاستشهاد بالمصدر فيه إلزامي</td></tr>
+      <tr><td><b>الفيديو</b></td><td>مشغّل يوتيوب خفيف في البداية، مع إمكانية الانتقال إلى استضافة مستقلة لاحقاً</td></tr>
+      <tr><td><b>الاستضافة</b></td><td>خدمات سحابية مُدارة في منطقة أوروبا القريبة من المغرب، والملفات على <bdi>Cloudflare R2</bdi></td></tr>
+      <tr><td><b>المساعد</b></td><td>يتحدث <b>عن</b> تراث الدكتور البوشيخي، لا <b>بلسانه</b> (انظر الفصل 08)</td></tr>
+      <tr><td><b>المسار الحرج</b></td><td>رقمنة المحتوى ومراجعته البشرية، أكثر من البرمجة</td></tr>
+    </tbody>
+  </table>
+
+</section>
+
+<section class="chapter" id="s02">
+  <span class="marker">QQS02QQ</span>
+  <div class="chapter-head"><span class="no">02</span><div><span class="kicker">لماذا هذا المشروع</span><h2>السياق والأهداف</h2></div></div>
+
+  <h3 class="mt0">السياق</h3>
+  <p>الدكتور الشاهد البوشيخي عالم مغربي، من أبرز أعلام <b>الدراسة المصطلحية</b>، أي دراسة مفاهيم القرآن الكريم ومصطلحات التراث العلمي العربي الإسلامي. ويبدو أن تراثه اليوم موزع بين كتب مطبوعة، وتسجيلات مرئية على قنوات متعددة، ومقالات في مجلات علمية. ولا يوجد مكان واحد يتيح تصفحه كاملاً، أو البحث فيه، أو الاستشهاد به بدقة. وسيؤكد الجرد المذكور في الفصل 03 هذا التشخيص أو يصححه.</p>
+  <div class="callout"><span class="title">ملاحظة</span>يتولى المقربون من الدكتور البوشيخي تقديم المعطيات السيرية وقائمة الأعمال، ثم المصادقة عليها. ولا تثبت هذه الوثيقة شيئاً منها.</div>
+
+  <h3>الأهداف الستة</h3>
+  <div class="grid3">
+    <div class="card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h6v14H4zM14 5h6v14h-6z"/></svg><h4>الجمع</h4><p class="small">إتاحة الأعمال كلها في مكان واحد.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6c3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0zM21 6c-3-1.5-6-1.5-9 0v13c3-1.5 6-1.5 9 0z"/></svg><h4>تيسير القراءة والاستماع</h4><p class="small">قراءة مريحة على الويب والهاتف بدل ملفات PDF، ومحاضرات مصحوبة بتفريغها النصي.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><h4>سهولة البحث</h4><p class="small">الوصول إلى أي فقرة في ثوانٍ: باللفظ، وبالمعنى، ثم بالجذر في <span class="b v2">V2</span>.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 13a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1M14 11a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></svg><h4>قابلية الاستشهاد</h4><p class="small">لكل فقرة ولكل دقيقة رابط دائم ومرجع جاهز للنسخ.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H9l-5 4z"/></svg><h4>الحوار</h4><p class="small">سؤال بلغة طبيعية، وجواب أمين موثق قابل للتحقق.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7z"/></svg><h4>الاستدامة</h4><p class="small">صيغ مفتوحة، ومحتوى محفوظ بنسخ متتابعة، ولا ارتهان لأي مزوّد خدمة.</p></div>
+  </div>
+
+  <h3>الفئات المستهدفة</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:24%">الفئة</th><th style="width:38%">الحاجات</th><th>ما يترتب عليها في المنتج</th></tr></thead>
+    <tbody>
+      <tr><td><b>الطالب الباحث</b><span class="sub">ماستر، دكتوراه، دراسات إسلامية، لسانيات</span></td><td>العثور على فقرة، والاستشهاد بها بدقة، وتتبع مفهوم ما</td><td>بحث متقدم، زر «استشهد»، روابط دائمة</td></tr>
+      <tr><td><b>الأستاذ والباحث الجامعي</b></td><td>رؤية شاملة للأعمال ومراجع موثوقة</td><td>ببليوغرافيا قابلة للتصدير، ومرشِّحات بحث</td></tr>
+      <tr><td><b>الجمهور العام الناطق بالعربية</b></td><td>الاستماع إلى المحاضرات واكتشاف الفكر</td><td>تصميم للهاتف أولاً، ووضع صوتي، ومسارات موجَّهة</td></tr>
+      <tr><td><b>فريق التحرير</b></td><td>النشر والتصحيح والإشراف على المساعد</td><td>لوحة إدارة بسيطة، وأدوات مراجعة</td></tr>
+    </tbody>
+  </table>
+
+  <h3>خارج النطاق في المرحلة الأولى</h3>
+  <ul class="small" style="columns:3;column-gap:24px;margin-top:4px">
+    <li>تطبيق هاتف أصلي، فالموقع قابل للتثبيت (<bdi>PWA</bdi>).</li>
+    <li>منتدى أو تعليقات عامة.</li>
+    <li>الواجهات بلغات أخرى، كالفرنسية والإنجليزية، وترجمة الكتب.</li>
+    <li>الفتاوى أو الاستشارات الشخصية عبر المساعد.</li>
+    <li>البيع أو الأداء الإلكتروني.</li>
+  </ul>
+</section>
+
+<section class="chapter" id="s03">
+  <span class="marker">QQS03QQ</span>
+  <div class="chapter-head"><span class="no">03</span><div><span class="kicker">قبل أي تطوير</span><h2>المتطلبات المسبقة</h2></div></div>
+
+  <p class="lead">هذان الشرطان يحكمان كل ما بعدهما. ولا يُنصح ببدء التطوير قبل إنجاز الجرد.</p>
+
+  <div class="card pcard" style="margin-bottom:10px">
+    <span class="n">1</span>
+    <div>
+      <h4 class="mt0">جرد المتن</h4>
+      <p class="small">يُنجز الجرد في جدول مشترك. وهو الذي يحدد التخطيط كله: فرقمنة عشرين كتاباً ممسوحاً ضوئياً تختلف بأشهر عن تحويل عشرين كتاباً متوفراً بصيغة Word. والحقول المطلوبة لكل عمل هي:</p>
+      <table class="tbl compact" style="margin-bottom:4px">
+        <thead><tr><th>الحقل</th><th>القيم الممكنة</th></tr></thead>
+        <tbody>
+          <tr><td>العنوان، النوع، السنة، الناشر أو القناة</td><td>نص حر؛ كتاب / مقال / محاضرة / حوار</td></tr>
+          <tr><td>الصيغة المتوفرة</td><td>ملف الناشر (<bdi>Word</bdi> / <bdi>InDesign</bdi>)، PDF نصي، PDF ممسوح، مطبوع فقط، فيديو، صوت</td></tr>
+          <tr><td>الحجم</td><td>عدد الصفحات أو مدة التسجيل</td></tr>
+          <tr><td>الأولوية</td><td>موجة 1، موجة 2، موجة 3</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card pcard">
+    <span class="n">2</span>
+    <div>
+      <h4 class="mt0">تعيين مرجع علمي</h4>
+      <p class="small">يُفضَّل أن يكون من تلاميذ الدكتور البوشيخي المقربين. يصادق على المحتوى والتفريغات وسلوك المساعد، ويشارك في إعداد مجموعة أسئلة التقييم.</p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="s04">
+  <span class="marker">QQS04QQ</span>
+  <div class="chapter-head"><span class="no">04</span><div><span class="kicker">البوصلة</span><h2>مبادئ تجربة المستخدم</h2></div></div>
+
+  <p class="lead">ثمانية مبادئ يُحتكم إليها في كل قرار تصميمي أو تقني. وإذا تعارضت ميزة مع أحدها، قُدِّم المبدأ.</p>
+
+  <div class="grid2">
+    <div class="card pcard"><span class="n">1</span><div><h4 class="mt0">النص أولاً</h4><p class="small">النص هو محور الصفحة: خط عربي متقَن، ولا شيء يشتت القارئ.</p></div></div>
+    <div class="card pcard"><span class="n">2</span><div><h4 class="mt0">كل شيء له عنوان ويُستشهَد به</h4><p class="small">رابط ثابت لكل كتاب وفصل وفقرة، ولكل محاضرة إلى حد الثانية.</p></div></div>
+    <div class="card pcard"><span class="n">3</span><div><h4 class="mt0">المصدر دائماً على بعد نقرة</h4><p class="small">جواب المساعد أو نتيجة البحث تفتح الموضع الدقيق: الصفحة مظللة، أو الفيديو عند الجملة المقصودة.</p></div></div>
+    <div class="card pcard"><span class="n">4</span><div><h4 class="mt0">الاستمرارية</h4><p class="small">متابعة القراءة أو الاستماع من حيث توقف المستخدم، وعلى أي جهاز.</p></div></div>
+    <div class="card pcard"><span class="n">5</span><div><h4 class="mt0">الهاتف أولاً، والشبكة متواضعة</h4><p class="small">التصميم موجّه لهاتف متوسط الأداء على شبكة 4G في المغرب.</p></div></div>
+    <div class="card pcard"><span class="n">6</span><div><h4 class="mt0">رصانة تليق بالمقام</h4><p class="small">لا إعلانات، ولا ألعاب تحفيزية، ولا نوافذ منبثقة. والحركات هادئة وفي خدمة الفهم.</p></div></div>
+    <div class="card pcard"><span class="n">7</span><div><h4 class="mt0">الولوج للجميع</h4><p class="small">مطابقة معيار <bdi>WCAG 2.2 AA</bdi>، ودعم قارئات الشاشة بالعربية، وتصفح كامل بلوحة المفاتيح.</p></div></div>
+    <div class="card pcard"><span class="n">8</span><div><h4 class="mt0">عربية أصيلة لا مترجمة</h4><p class="small">الاتجاه من اليمين إلى اليسار مدروس منذ النماذج الأولى: الأيقونات الاتجاهية، والأرقام، ومزج العربية بالحروف اللاتينية. ولا تُقلب واجهة صُممت أصلاً من اليسار إلى اليمين.</p></div></div>
+  </div>
+
+  <svg class="band" width="100%" height="18" aria-hidden="true"><rect width="100%" height="18" fill="url(#zl)"/></svg>
+
+  <h3>المسارات الأربعة الأساسية</h3>
+  <p class="small">تُصمَّم هذه المسارات أولاً وتُختبر مع مستخدمين حقيقيين، ثم تُبنى بقية الواجهات على أساسها.</p>
+  <div class="flow-label">اقرأ</div>
+  <div class="flow">
+    <div class="step g"><b>الصفحة الرئيسية</b>أو نتيجة بحث</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>صفحة الكتاب</b>الفهرس والملخص</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>القارئ</b>إعدادات، حواشٍ</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g hl"><b>استشهد</b>مرجع ورابط دائم</div>
+  </div>
+  <div class="flow-label">استمع</div>
+  <div class="flow">
+    <div class="step o"><b>فهرس المحاضرات</b>تصفية حسب الموضوع</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o"><b>صفحة المحاضرة</b>الفصول، الملخص</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o"><b>التفريغ المتزامن</b>نقرة على جملة تنقل إليها</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o hl"><b>شارك المقطع</b>رابط بالتوقيت</div>
+  </div>
+  <div class="flow-label">ابحث</div>
+  <div class="flow">
+    <div class="step n"><b>Ctrl+K</b>من أي صفحة</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n"><b>نتائج فورية</b>مجمَّعة حسب النوع</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n hl"><b>الموضع الدقيق</b>فقرة مظللة أو ثانية محددة</div>
+  </div>
+  <div class="flow-label">اسأل</div>
+  <div class="flow">
+    <div class="step bl"><b>سؤال</b>بالفصحى أو الدارجة</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>جواب يُكتب تدريجياً</b>مع إحالات [1] [2]</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>لوحة المصادر</b>مقتطفات قابلة للنقر</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl hl"><b>التحقق في الأصل</b>القارئ أو الفيديو</div>
+  </div>
+</section>
+
+<section class="chapter" id="s05">
+  <span class="marker">QQS05QQ</span>
+  <div class="chapter-head"><span class="no">05</span><div><span class="kicker">التصميم</span><h2>الهوية البصرية ونظام التصميم</h2></div></div>
+
+  <h3 class="mt0">الفكرة: «مجلس العلم»</h3>
+  <p>المقترح جوٌّ من أجواء خزانة علمية مغربية عريقة، بقراءة معاصرة: ورق دافئ، وحبر عميق، ومساحات بيضاء واسعة. ويحضر الإرث المغربي من زليج وخط مغربي في لمسات محسوبة، لا في زخرفة مثقلة.</p>
+  <p class="small muted">تُعرض على صاحب المشروع لوحتان أو ثلاث لوحات إلهام قبل الشروع في أي نموذج. والقيم أدناه نقطة انطلاق تُراجَع في مرحلة التصميم.</p>
+
+  <h3>لوحة الألوان</h3>
+  <div class="swatches">
+    <div class="sw"><div class="chip" style="background:#fbf8f1;border-bottom:1px solid #e6e1d5"></div><div class="meta"><b>ورق عاجي</b>الخلفية<span class="hex">#FBF8F1</span></div></div>
+    <div class="sw"><div class="chip" style="background:#1b1a17"></div><div class="meta"><b>حبر</b>النصوص<span class="hex">#1B1A17</span></div></div>
+    <div class="sw"><div class="chip" style="background:#0c4637"></div><div class="meta"><b>أخضر عميق</b>العناوين والهوية<span class="hex">#0C4637</span></div></div>
+    <div class="sw"><div class="chip" style="background:#0b7d5b"></div><div class="meta"><b>أخضر الزليج</b>اللون الأساسي<span class="hex">#0B7D5B</span></div></div>
+    <div class="sw"><div class="chip" style="background:#b47a1c"></div><div class="meta"><b>مغرة ذهبية</b>اللمسات<span class="hex">#B47A1C</span></div></div>
+    <div class="sw"><div class="chip" style="background:#3461b8"></div><div class="meta"><b>أزرق</b>الإحالات والروابط<span class="hex">#3461B8</span></div></div>
+  </div>
+  <p class="small">الألوان الثلاثة الأخيرة تُستعمل أيضاً في الرسوم البيانية. وقد اختُبرت آلياً للتحقق من تمايزها لدى المصابين بعمى الألوان، ومن تباينها مع الخلفية. والوضع الداكن مصمَّم بألوانه الخاصة، لا بقلب ألوان الوضع الفاتح.</p>
+
+  <h3>الخطوط</h3>
+  <div class="type-spec">
+    <div class="role"><b>العناوين</b>خط كوفي معاصر<br><bdi>Reem Kufi</bdi></div>
+    <div style="font-family:var(--font-display);font-size:24pt;font-weight:600;color:var(--green-deep);line-height:1.4">المحاضرات والكتب والمقالات</div>
+  </div>
+  <div class="type-spec">
+    <div class="role"><b>القراءة الطويلة</b>خط نسخ<br><bdi>Amiri</bdi> أو <bdi>Noto Naskh Arabic</bdi></div>
+    <div style="font-family:var(--font-classic);font-size:14pt;line-height:1.9">نصٌّ تجريبيٌّ لاختبار وضوح القراءة الطويلة بخط النسخ، بأحجام وتباعدات مختلفة، على الهاتف وعلى الحاسوب.</div>
+  </div>
+  <div class="type-spec">
+    <div class="role"><b>الواجهة</b>خط حديث بالعربية واللاتينية<br><bdi>IBM Plex Sans Arabic</bdi></div>
+    <div style="font-size:11.5pt;line-height:1.8">ابحث في المحاضرات · استشهد بهذه الفقرة · <bdi>Rechercher · Citer</bdi></div>
+  </div>
+  <div class="callout green"><span class="title">النص القرآني</span>يُعرض بخط مصحفي مخصص، مثل خطوط مجمع الملك فهد <bdi>(KFGQPC)</bdi>. ويجب التحقق من الرواية المعتمدة في الكتب، ورش أو حفص، واستعمال الخط المناسب لها.</div>
+
+  <h3>الزخرفة والحركة والأيقونات</h3>
+  <div class="grid3">
+    <div class="card"><svg width="100%" height="54" aria-hidden="true" style="display:block;margin-bottom:6px"><rect width="100%" height="54" fill="url(#zl)"/></svg><h4 class="mt0">زخارف الزليج</h4><p class="small">هندسة ثمانية تُولَّد بصيغة <bdi>SVG</bdi>، بتباين خفيف، للفواصل وحالات التحميل ورؤوس الأقسام.</p></div>
+    <div class="card"><h4 class="mt0">الحركة</h4><p class="small">انتقالات قصيرة بين 150 و250 جزءاً من الألف من الثانية، تحترم إعداد تقليل الحركة لدى المستخدم. ولا حركة إلا لتوضيح علاقة أو تغيير حالة.</p></div>
+    <div class="card"><h4 class="mt0">الأيقونات والصور</h4><p class="small">مجموعة أيقونات خطية واحدة، لها نسخ معكوسة للأسهم. وصور شخصية وصور محاضرات عالية الجودة بمعالجة لونية موحّدة.</p></div>
+  </div>
+
+  <h3>مخرجات التصميم</h3>
+  <ul>
+    <li>نظام تصميم في <bdi>Figma</bdi>: الرموز (<bdi>tokens</bdi>)، والمكونات، والحالات، من اليمين إلى اليسار، وبالوضعين الفاتح والداكن.</li>
+    <li>نماذج عالية الدقة لكل قالب، للهاتف وللحاسوب.</li>
+    <li>نموذج تفاعلي للمسارات الأربعة، يُختبر مع 5 إلى 8 مستخدمين.</li>
+    <li>تصدير الرموز إلى الكود (متغيرات <bdi>CSS</bdi>/<bdi>Tailwind</bdi>) كمصدر وحيد للحقيقة.</li>
+  </ul>
+</section>
+
+<section class="chapter" id="s06">
+  <span class="marker">QQS06QQ</span>
+  <div class="chapter-head"><span class="no">06</span><div><span class="kicker">ماذا سنبني</span><h2>النطاق الوظيفي</h2></div></div>
+
+  <h3 class="mt0">خريطة الموقع</h3>
+  <div class="tree">
+    <div class="root">الرئيسية</div>
+    <div class="stem"></div>
+    <div class="branches">
+      <div class="node"><b>السيرة</b><span class="k">المسار والتسلسل الزمني</span><ul><li>السيرة</li><li>الخط الزمني</li><li>الببليوغرافيا</li></ul></div>
+      <div class="node"><b>المحاضرات</b><span class="k">فيديو وصوت</span><ul><li>الفهرس والمرشحات</li><li>صفحة المحاضرة</li><li>السلاسل</li></ul></div>
+      <div class="node"><b>الكتب</b><span class="k">المكتبة والقارئ</span><ul><li>الفهرس</li><li>صفحة الكتاب</li><li>القارئ</li></ul></div>
+      <div class="node"><b>المقالات</b><span class="k">نفس محرك القراءة</span><ul><li>الفهرس</li><li>صفحة المقال</li></ul></div>
+      <div class="node"><b>اسأل</b><span class="k">المساعد الذكي</span><ul><li>المحادثة</li><li>المصادر</li><li>كيف يعمل؟</li></ul></div>
+    </div>
+    <div class="branches" style="grid-template-columns:repeat(4,1fr);border-top:none;padding-top:8px">
+      <div class="node" style="background:var(--ivory)"><b>البحث</b><span class="k">متاح من كل الصفحات</span></div>
+      <div class="node" style="background:var(--ivory)"><b>المصطلحات</b><span class="k">مفاهيم مدروسة <span class="b v2">V2</span></span></div>
+      <div class="node" style="background:var(--ivory)"><b>حسابي</b><span class="k">التقدم، الملاحظات <span class="b v1">V1</span></span></div>
+      <div class="node" style="background:var(--ivory)"><b>عن المنصة</b><span class="k">إشعارات قانونية، اتصال</span></div>
+    </div>
+  </div>
+
+  <h3>الصفحة الرئيسية والسيرة</h3>
+  <table class="tbl">
+    <thead><tr><th style="width:26%">الميزة</th><th>الوصف</th><th class="c" style="width:11%">الأولوية</th></tr></thead>
+    <tbody>
+      <tr><td>افتتاحية قوية</td><td>مقولة مختارة للدكتور البوشيخي تتجدد تحريرياً، مع صورة شخصية، ووصول مباشر إلى «اسأل» وإلى البحث</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>الجديد والمختار</td><td>آخر المحاضرات المضافة، وكتب مختارة، ومقال حديث</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>مسارات موضوعية</td><td>مجموعات مرتبة من المحاضرات والفصول، مثل «مدخل إلى الدراسة المصطلحية»</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>«تابع من حيث توقفت»</td><td>آخر قراءة أو استماع للمستخدم</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>السيرة والخط الزمني</td><td>سيرة سردية وخط زمني تفاعلي: التكوين، التدريس، المؤسسات، المنشورات</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>ببليوغرافيا قابلة للتصدير</td><td>تصدير بصيغتَي <bdi>BibTeX</bdi> و<bdi>RIS</bdi></td><td class="c"><span class="b v1">V1</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>المحاضرات</h3>
+  <table class="tbl">
+    <thead><tr><th style="width:26%">الميزة</th><th>الوصف</th><th class="c" style="width:11%">الأولوية</th></tr></thead>
+    <tbody>
+      <tr><td>الفهرس والمرشحات</td><td>شبكة أو قائمة، ترشيح حسب الموضوع والسلسلة والسنة والمكان والمدة ووجود التفريغ</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>المشغّل</td><td>مشغل يوتيوب خفيف لا يُحمَّل إلا عند النقر، مع فصول مؤقتة، والتحكم في السرعة، والاستئناف التلقائي</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>رابط بالتوقيت واقتباس</td><td>مشاركة لحظة محددة، ونسخ مقطع مع رابطه إلى حد الثانية</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>التفريغ المتزامن</td><td>تظليل الجملة الجارية، والنقر على جملة للانتقال إليها، والبحث داخل التفريغ</td><td class="c"><span class="b v1">V1</span></td></tr>
+      <tr><td>الوضع الصوتي</td><td>ملف صوتي مستضاف: اقتصاد في البيانات، واستماع والشاشة مطفأة</td><td class="c"><span class="b v1">V1</span></td></tr>
+      <tr><td>ملخص ونقاط أساسية</td><td>يولَّد بالذكاء الاصطناعي، ويصادق عليه المرجع العلمي، ويُوسم بذلك</td><td class="c"><span class="b v1">V1</span></td></tr>
+      <tr><td>بودكاست</td><td>خلاصة <bdi>RSS</bdi> صوتية</td><td class="c"><span class="b v1">V1</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>الكتب والمقالات والقارئ <span class="tag">قلب المنتج</span></h3>
+  <table class="tbl">
+    <thead><tr><th style="width:26%">الميزة</th><th>الوصف</th><th class="c" style="width:11%">الأولوية</th></tr></thead>
+    <tbody>
+      <tr><td>نص حقيقي لا ملف PDF</td><td>نص يتكيف مع الشاشة، قابل للتحديد والفهرسة</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>إعدادات القراءة</td><td>حجم الخط، تباعد الأسطر، عرض العمود، الوضع الفاتح أو الورقي أو الليلي، مع حفظ الاختيارات</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>ترقيم الطبعة الورقية</td><td>رقم الصفحة الأصلية في الهامش (ص 45) للاستشهاد بالطبعة المطبوعة</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>الحواشي والآيات</td><td>حواشٍ في نافذة صغيرة، وآيات بخط مصحفي مع مرجع السورة والآية، وتمييز الأحاديث والاقتباسات</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>زر «استشهد»</td><td>مرجع منسَّق (المؤلف، العنوان، الناشر، السنة، الصفحة) مع رابط دائم للفقرة</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>الصفحة الأصلية</td><td>عرض صورة الصفحة الممسوحة بجانب النص، للثقة والتحقق</td><td class="c"><span class="b v1">V1</span></td></tr>
+      <tr><td>التظليل والملاحظات</td><td>مع المزامنة لمن لديه حساب، أو محلياً لمن ليس له حساب</td><td class="c"><span class="b v1">V1</span></td></tr>
+      <tr><td>القراءة دون اتصال</td><td>تنزيل كتاب داخل التطبيق التقدمي</td><td class="c"><span class="b v2">V2</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>البحث</h3>
+  <table class="tbl">
+    <thead><tr><th style="width:26%">الميزة</th><th>الوصف</th><th class="c" style="width:11%">الأولوية</th></tr></thead>
+    <tbody>
+      <tr><td>بحث فوري شامل</td><td>اختصار <bdi>Ctrl+K</bdi>، ونتائج مجمعة حسب النوع، ومقتطف مظلل، ورابط إلى الفقرة أو الثانية</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>تطبيع الكتابة العربية</td><td>تجاهل التشكيل والتطويل، وتوحيد (أ إ آ ا) و(ى ي) و(ة ه)، والتسامح مع الأخطاء الإملائية</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>المرشحات والبحث الحرفي</td><td>حسب النوع والعمل والموضوع والفترة، والعبارة الدقيقة بين علامتي تنصيص</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>البحث بالمعنى</td><td>نفس فهارس المساعد الذكي</td><td class="c"><span class="b v1">V1</span></td></tr>
+      <tr><td>البحث بالجذر</td><td>مثلاً (ص-ل-ح) تعطي: صلح، إصلاح، صالح… بمحلل صرفي مثل <bdi>CAMeL Tools</bdi></td><td class="c"><span class="b v2">V2</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>الحساب الشخصي والمصطلحات</h3>
+  <table class="tbl">
+    <thead><tr><th style="width:26%">الميزة</th><th>الوصف</th><th class="c" style="width:11%">الأولوية</th></tr></thead>
+    <tbody>
+      <tr><td>الحساب الشخصي</td><td>دخول دون كلمة مرور (رابط بالبريد) أو عبر Google، ومزامنة التقدم والعلامات والملاحظات، وتصديرها</td><td class="c"><span class="b v1">V1</span></td></tr>
+      <tr><td>معجم المصطلحات</td><td>بطاقة لكل مفهوم: تعريفاته، ومواضع وروده في الكتب والمحاضرات، والمفاهيم المرتبطة به</td><td class="c"><span class="b v2">V2</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>لوحة الإدارة</h3>
+  <table class="tbl">
+    <thead><tr><th style="width:26%">الميزة</th><th>الوصف</th><th class="c" style="width:11%">الأولوية</th></tr></thead>
+    <tbody>
+      <tr><td>إدارة المحتوى</td><td>المحاضرات، الكتب، الفصول، المقالات، المواضيع، السلاسل، المسارات، مع المسودات وسجل النسخ</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>منصة المراجعة</td><td>صورة الصفحة بجانب نص التعرف الضوئي، أو الصوت بجانب التفريغ، مع حالة لكل صفحة أو مقطع: للمراجعة، رُوجع، صودق عليه</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>متابعة خط المعالجة</td><td>حالة كل عمل: التعرف الضوئي، المراجعة، الفهرسة، المتجهات</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>الإشراف على المساعد</td><td>سجل الأسئلة دون هوية أصحابها، والأجوبة السيئة التقييم، والأسئلة التي لا جواب لها</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+      <tr><td>الأدوار</td><td>مدير، محرر، مراجع، مرجع علمي</td><td class="c"><span class="b mvp">MVP</span></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="chapter" id="s07">
+  <span class="marker">QQS07QQ</span>
+  <div class="chapter-head"><span class="no">07</span><div><span class="kicker">رسم توضيحي</span><h2>تصور أولي للواجهات</h2></div></div>
+
+  <p class="lead">رسوم هيكلية توضح روح الشاشات الثلاث الأهم على الهاتف. والنصوص فيها أمثلة توضيحية لا تُنسب إلى الدكتور البوشيخي. أما التصميم النهائي فهو من مخرجات مرحلة التصميم.</p>
+
+  <div class="phones">
+    <!-- Le lecteur -->
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="bar-top"><span>عنوان الكتاب</span><span class="ic">☰ Aa ⌕</span></div>
+        <div class="body">
+          <div style="font-family:var(--font-display);font-size:9pt;color:var(--green-deep);margin-bottom:4px;word-spacing:.15em">الفصل الأول: في مفهوم المصطلح</div>
+          <div class="reading">
+            <span class="pg">ص 45</span>
+            نصٌّ تجريبيٌّ يمثّل فقرةً من الكتاب كما ستظهر في القارئ، بخطِّ نسخٍ واضحٍ وتباعدٍ مريح<span class="fn">١</span>. <span class="hl">وهذه جملةٌ ظلّلها القارئُ ليعود إليها</span> لاحقاً من صفحة ملاحظاته.
+            <br><span class="verse">﴿ موضع الآية بالخط المصحفي ﴾</span>
+            ثم يستمرّ النصُّ بفقرةٍ أخرى، لكلّ فقرةٍ منها رابطٌ دائمٌ يمكن نسخه والاستشهاد به.
+          </div>
+        </div>
+        <div class="tools"><span><i></i>الفهرس</span><span><i></i>ظلّل</span><span><i></i>استشهد</span><span><i></i>اسأل الكتاب</span></div>
+      </div>
+      <div class="cap"><b>القارئ</b>ترقيم الطبعة الورقية، وحواشٍ، وآيات مميزة، وزر «استشهد»</div>
+    </div>
+
+    <!-- La conférence -->
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="bar-top"><span>عنوان المحاضرة</span><span class="ic">⇪ ♫</span></div>
+        <div class="body">
+          <div class="video"><div class="play"></div><div class="prog"></div></div>
+          <div class="tabs"><span class="on">التفريغ</span><span>الفصول</span><span>الملخص</span></div>
+          <div class="seg"><span class="t">12:02</span><span>نص تجريبي لمقطع سابق من التفريغ.</span></div>
+          <div class="seg on"><span class="t">12:34</span><span><b>الجملة الجارية مظللة</b> وتتابع الصوت تلقائياً.</span></div>
+          <div class="seg"><span class="t">12:51</span><span>النقر على أي جملة ينقل الفيديو إليها.</span></div>
+          <div class="seg"><span class="t">13:10</span><span>مقطع لاحق يمكن مشاركته برابط بالتوقيت.</span></div>
+          <div style="margin-top:6px"><span class="chip">الدراسة المصطلحية</span><span class="chip">المنهج</span></div>
+        </div>
+      </div>
+      <div class="cap"><b>صفحة المحاضرة</b>تفريغ متزامن، وفصول، ووضع صوتي، ومشاركة لحظة محددة</div>
+    </div>
+
+    <!-- L'assistant -->
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="bar-top"><span>اسأل</span><span class="ic">⟲</span></div>
+        <div class="body">
+          <div class="q">ما المقصود بالدراسة المصطلحية؟</div>
+          <div class="a">
+            <span class="muted">(مثال توضيحي)</span> يبيّن الدكتور البوشيخي في كتابه… أنّ… <span class="cite">1</span>
+            ويضيف في محاضرته… <span class="cite">2</span>
+            <div class="src"><b>1</b> كتاب: (العنوان) — ص 45</div>
+            <div class="src"><b>2</b> محاضرة: (العنوان) — <bdi>12:34</bdi></div>
+            <div style="margin-top:4px;color:var(--muted);font-size:6.5pt">👍 👎 · نسخ · مشاركة</div>
+          </div>
+          <div class="disc">مساعد آلي يجيب من نصوص الدكتور البوشيخي — تحقق دائماً من المصدر</div>
+        </div>
+        <div class="input">اكتب سؤالك…</div>
+      </div>
+      <div class="cap"><b>المساعد «اسأل»</b>جواب يُكتب تدريجياً، وإحالات قابلة للنقر نحو الصفحة أو الثانية</div>
+    </div>
+  </div>
+
+  <div class="callout green" style="margin-top:16px">
+    <span class="title">التفاعلات المميزة للمنصة</span>
+    <ul class="mt0" style="margin-bottom:0">
+      <li><b>من الإحالة إلى الأصل:</b> كل رقم إحالة في جواب المساعد يفتح القارئ على الفقرة مظللة، أو المحاضرة على الثانية المقصودة.</li>
+      <li><b>التفريغ الحي:</b> يتابع النصُّ الصوتَ، والنقر على النص يحرك الصوت.</li>
+      <li><b>بطاقات الاقتباس:</b> صورة أنيقة لمقتطف مع مرجعه، جاهزة للمشاركة على الشبكات الاجتماعية <span class="b v1">V1</span>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="chapter" id="s08">
+  <span class="marker">QQS08QQ</span>
+  <div class="chapter-head"><span class="no">08</span><div><span class="kicker">الذكاء الاصطناعي</span><h2>المساعد الذكي «اسأل»</h2></div></div>
+
+  <h3 class="mt0">التموضع: قرار يحسمه صاحب المشروع</h3>
+  <p>الفكرة الأولى أن تُطرح الأسئلة «كأنها تُطرح على الدكتور البوشيخي نفسه». وهذه أدق نقطة في المشروع. فالنموذج اللغوي قد يصوغ جملة معقولة لم يقلها العالِم قط، فإذا كُتبت بصيغة المتكلم نُسبت إليه. وفي سياق ديني وعلمي، قد يكفي نسبٌ خاطئ واحد يتداوله الناس على الشبكات للإضرار بسمعته وبسمعة المشروع.</p>
+  <div class="grid2">
+    <div class="card" style="border-color:var(--green);border-width:1.5px">
+      <h4 class="mt0">الخيار (أ): مساعد التراث <span class="b mvp">المقترح</span></h4>
+      <p class="small">يجيب بصيغة الغائب: «يرى الدكتور البوشيخي في كتابه…». ينقل عباراته <b>بحروفها</b>، ويحيل دائماً إلى المصدر.</p>
+      <p class="small"><b>التقييم:</b> أمين، قابل للتحقق، يمكن الدفاع عنه. ويبقى «صوت» العالِم حاضراً من خلال نصوصه المنقولة بدقة.</p>
+    </div>
+    <div class="card">
+      <h4 class="mt0">الخيار (ب): صيغة المتكلم <span class="b v2">غير مستحسن</span></h4>
+      <p class="small">يجيب كأنه العالِم: «أرى أن…».</p>
+      <p class="small"><b>الشروط:</b> تنبيه دائم «ذكاء اصطناعي — ليس كلام الدكتور مباشرة»، والإحالة إلى المصادر إلزامية دائماً.</p>
+    </div>
+  </div>
+  <div class="callout red"><span class="title">قاعدة ثابتة في الحالتين</span>لا جواب دون مصدر من المتن. وإذا لم تتناول الأعمالُ السؤالَ، صرّح المساعد بذلك.</div>
+
+  <h3>المتن</h3>
+  <ul>
+    <li>لا يدخل المتن إلا المحتوى المصادَق عليه: الكتب والمقالات المراجَعة، والتفريغات المراجَعة. فلا بحث في الإنترنت، ولا تُقدَّم المعارف العامة للنموذج على أنها رأي العالِم.</li>
+    <li>يحتفظ كل جزء مفهرس ببياناته الوصفية:
+      <ul>
+        <li>للنص المكتوب: العمل، والفصل، والصفحة المطبوعة، والفقرة.</li>
+        <li>للمحاضرة: المحاضرة، وتوقيت البداية والنهاية.</li>
+        <li>في الحالتين: التاريخ والموضوع.</li>
+      </ul>
+    </li>
+    <li>الآيات المستشهد بها تُقارَن آلياً بنص قرآني مرجعي، مثل <bdi>Tanzil</bdi>، لكشف أخطاء التعرف الضوئي أو التفريغ.</li>
+  </ul>
+
+  <h3>خط الاسترجاع والتوليد</h3>
+  <div class="flow-label">الفهرسة: مرة واحدة لكل عمل مصادق عليه</div>
+  <div class="flow">
+    <div class="step o"><b>نص مصادق عليه</b>كتاب، مقال، تفريغ</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>تقطيع حسب البنية</b>من 300 إلى 800 وحدة نصية<span class="k">فصل ← قسم ← فقرات</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>إثراء سياقي</b>جملة تحدد موقع كل جزء<span class="k"><bdi>Claude Haiku 5.5</bdi> · دفعات</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g hl"><b>فهرس مزدوج</b>متجهات + <bdi>BM25</bdi><span class="k"><bdi>pgvector</bdi> · فهرس معجمي</span></div>
+  </div>
+  <div class="keep"><div class="flow-label">الإجابة: عند كل سؤال</div>
+  <div class="flow">
+    <div class="step n"><b>السؤال</b>بالفصحى أو الدارجة</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>تحليل وإعادة صياغة</b>صيغ بحث بالفصحى<span class="k"><bdi>Claude Haiku 5.5</bdi></span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>بحث هجين</b>نحو 50 مرشحاً</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>إعادة ترتيب</b>من 8 إلى 12 جزءاً</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>التوليد مع الإحالات</b>ميزة <bdi>Citations</bdi><span class="k"><bdi>Claude Haiku 5.5</bdi></span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n hl"><b>تحقق</b>لا جواب بلا مصدر</div>
+  </div></div>
+  <ul class="small">
+    <li>يُحفظ جوهر التعليمات الثابتة في الذاكرة المؤقتة (<bdi>prompt caching</bdi>) لخفض التكلفة وزمن الاستجابة.</li>
+    <li>تُستعمل ميزة <bdi>Citations</bdi> في واجهة Anthropic البرمجية، فتُربط كل جملة في الجواب بالجزء الذي تستند إليه، ويضاف إليها تحقق خاص بنا لا يرتبط بمزوّد معين (انظر أدناه).</li>
+    <li>يجيب المساعد بالعربية الفصحى ولو طُرح السؤال بالدارجة، وتبقى النصوص المستشهد بها بحروفها.</li>
+    <li>يتذكر المساعد سياق المحادثة: يُعاد صوغ سؤال المتابعة سؤالاً مستقلاً قبل البحث.</li>
+    <li>رفض النموذج لطلب ما (<bdi>stop_reason: refusal</bdi>) يعالَج بنموذج احتياطي آلي، مع رسالة واضحة للمستخدم.</li>
+  </ul>
+
+  <h3>الضوابط</h3>
+  <div class="grid2">
+    <div class="card"><h4 class="mt0">المضمون</h4><ul class="small mt0" style="margin-bottom:0"><li>طلبات الفتوى الشخصية، والسياسة الجارية، والمواضيع الخارجة عن الأعمال: جواب نموذجي مهذب مع توجيه مناسب.</li><li>لا اقتباس ولا مرجع مختلَق.</li><li>نص السؤال معطًى لا تعليمات، حمايةً من حقن الأوامر.</li></ul></div>
+    <div class="card"><h4 class="mt0">الاستعمال والخصوصية</h4><ul class="small mt0" style="margin-bottom:0"><li>حد للطلبات، مثلاً 20 سؤالاً يومياً دون حساب.</li><li><bdi>Cloudflare Turnstile</bdi> ضد الروبوتات، وسقف شهري للميزانية مع تنبيه.</li><li>سجلات دون معطيات شخصية، بمدة احتفاظ محددة، مع الإشارة إلى مزود الذكاء الاصطناعي في سياسة الخصوصية.</li></ul></div>
+  </div>
+
+  <h3>التقييم: شرط الإطلاق</h3>
+  <p class="small">مجموعة مرجعية من 150 إلى 200 سؤال تُعَدّ مع المرجع العلمي: أسئلة سهلة وصعبة، وأسئلة فخ من خارج المتن، وأسئلة بالدارجة. ويُذكر مع كل سؤال المصدر المنتظر. وتعاد المجموعة آلياً عند كل تغيير في التعليمات أو النموذج أو التقطيع، وتُتتبَّع كل الطلبات في <bdi>Langfuse</bdi>.</p>
+  <div class="grid3">
+    <div class="stat accent"><div class="v">0</div><div class="l">إحالة مختلَقة. أي إحالة لا وجود لها في المتن تمنع الإطلاق</div></div>
+    <div class="stat accent"><div class="v">≥ 90%</div><div class="l">من الأجوبة يحكم المقيّمون بأمانتها للمصادر</div></div>
+    <div class="stat accent"><div class="v">≥ 90%</div><div class="l">امتناع صحيح عن الإجابة في أسئلة الفخ من خارج المتن</div></div>
+  </div>
+
+  <h3>النماذج: ثلاثة خيارات بحسب الحجم</h3>
+  <p class="small">المساعد لا يحتاج أقوى نموذج متاح. فجودة الجواب في هذا النوع من المساعدات تأتي أساساً من دقة استرجاع المقاطع، أما النموذج فيصوغ الجواب من نصوص تُقدَّم له ويحيل إليها. لذلك يُعتمد نموذج خفيف، ويُبنى المساعد على طبقة مستقلة عن المزوّد، حتى يكون تغيير النموذج تعديلاً في الإعدادات لا إعادة بناء.</p>
+  <div class="grid3">
+    <div class="card" style="border-color:var(--green);border-width:1.5px">
+      <h4 class="mt0"><bdi>Claude Haiku 5.5</bdi> <span class="b mvp">الخيار الرئيسي</span></h4>
+      <p class="small"><b>لماذا:</b></p>
+      <ul class="small mt0">
+        <li>الأقل تكلفة: نحو <bdi>$0.002</bdi> للسؤال، أي قرابة 20 دولاراً لكل 10,000 سؤال.</li>
+        <li>ميزة الإحالات (<bdi>Citations</bdi>) مدمجة، والذاكرة المؤقتة للتعليمات، والمعالجة بالدفعات للإثراء السياقي.</li>
+        <li>نموذج واحد لكل مراحل المساعد: التحليل، والإثراء، والتوليد. فحساب واحد وفاتورة واحدة.</li>
+        <li>سريع، فيبدأ الجواب في الظهور بسرعة.</li>
+      </ul>
+      <p class="small"><b>حدوده:</b> جودته في الفصحى تُثبَت بالتقييم قبل الإطلاق، والاعتماد على مزوّد واحد تخففه الطبقة المستقلة عن المزوّد.</p>
+    </div>
+    <div class="card">
+      <h4 class="mt0"><bdi>Qwen</bdi> <span class="b v1">بديل</span></h4>
+      <p class="small"><b>لماذا:</b></p>
+      <ul class="small mt0">
+        <li>قوي في اللغات غير الإنجليزية، ومنها العربية.</li>
+        <li>تكلفة قريبة من Haiku: نحو 17 دولاراً لكل 10,000 سؤال مع <bdi>Qwen Flash</bdi>، ونحو 45 مع <bdi>Qwen Plus</bdi>.</li>
+        <li>أوزانه مفتوحة (رخصة <bdi>Apache 2.0</bdi>)، فالعائلة نفسها تصلح للاستضافة الذاتية لاحقاً دون تغيير في السلوك.</li>
+        <li>متاح عبر <bdi>Alibaba Cloud</bdi> أو مزوّدين آخرين مثل <bdi>Together</bdi>.</li>
+      </ul>
+      <p class="small"><b>حدوده:</b> لا ميزة إحالات مدمجة، فنعتمد تحققنا الخاص. والمعطيات تُعالَج خارج المغرب (سنغافورة أو الولايات المتحدة)، والأسعار تتغير كثيراً.</p>
+    </div>
+    <div class="card">
+      <h4 class="mt0">نموذج مفتوح مستضاف ذاتياً <span class="b v2">فوق 100,000 سؤال شهرياً</span></h4>
+      <p class="small"><b>لماذا:</b></p>
+      <ul class="small mt0">
+        <li>تكلفة ثابتة لا تتغير بعدد الأسئلة: عند 100,000 سؤال شهرياً تبلغ تكلفة Haiku نحو 200 دولار، وهي تكلفة خادم <bdi>GPU</bdi> أولي.</li>
+        <li>المعطيات تبقى على خادمنا، ويمكن أن يكون في المغرب.</li>
+        <li>استقلال تام عن أي مزوّد، ولا حدود خارجية للطلبات.</li>
+      </ul>
+      <p class="small"><b>حدوده:</b> يحتاج خبرة تشغيل (تحديثات، مراقبة، توفر)، والنماذج الصغيرة أضعف في الفصحى. ونموذج أكبر يحتاج خادماً أغلى، فترتفع عتبة الربح. ولا يُعتمد إلا إذا اجتاز التقييم نفسه.</p>
+    </div>
+  </div>
+
+  <div class="callout"><span class="title">إحالات يتحقق منها المساعد بنفسه</span>لكل جزء من المتن معرّف ثابت. يُطلب من النموذج أن يحيل إلى هذه المعرّفات، ثم يتحقق الخادم من أن كل إحالة تطابق جزءاً مسترجعاً فعلاً، ويرفض الجواب إن لم تطابق. وبهذا تبقى قاعدة «لا جواب بلا مصدر» قائمة مهما كان النموذج.</div>
+
+  <div class="chart">
+    <p class="ct">التكلفة الشهرية حسب عدد الأسئلة: Haiku مقابل خادم GPU خاص</p>
+    <p class="cs">بالدولار الأمريكي. فرضية: نحو 8,000 وحدة سياق و1,000 وحدة مخرجات لكل سؤال، أي قرابة <bdi>$0.002</bdi> للسؤال مع Haiku. والخادم الخاص تكلفته ثابتة، نحو 200 دولار لخادم أولي</p>
+    <div class="legend"><span><i style="background:var(--blue)"></i><bdi>Claude Haiku 5.5</bdi></span><span><i style="background:var(--ochre)"></i>خادم GPU خاص</span></div>
+    <div class="hbar" style="--max:500">
+      <div class="lab"><b>10,000</b> سؤال / شهر</div><div class="trk"><div class="bar bl" style="--v:20"></div><span class="val">20</span></div>
+      <div class="lab"></div><div class="trk"><div class="bar o" style="--v:200"></div><span class="val">200</span></div>
+      <div class="lab"><b>50,000</b> سؤال / شهر</div><div class="trk"><div class="bar bl" style="--v:100"></div><span class="val">100</span></div>
+      <div class="lab"></div><div class="trk"><div class="bar o" style="--v:200"></div><span class="val">200</span></div>
+      <div class="lab"><b>100,000</b> سؤال / شهر</div><div class="trk"><div class="bar bl" style="--v:200"></div><span class="val">200</span></div>
+      <div class="lab"></div><div class="trk"><div class="bar o" style="--v:200"></div><span class="val">200</span></div>
+      <div class="lab"><b>250,000</b> سؤال / شهر</div><div class="trk"><div class="bar bl" style="--v:500"></div><span class="val">500</span></div>
+      <div class="lab"></div><div class="trk"><div class="bar o" style="--v:200"></div><span class="val">200</span></div>
+    </div>
+    <p class="src">أسعار تقريبية (نونبر 2026) تؤكَّد عند التعاقد. والخادم الأولي (نحو 20 جيغا من ذاكرة GPU) لا يشغّل إلا نماذج صغيرة، فإن احتاج النموذج المختار خادماً أكبر ارتفعت عتبة الربح. ويحسم الاختيارَ التقييمُ: تمر الخيارات الثلاثة على مجموعة الأسئلة نفسها، ويُعتمد الأقل تكلفة الذي يبلغ العتبات.</p>
+  </div>
+</section>
+
+<section class="chapter" id="s09">
+  <span class="marker">QQS09QQ</span>
+  <div class="chapter-head"><span class="no">09</span><div><span class="kicker">المسار الحرج</span><h2>جمع المحتوى ومعالجته</h2></div></div>
+
+  <p class="lead">أطول ورش في المشروع ليس الموقع، بل تحويل التراث إلى نص موثوق ومهيكل. ولذلك ينطلق هذا الورش منذ بداية المشروع، ويستمر بالتوازي مع التصميم والتطوير.</p>
+
+  <h3 class="mt0">1. جمع المحتوى</h3>
+  <div class="grid3">
+    <div class="card"><h4 class="mt0">الكتب والمقالات</h4><p class="small">يُطلب من الناشرين ملفهم الأصلي (<bdi>Word</bdi>/<bdi>InDesign</bdi>)، لأنه يغني عن التعرف الضوئي. فإن تعذّر فملف PDF. وإلا فمسح ضوئي بدقة <bdi>400 dpi</bdi>.</p></div>
+    <div class="card"><h4 class="mt0">المحاضرات</h4><p class="small">جرد القنوات والروابط، ثم تنزيل الصوت والصورة بأفضل جودة متاحة، وحفظ الأصل.</p></div>
+    <div class="card"><h4 class="mt0">السيرة والوثائق</h4><p class="small">صور، وشهادات، ومراحل المسار، وأغلفة الكتب، وفهارسها، وتواريخ المحاضرات وأماكنها.</p></div>
+  </div>
+  <p class="small">تُحفظ كل المصادر الأصلية في أرشيف آمن بنسختين، إحداهما خارج الموقع، قبل أي معالجة.</p>
+
+  <h3>2. معالجة الكتب والمقالات</h3>
+  <div class="flow">
+    <div class="step o"><b>المصدر</b>ملف الناشر أو صور الصفحات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>التعرف الضوئي</b>المحرك الفائز في المقارنة</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>الهيكلة</b>عناوين، فقرات، حواشٍ، آيات، أرقام الصفحات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>تصحيح آلي</b>مقارنة الآيات، وتعليم المواضع المشكوك فيها</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o"><b>مراجعة بشرية</b>صفحة بصفحة</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n hl"><b>المصادقة والنشر</b>ثم الفهرسة</div>
+  </div>
+  <p class="small"><b>مقارنة محركات التعرف الضوئي</b> على 20 صفحة تمثيلية، بين محركين أو ثلاثة: مثلاً <bdi>Google Document AI</bdi>، و<bdi>Azure Document Intelligence</bdi>، وتعرف ضوئي بنموذج رؤية. والمعيار نسبة الخطأ في الحروف، وجودة التعامل مع الحواشي والآيات والتخطيط.</p>
+
+  <h3>3. معالجة المحاضرات</h3>
+  <div class="flow">
+    <div class="step o"><b>الصوت الأصلي</b>بعد الجرد والتنزيل</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>تفريغ آلي</b>مقاطع مؤقتة بالثانية</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>معالجة لاحقة</b>ترقيم، فقرات، آيات، فصل الأسئلة، فصول، ملخص</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o"><b>مراجعة بشرية</b>الصوت والنص متزامنان</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n hl"><b>المصادقة والنشر</b>تفريغ متزامن، بحث، مساعد</div>
+  </div>
+  <p class="small"><b>مقارنة محركات التفريغ</b> على 30 دقيقة تمثيلية تجمع الفصحى ومقاطع بالدارجة وأسئلة الجمهور، بين محركين أو ثلاثة: مثلاً <bdi>Whisper large-v3</bdi> مستضافاً ذاتياً، وواجهة أو اثنتان تجاريتان. والمعيار نسبة الخطأ ودقة التوقيت.</p>
+
+  <h3>4. الصيغة المحورية: مصدر واحد لكل الاستعمالات</h3>
+  <p class="small">يُخزَّن كل عمل في ملف <bdi>JSON</bdi> مقسم إلى كتل. ولكل كتلة نوع، ونص، والصفحة الأصلية، ومعرّف ثابت للفقرة. وهذه الصيغة محفوظة بنسخ متتابعة، وتغذي القارئ والبحث والمساعد والتصدير (<bdi>EPUB</bdi> و<bdi>PDF</bdi> في <span class="b v2">V2</span>).</p>
+<pre class="code"><span class="c">// مثال مختصر — صيغة محورية لكتاب</span>
+{
+  "work": "book-0007",  "edition": "<span class="c">ط 1</span>",  "version": 3,
+  "blocks": [
+    { "id": "b-0451", "type": "heading",   "level": 2, "page": 45, "text": "<span class="s">…</span>" },
+    { "id": "b-0452", "type": "paragraph", "page": 45, "text": "<span class="s">…</span>", "notes": ["n-031"] },
+    { "id": "b-0453", "type": "verse",     "page": 45, "surah": 2, "ayah": 31, "verified": true },
+    { "id": "n-031",  "type": "footnote",  "page": 45, "text": "<span class="s">…</span>" }
+  ],
+  "review": { "status": "validated", "by": "<span class="s">reviewer-02</span>", "at": "2027-01-12" }
+}</pre>
+
+  <h3>5. المراجعة البشرية</h3>
+  <p class="small">المراجعة البشرية للنصوص والتفريغات هي أثقل عمل في المشروع، ويتوقف حجمها على نتائج الجرد. لذلك تُقاس على عينة من الصفحات والمحاضرات قبل أي تخطيط. ويتولاها فريق من 3 إلى 6 مراجعين، طلبةٍ يُكوَّنون على دليل المراجعة، ويصادق المرجع العلمي على عملهم.</p>
+  <div class="callout"><span class="title">النشر على موجات</span>تُنشر أولاً الأعمال الكبرى والمحاضرات الأكثر مشاهدة (الموجة 1)، ثم يغتني الموقع والمساعد تدريجياً (الموجتان 2 و3). ولا ينتظر الإطلاقُ اكتمالَ المتن كله.</div>
+</section>
+
+<section class="chapter" id="s10">
+  <span class="marker">QQS10QQ</span>
+  <div class="chapter-head"><span class="no">10</span><div><span class="kicker">كيف سنبني</span><h2>البنية التقنية</h2></div></div>
+
+  <h3 class="mt0">المخطط العام</h3>
+  <div class="layers">
+    <div class="layer tint-n">
+      <div class="lt">المستخدمون</div>
+      <div class="boxes">
+        <div class="box"><b>متصفح الهاتف والحاسوب</b><span class="k">واجهة عربية</span></div>
+        <div class="box"><b>التطبيق التقدمي</b><span class="k"><bdi>PWA</bdi> قابل للتثبيت</span></div>
+        <div class="box"><b>محركات البحث والشبكات</b><span class="k">بيانات منظمة · صور مشاركة</span></div>
+        <div class="box"><b>فريق التحرير</b><span class="k">لوحة الإدارة</span></div>
+      </div>
+    </div>
+    <div class="down"><svg><use href="#arrow-down"/></svg></div>
+    <div class="layer tint-n">
+      <div class="lt">الحافة — <bdi>Vercel</bdi> و<bdi>Cloudflare</bdi> (العرض المجاني)</div>
+      <div class="boxes">
+        <div class="box"><b>DNS</b><span class="k">Cloudflare، دون وكيل</span></div>
+        <div class="box"><b>CDN</b><span class="k">شبكة Vercel العالمية</span></div>
+        <div class="box"><b>WAF</b><span class="k">جدار حماية Vercel</span></div>
+        <div class="box"><b>Turnstile</b><span class="k">Cloudflare، مكافحة الروبوتات</span></div>
+      </div>
+    </div>
+    <div class="down"><svg><use href="#arrow-down"/></svg></div>
+    <div class="layer tint-g">
+      <div class="lt">التطبيق — <bdi>Next.js</bdi> + <bdi>TypeScript</bdi> (على <bdi>Vercel</bdi>)</div>
+      <div class="boxes">
+        <div class="box"><b>الموقع العام</b><span class="k">صفحات ثابتة ومحدَّثة تدريجياً <bdi>(SSG/ISR)</bdi></span></div>
+        <div class="box"><b>واجهات API</b><span class="k">المحتوى، الحساب، البحث</span></div>
+        <div class="box"><b>خدمة المحادثة</b><span class="k">بث الأجوبة · الاسترجاع</span></div>
+        <div class="box"><b>لوحة الإدارة</b><span class="k"><bdi>Payload CMS 3</bdi> مدمج</span></div>
+      </div>
+    </div>
+    <div class="down"><svg><use href="#arrow-down"/></svg></div>
+    <div class="layer tint-b">
+      <div class="lt">البيانات والخدمات</div>
+      <div class="boxes">
+        <div class="box"><b>PostgreSQL + pgvector</b><span class="k">المحتوى، الحسابات، المتجهات</span></div>
+        <div class="box"><b>Meilisearch</b><span class="k">البحث النصي</span></div>
+        <div class="box"><b>Cloudflare R2</b><span class="k">PDF، صوت، صور، مسوحات</span></div>
+        <div class="box"><b>Claude Haiku</b><span class="k">Anthropic · بديل: Qwen</span></div>
+        <div class="box"><b>Resend</b><span class="k">البريد</span></div>
+      </div>
+    </div>
+    <div class="down"><svg style="transform:rotate(180deg)"><use href="#arrow-down"/></svg></div>
+    <div class="layer tint-o">
+      <div class="lt">خط المعالجة — <bdi>Python</bdi> (مهام في الخلفية على خادم <bdi>VPS</bdi>): يكتب المحتوى والأجزاء والمتجهات في قاعدة البيانات</div>
+      <div class="boxes">
+        <div class="box"><b>التعرف الضوئي</b></div>
+        <div class="box"><b>التفريغ الصوتي</b></div>
+        <div class="box"><b>الهيكلة</b><span class="k">الصيغة المحورية</span></div>
+        <div class="box"><b>الإثراء السياقي</b></div>
+        <div class="box"><b>المتجهات</b></div>
+        <div class="box"><b>التقييم</b></div>
+      </div>
+    </div>
+  </div>
+
+  <h3>اختيار التقنيات</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:17%">الطبقة</th><th style="width:27%">الاختيار</th><th>السبب</th><th style="width:16%">البديل</th></tr></thead>
+    <tbody>
+      <tr><td><b>إطار الويب</b></td><td><bdi>Next.js (App Router)</bdi>، <bdi>React</bdi>، <bdi>TypeScript</bdi> صارم</td><td>عرض من الخادم وصفحات ثابتة لفهرسة محركات البحث والسرعة، وبث للمحادثة، ومنظومة ناضجة</td><td><bdi>Nuxt</bdi>، <bdi>SvelteKit</bdi>، <bdi>Astro</bdi></td></tr>
+      <tr><td><b>التنسيق والمكونات</b></td><td><bdi>Tailwind CSS v4</bdi>، <bdi>Radix UI</bdi> / <bdi>shadcn/ui</bdi>، <bdi>Motion</bdi></td><td>خصائص منطقية تخدم الاتجاه من اليمين إلى اليسار، ومكونات متاحة للجميع، ونظام تصميم مترجم إلى كود</td><td><bdi>CSS Modules</bdi></td></tr>
+      <tr><td><b>إدارة المحتوى</b></td><td><bdi>Payload CMS 3</bdi> داخل تطبيق Next.js</td><td>مفتوح المصدر، بلغة TypeScript، يعمل مع PostgreSQL، ويدعم مكونات إدارة مخصصة مثل منصة المراجعة</td><td><bdi>Strapi</bdi>، <bdi>Sanity</bdi></td></tr>
+      <tr><td><b>قاعدة البيانات</b></td><td><bdi>PostgreSQL 16+</bdi> مع <bdi>pgvector</bdi>، على Neon (مجاني دون 1 جيغا) أو Supabase</td><td>قاعدة واحدة للمحتوى والحسابات والمتجهات، وهي كافية لهذا الحجم</td><td><bdi>Qdrant</bdi> منفصل</td></tr>
+      <tr><td><b>البحث النصي</b></td><td><bdi>Meilisearch</bdi></td><td>مفتوح المصدر ومجاني، مستضاف على خادمنا. نتائج فورية، وتسامح مع الأخطاء، وتطبيع للعربية، ومرشحات</td><td><bdi>Typesense</bdi>، <bdi>OpenSearch</bdi></td></tr>
+      <tr><td><b>المتجهات وإعادة الترتيب</b></td><td><bdi>BGE-M3</bdi> و<bdi>bge-reranker-v2-m3</bdi>، مستضافان على خادمنا</td><td>مفتوحا المصدر ومجانيان مهما كثرت الأسئلة، وجودتهما جيدة بالعربية</td><td><bdi>Cohere</bdi> إذا تفوّق في المقارنة</td></tr>
+      <tr><td><b>النموذج اللغوي</b></td><td><bdi>Claude Haiku 5.5</bdi> عبر حزمة Anthropic الرسمية، خلف طبقة مستقلة عن المزوّد</td><td>أقل تكلفة، وإحالات مدمجة، وذاكرة مؤقتة للتعليمات</td><td><bdi>Qwen</bdi>، ثم نموذج مفتوح مستضاف ذاتياً فوق 100,000 سؤال شهرياً</td></tr>
+      <tr><td><b>خط المعالجة</b></td><td><bdi>Python 3.12</bdi> مع طابور مهام بسيط</td><td>منظومة التعرف الضوئي والتفريغ ومعالجة العربية، مثل <bdi>CAMeL Tools</bdi></td><td>—</td></tr>
+      <tr><td><b>الفيديو</b></td><td><bdi>lite-youtube</bdi>، ثم <bdi>Bunny Stream</bdi> أو <bdi>Mux</bdi> عند الحاجة</td><td>لا تكلفة بث في البداية</td><td>—</td></tr>
+      <tr><td><b>المراقبة</b></td><td><bdi>Sentry</bdi>، <bdi>Langfuse</bdi>، <bdi>Umami</bdi> (العروض المجانية)</td><td>الأخطاء، وتتبع الذكاء الاصطناعي، وقياس الزيارات مع احترام الخصوصية ودون ملفات تعريف الارتباط</td><td>—</td></tr>
+      <tr><td><b>الاختبارات</b></td><td><bdi>Vitest</bdi>، <bdi>Playwright</bdi>، <bdi>axe-core</bdi>، <bdi>Lighthouse CI</bdi></td><td>اختبارات الوحدات، والمسارات الكاملة، والصور المرجعية بالوضعين الفاتح والداكن، والولوج، والأداء</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <h3>نموذج البيانات</h3>
+  <div class="grid4">
+    <div class="card"><h4 class="mt0">المحتوى المكتوب</h4><p class="small"><b>العمل</b> (كتاب/مقال، حالة المعالجة) ← <b>القسم</b> ← <b>الكتلة</b> (فقرة، حاشية، آية… مع معرّف ثابت والصفحة الأصلية)</p></div>
+    <div class="card"><h4 class="mt0">المحاضرات</h4><p class="small"><b>المحاضرة</b> (الفيديو، الصوت، المدة، المكان، السلسلة) ← <b>مقطع التفريغ</b> (بداية، نهاية، نص، متحدث)</p></div>
+    <div class="card"><h4 class="mt0">التنظيم</h4><p class="small"><b>الموضوع</b>، <b>السلسلة</b>، <b>المسار</b>، <b>المصطلح</b> <span class="b v2">V2</span>، <b>المقولة المختارة</b></p></div>
+    <div class="card"><h4 class="mt0">الذكاء الاصطناعي</h4><p class="small"><b>الجزء</b> (نص، سياق، مصدر، متجه) · <b>المحادثة</b> · <b>الرسالة</b> مع إحالاتها · <b>التقييم</b></p></div>
+    <div class="card"><h4 class="mt0">المستخدم</h4><p class="small"><b>المستخدم</b> · <b>التقدم</b> · <b>العلامة</b> · <b>التظليل</b> · <b>الملاحظة</b></p></div>
+    <div class="card"><h4 class="mt0">التحرير</h4><p class="small"><b>مهمة المراجعة</b> (صفحة أو مقطع، الحالة، المراجع، المصادِق) · <b>سجل التدقيق</b></p></div>
+    <div class="card" style="grid-column: span 2"><h4 class="mt0">مبدأ أساسي</h4><p class="small">المعرّفات الثابتة للكتل والمقاطع هي التي تجعل كل شيء قابلاً للاستشهاد: الروابط الدائمة، وإحالات المساعد، والتظليل، ونتائج البحث كلها تشير إليها. ولا تتغير هذه المعرّفات عند تصحيح نص.</p></div>
+  </div>
+
+  <h3>هيكل المستودع</h3>
+<pre class="code">apps/web/          <span class="c"># Next.js + Payload: الموقع، لوحة الإدارة، API، المحادثة</span>
+pipeline/          <span class="c"># Python: التعرف الضوئي، التفريغ، الهيكلة، الفهرسة، التقييم</span>
+packages/design/   <span class="c"># رموز نظام التصميم المصدَّرة من Figma</span>
+eval/              <span class="c"># مجموعة الأسئلة المرجعية ونتائج التقييم</span>
+infra/             <span class="c"># البنية كشيفرة (Terraform) وملفات Docker</span>
+docs/              <span class="c"># دفتر التحملات وسجل القرارات المعمارية (ADR)</span>
+.github/workflows/ <span class="c"># خطوط CI/CD</span></pre>
+</section>
+
+<section class="chapter" id="s11">
+  <span class="marker">QQS11QQ</span>
+  <div class="chapter-head"><span class="no">11</span><div><span class="kicker">البنية السحابية</span><h2>الاستضافة السحابية والبيئات</h2></div></div>
+
+  <p class="lead">المقترح خدمات سحابية مُدارة، لأن عبء تشغيلها قليل على فريق صغير. وتُستضاف في منطقة أوروبا (فرانكفورت أو باريس) لقربها من المغرب ولانسجامها مع قواعد حماية المعطيات. ولكل مكوّن بديل جاهز، حتى لا يرتهن المشروع لأي مزوّد.</p>
+
+  <h3 class="mt0">البيئات الأربع</h3>
+  <div class="flow">
+    <div class="step n"><b>التطوير المحلي</b><bdi>Docker Compose</bdi><span class="k">PostgreSQL، Meilisearch، MinIO، بيانات تجريبية</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>المعاينة</b>لكل طلب دمج<span class="k"><bdi>Vercel Preview</bdi> + فرع قاعدة بيانات مستقل</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>ما قبل الإنتاج</b><bdi>staging</bdi><span class="k">نسخة مطابقة للإنتاج، يُنشر فيها كل دمج في main</span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g hl"><b>الإنتاج</b><bdi>production</bdi><span class="k">يُنشر عند وسم إصدار، مع إمكانية التراجع الفوري</span></div>
+  </div>
+
+  <h3>الخدمات والتكلفة الشهرية التقديرية</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:21%">الخدمة</th><th>الدور</th><th style="width:20%">المنطقة</th><th class="c" style="width:13%">الدولار / شهر</th></tr></thead>
+    <tbody>
+      <tr><td><b>Anthropic API</b></td><td><bdi>Claude Haiku 5.5</bdi> للمساعد (نحو 10,000 سؤال)</td><td>—</td><td class="c num">≈ 20</td></tr>
+      <tr><td><b>Neon</b> <span class="sub">أو Supabase</span></td><td>PostgreSQL + pgvector. يُحسم بعد الجرد: عرض Neon المجاني إذا بقيت البيانات دون 1 جيغا، وإلا Supabase المدفوع</td><td>فرانكفورت <bdi>(eu-central-1)</bdi></td><td class="c num">0 أو ≈ 25</td></tr>
+      <tr><td><b>Vercel Pro</b></td><td>استضافة تطبيق Next.js، والمعاينات، والتراجع الفوري</td><td>شبكة عالمية، والوظائف في فرانكفورت <bdi>(fra1)</bdi></td><td class="c num">≈ 40</td></tr>
+      <tr><td><b>Sentry + Langfuse</b></td><td>الأخطاء وتتبع طلبات الذكاء الاصطناعي، على العرضين المجانيين: 5,000 خطأ شهرياً في Sentry، و50,000 وحدة شهرياً في Langfuse (نحو 10,000 سؤال). ولا يُدفع إلا عند تجاوزهما (نحو 26 و29 دولاراً)</td><td>أوروبا</td><td class="c num">0</td></tr>
+      <tr><td><b>Resend + Umami</b></td><td>البريد الإلكتروني وقياس الزيارات، على العرضين المجانيين: 100 رسالة يومياً في Resend، و100,000 حدث شهرياً في Umami Cloud (أو Umami مستضاف على خادمنا). ولا يُدفع إلا عند تجاوزهما (نحو 20 دولاراً لكل منهما)</td><td>أوروبا</td><td class="c num">0</td></tr>
+      <tr><td><b>Cloudflare</b> <span class="sub">العرض المجاني</span></td><td>DNS وTurnstile، وتخزين R2: 10 جيغا مجاناً، ثم 0.015 دولار للجيغا، دون رسوم تنزيل. أما التخزين المؤقت والحماية فيوفرهما Vercel</td><td>عالمي</td><td class="c num">0 – 1</td></tr>
+      <tr><td><b>VPS</b> <span class="sub">Hetzner أو OVH</span></td><td>خط معالجة Python وطابور المهام، ومحرك البحث <bdi>Meilisearch</bdi>، ونموذجا المتجهات وإعادة الترتيب، وكلها مفتوحة المصدر ومجانية (8 معالجات، 16 جيغا)</td><td>ألمانيا أو فرنسا</td><td class="c num">≈ 20</td></tr>
+      <tr><td><b>المتجهات وإعادة الترتيب</b></td><td>BGE-M3 وbge-reranker-v2-m3 على الخادم نفسه، فلا تكلفة لكل سؤال. والحساب الأولي لمتجهات المتن يُنجز مرة واحدة</td><td>—</td><td class="c num">0</td></tr>
+      <tr><td><b>النطاق</b></td><td>اسم النطاق (تكلفة سنوية مقسومة)</td><td>—</td><td class="c num">≈ 2</td></tr>
+      <tr><td colspan="3"><b>المجموع التقديري</b></td><td class="c num"><b>≈ 85 إلى 110</b></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout green"><span class="title">قاعدة البيانات: قرار يُتخذ بعد الجرد</span>يبدأ التطوير على عرض Neon المجاني. وبعد جمع المحتوى وفهرسته يُقاس حجم القاعدة: <b>دون 1 جيغا</b> يبقى المشروع على Neon المجاني (0 دولار)، و<b>فوقه</b> ينتقل إلى Supabase المدفوع (نحو 25 دولاراً شهرياً). ويُراقَب أيضاً حد الحوسبة في العرض المجاني (100 ساعة شهرياً لكل مشروع): إذا اقترب منه الاستهلاك بسبب الزيارات، يُنتقل إلى Supabase قبل بلوغه. والانتقال سهل، تصدير ثم استيراد، لأن Payload يستعمل PostgreSQL القياسي. ويمكن خفض الحجم بتخزين المتجهات بنصف الدقة (<bdi>halfvec</bdi>).</div>
+
+  <div class="chart">
+    <p class="ct">توزيع التكلفة الشهرية حسب الخدمة</p>
+    <p class="cs">بالدولار الأمريكي، عند الإطلاق ومع نحو 10,000 سؤال شهرياً. مع Haiku 5.5 صار الذكاء الاصطناعي (بالأزرق) جزءاً صغيراً من المجموع، ومعظم التكلفة للبنية</p>
+    <div class="hbar" style="--max:40">
+      <div class="lab">Vercel<span class="k">التطبيق</span></div><div class="trk"><div class="bar" style="--v:40"></div><span class="val">40</span></div>
+      <div class="lab">Neon أو Supabase<span class="k">قاعدة البيانات</span></div><div class="trk"><div class="bar" style="--v:25;opacity:.55"></div><span class="val">0 – 25</span></div>
+      <div class="lab">VPS<span class="k">المعالجة والبحث</span></div><div class="trk"><div class="bar" style="--v:20"></div><span class="val">20</span></div>
+      <div class="lab">Anthropic API<span class="k">المساعد الذكي</span></div><div class="trk"><div class="bar bl" style="--v:20"></div><span class="val">20</span></div>
+      <div class="lab">النطاق</div><div class="trk"><div class="bar" style="--v:2"></div><span class="val">2</span></div>
+      <div class="lab">Cloudflare R2<span class="k">الملفات</span></div><div class="trk"><div class="bar" style="--v:1"></div><span class="val">0 – 1</span></div>
+      <div class="lab">Sentry، Langfuse، Resend، Umami<span class="k">المراقبة والبريد والإحصاءات</span></div><div class="trk"><span class="val" style="margin-inline-start:8px">مجاني (0)</span></div>
+      <div class="lab">المتجهات<span class="k">وإعادة الترتيب، على الخادم</span></div><div class="trk"><span class="val" style="margin-inline-start:8px">مجاني (0)</span></div>
+    </div>
+    <p class="src">أسعار تقريبية ينبغي التحقق منها عند التعاقد. ولا تشمل التكاليف الفريقَ ولا كلفة التفريغ والتعرف الضوئي، فهي تُدفع مرة واحدة وتبقى ضعيفة مقارنة بعمل المراجعة.</p>
+  </div>
+
+  <div class="callout"><span class="title">البديل: خادم واحد مستضاف ذاتياً</span>يمكن تشغيل كل شيء، ما عدا Claude وCloudflare، على خادم <bdi>VPS</bdi> واحد بأداتَي <bdi>Docker Compose</bdi> و<bdi>Coolify</bdi>. تصبح البنية بنحو 60 إلى 80 دولاراً شهرياً، بالإضافة إلى الذكاء الاصطناعي. لكن الفريق يتحمل حينها التحديثات والنسخ الاحتياطي والمراقبة. ويُنصح بهذا الخيار إذا كانت الميزانية هي القيد الأول.</div>
+
+  <h3>النسخ الاحتياطي والاستمرارية</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:22%">العنصر</th><th>الآلية</th><th style="width:16%">الاحتفاظ</th></tr></thead>
+    <tbody>
+      <tr><td>قاعدة البيانات</td><td>استرجاع لحظي من المزود، مع نسخة يومية آلية نحو R2، ونسخة أسبوعية خارج المزود</td><td>7 أيام / 30 يوماً / 12 أسبوعاً</td></tr>
+      <tr><td>الملفات (R2)</td><td>حفظ النسخ المتتابعة لكل ملف، ومزامنة أسبوعية نحو تخزين خارجي</td><td>30 يوماً / 12 أسبوعاً</td></tr>
+      <tr><td>فهرس البحث</td><td>يُعاد بناؤه من قاعدة البيانات بأمر واحد، مع لقطة أسبوعية</td><td>4 أسابيع</td></tr>
+      <tr><td>المصادر الأصلية</td><td>نسختان، إحداهما خارج الموقع: مسوحات، وتسجيلات، وملفات الناشرين</td><td>دائم</td></tr>
+      <tr><td>الأهداف</td><td>فقدان معطيات لا يتجاوز 24 ساعة (<bdi>RPO</bdi>)، وعودة الخدمة في أقل من 4 ساعات (<bdi>RTO</bdi>)، مع اختبار استرجاع كل ثلاثة أشهر</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <h3>المراقبة والتنبيهات</h3>
+  <div class="grid4">
+    <div class="card"><h4 class="mt0">التوفر</h4><p class="small">فحص خارجي كل دقيقة للصفحات الأساسية وللمحادثة، مع تنبيه فوري.</p></div>
+    <div class="card"><h4 class="mt0">الأخطاء</h4><p class="small"><bdi>Sentry</bdi> للواجهة والخادم وخط المعالجة.</p></div>
+    <div class="card"><h4 class="mt0">الذكاء الاصطناعي</h4><p class="small"><bdi>Langfuse</bdi>: زمن الاستجابة، والتكلفة لكل سؤال، والأجوبة السيئة التقييم.</p></div>
+    <div class="card"><h4 class="mt0">الميزانية</h4><p class="small">سقوف إنفاق لدى المزودين، وتنبيه عند بلوغ 80% من الميزانية الشهرية.</p></div>
+  </div>
+</section>
+
+<section class="chapter" id="s12">
+  <span class="marker">QQS12QQ</span>
+  <div class="chapter-head"><span class="no">12</span><div><span class="kicker">DevOps</span><h2>التكامل والنشر المستمران <bdi>CI/CD</bdi></h2></div></div>
+
+  <p class="lead">يُختبر كل تغيير في الكود آلياً، ويُعاين في بيئة مستقلة، قبل أن يصل إلى المستخدمين. ويكون النشر في الإنتاج قراراً بشرياً بسيطاً بوسم إصدار، مع إمكانية التراجع الفوري.</p>
+
+  <h3 class="mt0">خط الإنتاج</h3>
+  <div class="flow-label">عند كل طلب دمج</div>
+  <div class="flow">
+    <div class="step n"><b>دفع الكود</b>فرع قصير العمر</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>التكامل المستمر</b>تدقيق الكود، فحص الأنواع، اختبارات الوحدات، البناء</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>نشر معاينة</b><bdi>Vercel Preview</bdi> + فرع قاعدة بيانات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>بوابات الجودة</b>اختبارات المسارات، الأداء، الولوج، تقييم الذكاء الاصطناعي</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n hl"><b>مراجعة الكود</b>موافقة شخص واحد على الأقل</div>
+  </div>
+  <div class="flow-label">بعد الدمج</div>
+  <div class="flow">
+    <div class="step g"><b>الدمج في main</b>بعد نجاح كل الفحوص</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>ما قبل الإنتاج</b>نشر آلي وهجرات قاعدة البيانات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o"><b>وسم إصدار</b><bdi>vX.Y.Z</bdi> + سجل التغييرات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g hl"><b>الإنتاج</b>نشر آلي، وتراجع فوري عند الحاجة</div>
+  </div>
+
+  <h3>استراتيجية الفروع</h3>
+  <ul>
+    <li>فرع رئيسي واحد محمي هو <bdi>main</bdi>، وفروع ميزات قصيرة العمر لا تتجاوز بضعة أيام (<bdi>trunk-based</bdi>).</li>
+    <li>لا دمج إلا عبر طلب دمج، بعد نجاح الفحوص وموافقة مراجع واحد على الأقل.</li>
+    <li>رسائل الإيداع موحّدة (<bdi>Conventional Commits</bdi>)، ويولَّد منها سجل التغييرات وأرقام الإصدارات آلياً.</li>
+    <li>هجرات قاعدة البيانات متوافقة مع الإصدار السابق (توسيع ثم تقليص)، حتى يبقى التراجع ممكناً دون فقدان معطيات.</li>
+  </ul>
+
+  <h3>بوابات الجودة</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:19%">البوابة</th><th style="width:27%">الأداة</th><th>شرط النجاح</th><th style="width:16%">متى</th></tr></thead>
+    <tbody>
+      <tr><td>تدقيق وتنسيق</td><td><bdi>ESLint</bdi>، <bdi>Prettier</bdi>، <bdi>Ruff</bdi></td><td>لا أخطاء</td><td>كل دفع</td></tr>
+      <tr><td>الأنواع</td><td><bdi>tsc</bdi>، <bdi>mypy</bdi></td><td>لا أخطاء</td><td>كل دفع</td></tr>
+      <tr><td>اختبارات الوحدات</td><td><bdi>Vitest</bdi>، <bdi>pytest</bdi></td><td>نجاح الكل، وتغطية لا تقل عن 70% لمنطق الأعمال</td><td>كل دفع</td></tr>
+      <tr><td>المسارات الكاملة</td><td><bdi>Playwright</bdi></td><td>نجاح المسارات الأربعة في الوضعين الفاتح والداكن</td><td>كل طلب دمج</td></tr>
+      <tr><td>الانحدار البصري</td><td>لقطات <bdi>Playwright</bdi></td><td>لا فرق غير مقصود مع الصور المرجعية</td><td>كل طلب دمج</td></tr>
+      <tr><td>الولوج</td><td><bdi>axe-core</bdi></td><td>صفر مخالفة حرجة أو جدية</td><td>كل طلب دمج</td></tr>
+      <tr><td>الأداء</td><td><bdi>Lighthouse CI</bdi></td><td>لا يقل عن 95 على الهاتف، مع احترام ميزانية JavaScript</td><td>كل طلب دمج</td></tr>
+      <tr><td>تقييم المساعد</td><td>مجموعة <bdi>eval/</bdi></td><td>عتبات الفصل 08: صفر إحالة مختلقة، وأمانة لا تقل عن 90%</td><td>عند تغيير خط الذكاء الاصطناعي</td></tr>
+      <tr><td>الأمن</td><td><bdi>Dependabot</bdi>، فحص الأسرار، <bdi>CodeQL</bdi></td><td>لا ثغرة حرجة مفتوحة</td><td>يومياً وعند كل طلب دمج</td></tr>
+      <tr><td>الهجرات</td><td>هجرات <bdi>Payload</bdi></td><td>تنجح على فرع المعاينة قبل الدمج</td><td>كل طلب دمج</td></tr>
+    </tbody>
+  </table>
+
+  <h3>نشر خط المعالجة <bdi>(Python)</bdi></h3>
+  <p class="small">تُبنى صورة <bdi>Docker</bdi> عند كل إصدار، وتُخزَّن في <bdi>GitHub Container Registry</bdi>، ثم تُنشر على الخادم آلياً. وتُدار الأسرار في <bdi>GitHub Secrets</bdi> وفي متغيرات بيئة <bdi>Vercel</bdi>، ولا تُكتب في الكود أبداً.</p>
+<pre class="code"><span class="c"># .github/workflows/ci.yml — هيكل مختصر</span>
+on: [pull_request, push]
+jobs:
+  quality:   <span class="c"># تدقيق، أنواع، اختبارات وحدات، بناء</span>
+    steps: [checkout, setup-node, "pnpm install", "pnpm lint", "pnpm typecheck", "pnpm test", "pnpm build"]
+  e2e:       <span class="c"># على رابط المعاينة</span>
+    needs: quality
+    steps: ["playwright test --project=light,dark", "lhci autorun", "axe"]
+  ai-eval:   <span class="c"># فقط إذا تغيّر pipeline/ أو التعليمات</span>
+    if: <span class="s">contains(changed_files, 'pipeline/')</span>
+    steps: ["python -m eval.run --thresholds eval/thresholds.yml"]</pre>
+</section>
+
+<section class="chapter" id="s13">
+  <span class="marker">QQS13QQ</span>
+  <div class="chapter-head"><span class="no">13</span><div><span class="kicker">الجودة</span><h2>المتطلبات غير الوظيفية</h2></div></div>
+
+  <h3 class="mt0">الأداء</h3>
+  <p class="small">تُقاس هذه المؤشرات على هاتف متوسط الأداء بشبكة 4G، عند المئين الخامس والسبعين من الزيارات.</p>
+  <div class="grid4">
+    <div class="stat accent"><div class="v">&lt; 2.0 <small>ث</small></div><div class="l">ظهور أكبر عنصر في الصفحة <bdi>(LCP)</bdi></div></div>
+    <div class="stat accent"><div class="v">&lt; 200 <small>مللي ث</small></div><div class="l">الاستجابة للتفاعل <bdi>(INP)</bdi></div></div>
+    <div class="stat accent"><div class="v">&lt; 0.05</div><div class="l">ثبات التخطيط أثناء التحميل <bdi>(CLS)</bdi></div></div>
+    <div class="stat accent"><div class="v">≥ 95</div><div class="l">نقاط <bdi>Lighthouse</bdi> على الهاتف لكل قالب</div></div>
+  </div>
+  <ul class="small" style="margin-top:10px">
+    <li>لا يتجاوز JavaScript الأولي 150 كيلوبايت مضغوطة في صفحات القراءة.</li>
+    <li>تُقلَّص الخطوط العربية إلى الحروف المستعملة، وتُحمَّل مسبقاً.</li>
+    <li>يستجيب خادم البحث في أقل من 100 مللي ثانية.</li>
+    <li>يظهر أول حرف من جواب المساعد في أقل من 4 ثوانٍ، مع مؤشر تقدم، ويكتمل الجواب في أقل من 20 ثانية.</li>
+  </ul>
+
+  <div class="grid2" style="margin-top:12px">
+    <div class="card">
+      <h4 class="mt0">الولوج</h4>
+      <ul class="small mt0" style="margin-bottom:0">
+        <li>مطابقة <bdi>WCAG 2.2 AA</bdi>.</li>
+        <li>اختبارات بقارئات الشاشة (<bdi>NVDA</bdi>، <bdi>VoiceOver</bdi>) بالعربية.</li>
+        <li>التفريغات تخدم أيضاً الصم وضعاف السمع.</li>
+        <li>التباين محقَّق في الوضعين الفاتح والداكن.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4 class="mt0">محركات البحث والمشاركة</h4>
+      <ul class="small mt0" style="margin-bottom:0">
+        <li>بيانات منظمة: <bdi>Person</bdi>، <bdi>Book</bdi>، <bdi>Article</bdi>، <bdi>VideoObject</bdi> مع التفريغ.</li>
+        <li>خرائط موقع لكل نوع من المحتوى، وروابط مقروءة بالعربية.</li>
+        <li>صور مشاركة تولَّد آلياً بعرض عربي سليم، لأن المولّدات الخفيفة كثيراً ما تُفسد الحروف المتصلة.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4 class="mt0">الأمن</h4>
+      <ul class="small mt0" style="margin-bottom:0">
+        <li>تغطية قائمة <bdi>OWASP Top 10</bdi>.</li>
+        <li>رؤوس أمان، منها سياسة <bdi>CSP</bdi> صارمة.</li>
+        <li>لوحة إدارة بمصادقة ثنائية، وأدوار، وسجل تدقيق.</li>
+        <li>مفاتيح الواجهات البرمجية في الخادم وحده، ومراقبة للتبعيات.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4 class="mt0">حماية المعطيات الشخصية</h4>
+      <ul class="small mt0" style="margin-bottom:0">
+        <li>مطابقة القانون المغربي 09.08، والتصريح لدى اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي <bdi>(CNDP)</bdi>.</li>
+        <li>مطابقة <bdi>RGPD</bdi> للزوار الأوروبيين.</li>
+        <li>لا حساب إلزامي، وقياس زيارات دون ملفات تعريف الارتباط، ومحادثات دون هوية.</li>
+        <li>تصدير الحساب أو حذفه بنقرة واحدة.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout green" style="margin-top:12px"><span class="title">الاستدامة</span>المحتوى محفوظ بصيغة مفتوحة: <bdi>JSON</bdi> محوري، ثم تصدير بصيغ <bdi>EPUB</bdi> و<bdi>PDF</bdi> و<bdi>TEI</bdi>. والكود موثَّق، والقرارات المعمارية مدوَّنة، والبنية مكتوبة كشيفرة. ولا يتوقف عرض المحتوى إن غاب يوتيوب أو مزود الذكاء الاصطناعي أو المستضيف.</div>
+</section>
+
+<section class="chapter" id="s14">
+  <span class="marker">QQS14QQ</span>
+  <div class="chapter-head"><span class="no">14</span><div><span class="kicker">خطة العمل</span><h2>تفصيل المهام حسب المسارات</h2></div></div>
+
+  <p class="lead">تتوزع المهام على 12 مساراً تضم 125 مهمة. ولكل مهمة رمز، ومخرَج قابل للتحقق، وأولوية، والمهامُّ التي تعتمد عليها. ولا تحدد هذه الوثيقة مدداً للمهام، فتُقدَّر بعد الجرد وتشكيل الفريق.</p>
+
+
+  <!-- 14.1 -->
+  <h3>14.1 التأطير والحوكمة <span class="tag">GOV · صاحب المشروع</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">GOV-01</td><td>تعيين المرجع العلمي وفريق المراجعين</td><td>قائمة الفريق وأدواره</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-02</td><td>الحسم في تموضع المساعد (الخيار أ أو ب)</td><td>محضر قرار موقع</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-03</td><td>اختيار اسم المنصة وحجز النطاق</td><td>اسم ونطاق محجوز</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-04</td><td>اعتماد الميزانية: الفريق، البنية، الذكاء الاصطناعي، المراجعة</td><td>ميزانية مفصلة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-05</td><td>اعتماد دفتر التحملات في إصداره 1.0</td><td>وثيقة معتمدة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-02, COL-02, COL-03</td></tr>
+      <tr><td class="code">GOV-06</td><td>إعداد أدوات القيادة: لوحة المهام، سجل القرارات المعمارية</td><td>لوحة مهام وسجل ADR</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">GOV-07</td><td>المتابعة الأسبوعية والتقرير الشهري</td><td>محاضر وتقارير</td><td class="c"><span class="b cont">مستمر</span></td><td class="code">—</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.2 -->
+  <h3>14.2 جمع المحتوى <span class="tag">COL · صاحب المشروع ومنسق المحتوى</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">COL-01</td><td>إعداد نموذج جرد المتن في جدول مشترك</td><td>نموذج الجرد</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">COL-02</td><td>جرد الكتب والمقالات: العنوان، السنة، الناشر، الصيغة، الحجم</td><td>جرد مكتمل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-01</td></tr>
+      <tr><td class="code">COL-03</td><td>جرد المحاضرات: القنوات، الروابط، المدة، جودة الصوت</td><td>جرد مكتمل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-01</td></tr>
+      <tr><td class="code">COL-04</td><td>طلب الملفات الرقمية الأصلية من الناشرين</td><td>ملفات المصدر</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-02</td></tr>
+      <tr><td class="code">COL-05</td><td>رقمنة الكتب غير المتوفرة رقمياً (مسح بدقة 400 dpi)</td><td>صور الصفحات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-02</td></tr>
+      <tr><td class="code">COL-06</td><td>تنزيل التسجيلات الصوتية والمرئية بأفضل جودة متاحة</td><td>أرشيف الوسائط</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-03</td></tr>
+      <tr><td class="code">COL-07</td><td>جمع الصور والوثائق السيرية</td><td>أرشيف السيرة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">COL-08</td><td>جمع البيانات الوصفية: الأغلفة، الفهارس، التواريخ، الأماكن</td><td>بيانات وصفية كاملة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-02, COL-03</td></tr>
+      <tr><td class="code">COL-09</td><td>أرشفة المصادر الأصلية بنسختين، إحداهما خارجية</td><td>أرشيف آمن</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-05, COL-06</td></tr>
+      <tr><td class="code">COL-10</td><td>ترتيب الأعمال في موجات نشر حسب الأولوية</td><td>خطة الموجات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-02, COL-03</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.3 -->
+  <h3>14.3 إعداد البيانات ومعالجتها <span class="tag">DAT · مهندس البيانات والذكاء الاصطناعي، مع المحرر</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">DAT-01</td><td>تعريف الصيغة المحورية ومخططها <bdi>(JSON Schema)</bdi></td><td>مواصفة ومخطط</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">DAT-02</td><td>مقارنة محركات التعرف الضوئي على 20 صفحة</td><td>تقرير المقارنة والاختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-05</td></tr>
+      <tr><td class="code">DAT-03</td><td>مقارنة محركات التفريغ الصوتي على 30 دقيقة</td><td>تقرير المقارنة والاختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-06</td></tr>
+      <tr><td class="code">DAT-04</td><td>سكربت تحويل نتيجة التعرف الضوئي إلى الصيغة المحورية: العناوين، الفقرات، الحواشي، الصفحات</td><td>سكربت مختبَر</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-01, DAT-02</td></tr>
+      <tr><td class="code">DAT-05</td><td>سكربت تحويل ملفات Word وPDF النصية إلى الصيغة المحورية</td><td>سكربت مختبَر</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-01</td></tr>
+      <tr><td class="code">DAT-06</td><td>سكربت التفريغ: مقاطع مؤقتة ومعالجة لاحقة بالذكاء الاصطناعي</td><td>سكربت مختبَر</td><td class="c"><span class="b v1">V1</span></td><td class="code">DAT-03</td></tr>
+      <tr><td class="code">DAT-07</td><td>التحقق الآلي من الآيات مقابل نص قرآني مرجعي</td><td>أداة وتقرير</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-04</td></tr>
+      <tr><td class="code">DAT-08</td><td>دليل المراجعة وتكوين المراجعين</td><td>دليل وجلسة تكوين</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-01</td></tr>
+      <tr><td class="code">DAT-09</td><td>المراجعة والمصادقة على دفعات حسب الموجات</td><td>نصوص مصادق عليها</td><td class="c"><span class="b cont">مستمر</span></td><td class="code">DAT-08, BE-05</td></tr>
+      <tr><td class="code">DAT-10</td><td>أمر لاستيراد الصيغة المحورية إلى قاعدة البيانات، تمكن إعادته دون تكرار</td><td>أمر الاستيراد</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-01, BE-02</td></tr>
+      <tr><td class="code">DAT-11</td><td>معالجة الصور: الأغلفة وصور الصفحات بصيغتَي AVIF وWebP وبأحجام متعددة</td><td>خط معالجة الصور</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-08</td></tr>
+      <tr><td class="code">DAT-12</td><td>الملخصات والفصول المؤقتة: يولّدها الذكاء الاصطناعي ثم يُصادَق عليها</td><td>ملخصات معتمدة</td><td class="c"><span class="b v1">V1</span></td><td class="code">DAT-06</td></tr>
+      <tr><td class="code">DAT-13</td><td>تحرير السيرة والخط الزمني والمسارات الموضوعية</td><td>نصوص تحريرية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">COL-07</td></tr>
+      <tr><td class="code">DAT-14</td><td>بيانات تجريبية لبيئات التطوير والاختبار</td><td>مجموعة بيانات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-01</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.4 -->
+  <h3>14.4 تصميم تجربة المستخدم والواجهات <bdi>UX/UI</bdi> <span class="tag">UX · المصمم</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">UX-01</td><td>مقابلات مع 5 مستخدمين مستهدفين، وتحليل 5 مكتبات رقمية مرجعية</td><td>تقرير البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">UX-02</td><td>الشخصيات ورحلات المستخدم</td><td>خرائط الرحلات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-01</td></tr>
+      <tr><td class="code">UX-03</td><td>هيكلة المعلومات وخريطة الموقع</td><td>شجرة الموقع</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-02</td></tr>
+      <tr><td class="code">UX-04</td><td>لوحات الإلهام: اتجاهان أو ثلاثة</td><td>لوحات واختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">UX-05</td><td>الهوية: الشعار، الألوان، الخطوط، مع اختبارات قراءة بالعربية</td><td>دليل الهوية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-04</td></tr>
+      <tr><td class="code">UX-06</td><td>نظام التصميم في Figma: الرموز، المكونات، الاتجاهان، الوضعان</td><td>مكتبة Figma</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-05</td></tr>
+      <tr><td class="code">UX-07</td><td>المخططات الهيكلية لكل القوالب</td><td>ملف Figma</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-03</td></tr>
+      <tr><td class="code">UX-08</td><td>النماذج عالية الدقة للهاتف والحاسوب</td><td>ملف Figma</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-06, UX-07</td></tr>
+      <tr><td class="code">UX-09</td><td>نموذج تفاعلي للمسارات الأربعة واختباره مع المستخدمين</td><td>نموذج وتقرير اختبار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-08</td></tr>
+      <tr><td class="code">UX-10</td><td>الزخارف الهندسية، وحالات الفراغ والخطأ والتحميل</td><td>مكتبة رسوم SVG</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-05</td></tr>
+      <tr><td class="code">UX-11</td><td>مواصفات الحركة والتفاعلات الدقيقة</td><td>وثيقة الحركة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-08</td></tr>
+      <tr><td class="code">UX-12</td><td>قوالب صور المشاركة وبطاقات الاقتباس</td><td>قوالب</td><td class="c"><span class="b v1">V1</span></td><td class="code">UX-05</td></tr>
+      <tr><td class="code">UX-13</td><td>تصدير رموز التصميم إلى الكود</td><td>ملف الرموز</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-06</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.5 -->
+  <h3>14.5 الواجهة الأمامية <bdi>Frontend</bdi> <span class="tag">FE · مطور الواجهة الأمامية</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">FE-01</td><td>تهيئة Next.js وTypeScript وTailwind وأدوات التدقيق والتنسيق</td><td>هيكل المشروع</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-01</td></tr>
+      <tr><td class="code">FE-02</td><td>دمج رموز التصميم، والوضعين الفاتح والداكن، والاتجاه من اليمين إلى اليسار</td><td>نظام السمات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">UX-13, FE-01</td></tr>
+      <tr><td class="code">FE-03</td><td>مكتبة المكونات الأساسية، متاحة للجميع ومختبَرة</td><td>مكونات وStorybook</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-02</td></tr>
+      <tr><td class="code">FE-04</td><td>نصوص الواجهة في ملف مستقل، وتنسيق التواريخ والأرقام بالعربية</td><td>نصوص الواجهة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-01</td></tr>
+      <tr><td class="code">FE-05</td><td>القوالب: الرئيسية، السيرة، الفهارس، صفحة العمل</td><td>صفحات منشورة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-03, BE-04</td></tr>
+      <tr><td class="code">FE-06</td><td>القارئ: الإعدادات، الفهرس، الحواشي، الآيات، الصفحات الأصلية، روابط الفقرات، زر «استشهد»</td><td>القارئ</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-03, BE-04</td></tr>
+      <tr><td class="code">FE-07</td><td>صفحة المحاضرة: المشغل، الفصول، الاستئناف، الرابط المؤقت</td><td>صفحة المحاضرة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-03</td></tr>
+      <tr><td class="code">FE-08</td><td>التفريغ المتزامن مع الفيديو</td><td>مكون التفريغ</td><td class="c"><span class="b v1">V1</span></td><td class="code">FE-07, DAT-06</td></tr>
+      <tr><td class="code">FE-09</td><td>البحث الشامل (Ctrl+K)، وصفحة النتائج، والمرشحات</td><td>واجهة البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-07</td></tr>
+      <tr><td class="code">FE-10</td><td>واجهة المحادثة: البث، الإحالات، لوحة المصادر، التقييم، المشاركة</td><td>واجهة «اسأل»</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">FE-11</td><td>تطبيق ويب تقدمي قابل للتثبيت، والقراءة دون اتصال في V2</td><td>تطبيق PWA</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-05</td></tr>
+      <tr><td class="code">FE-12</td><td>الحساب الشخصي: التقدم، العلامات، التظليل، الملاحظات</td><td>صفحة «حسابي»</td><td class="c"><span class="b v1">V1</span></td><td class="code">BE-09, BE-10</td></tr>
+      <tr><td class="code">FE-13</td><td>تحسين الأداء: الخطوط، الصور، تقسيم الشيفرة</td><td>ميزانية الأداء محققة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-06</td></tr>
+      <tr><td class="code">FE-14</td><td>البيانات المنظمة وصور المشاركة بالعربية</td><td>تهيئة محركات البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-05</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.6 -->
+  <h3>14.6 الواجهة الخلفية <bdi>Backend</bdi> <span class="tag">BE · مطور الواجهة الخلفية</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">BE-01</td><td>تثبيت Payload CMS 3 داخل Next.js مع PostgreSQL</td><td>نظام إدارة محتوى يعمل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-01, CLD-03</td></tr>
+      <tr><td class="code">BE-02</td><td>نمذجة البيانات: الأعمال، الأقسام، الكتل، المحاضرات، المقاطع، المواضيع…</td><td>مخطط وهجرات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-01, DAT-01</td></tr>
+      <tr><td class="code">BE-03</td><td>الأدوار والصلاحيات وسجل التدقيق</td><td>نظام الصلاحيات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-02</td></tr>
+      <tr><td class="code">BE-04</td><td>واجهات API العامة للمحتوى، مع التخزين المؤقت والتحديث التدريجي</td><td>واجهات موثقة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-02</td></tr>
+      <tr><td class="code">BE-05</td><td>منصة المراجعة في لوحة الإدارة: المسح مقابل النص، والصوت مقابل التفريغ</td><td>أداة المراجعة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-03</td></tr>
+      <tr><td class="code">BE-06</td><td>لوحة متابعة خط المعالجة</td><td>لوحة المتابعة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-02</td></tr>
+      <tr><td class="code">BE-07</td><td>الفهرسة في Meilisearch مع تطبيع العربية والمزامنة عند النشر</td><td>فهرس البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-02, CLD-04</td></tr>
+      <tr><td class="code">BE-08</td><td>رفع الملفات إلى R2 بروابط موقعة وأحجام صور متعددة</td><td>خدمة التخزين</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-05</td></tr>
+      <tr><td class="code">BE-09</td><td>المصادقة: رابط سحري بالبريد ودخول Google</td><td>نظام الدخول</td><td class="c"><span class="b v1">V1</span></td><td class="code">BE-12</td></tr>
+      <tr><td class="code">BE-10</td><td>واجهات الحساب الشخصي: التقدم، العلامات، الملاحظات، التصدير، الحذف</td><td>واجهات الحساب</td><td class="c"><span class="b v1">V1</span></td><td class="code">BE-09</td></tr>
+      <tr><td class="code">BE-11</td><td>حد الطلبات، وTurnstile، وسقف ميزانية الذكاء الاصطناعي</td><td>طبقة الحماية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-02</td></tr>
+      <tr><td class="code">BE-12</td><td>البريد الإلكتروني: روابط الدخول والنشرة البريدية</td><td>خدمة البريد</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">BE-13</td><td>خلاصة RSS للبودكاست، وخرائط الموقع</td><td>خلاصات</td><td class="c"><span class="b v1">V1</span></td><td class="code">BE-04</td></tr>
+      <tr><td class="code">BE-14</td><td>طابور المهام في الخلفية: الفهرسة، المتجهات، الإشعارات</td><td>طابور المهام</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-06</td></tr>
+      <tr><td class="code">BE-15</td><td>توثيق الواجهات البرمجية واختبارات التكامل</td><td>توثيق واختبارات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-04</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.7 -->
+  <h3>14.7 الذكاء الاصطناعي <span class="tag">AI · مهندس البيانات والذكاء الاصطناعي</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">AI-01</td><td>مجموعة التقييم المرجعية (150 إلى 200 سؤال) مع المرجع العلمي</td><td>مجموعة التقييم</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-01</td></tr>
+      <tr><td class="code">AI-02</td><td>التقطيع حسب البنية، والإثراء السياقي بالدفعات</td><td>أجزاء مفهرسة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">DAT-10</td></tr>
+      <tr><td class="code">AI-03</td><td>تقييم BGE-M3 وbge-reranker على مجموعة التقييم، ومقارنتهما بـCohere</td><td>تقرير واختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-01, AI-02</td></tr>
+      <tr><td class="code">AI-04</td><td>الفهرسة بـpgvector وBM25، والبحث الهجين وإعادة الترتيب</td><td>محرك الاسترجاع</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-03</td></tr>
+      <tr><td class="code">AI-05</td><td>تحليل الأسئلة وإعادة صياغتها: فصحى ودارجة</td><td>وحدة التحليل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-04</td></tr>
+      <tr><td class="code">AI-06</td><td>طبقة مستقلة عن المزوّد، والتوليد مع الإحالات والتحقق منها، والذاكرة المؤقتة والبث، وقاعدة «لا جواب بلا مصدر»</td><td>خدمة الإجابة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-04</td></tr>
+      <tr><td class="code">AI-07</td><td>«اسأل هذا الكتاب أو هذه المحاضرة»: بحث مقيد بعمل واحد</td><td>ميزة منشورة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">AI-08</td><td>الضوابط: الأسئلة الخارجة عن الموضوع، طلبات الفتوى، حقن التعليمات</td><td>الضوابط</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">AI-09</td><td>التتبع في Langfuse، ولوحة الإشراف</td><td>المراقبة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">AI-10</td><td>التقييم الآلي في خط التكامل، ومقارنة Haiku وQwen، وبلوغ العتبات</td><td>تقرير التقييم والاختيار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-01, OPS-06</td></tr>
+      <tr><td class="code">AI-11</td><td>البحث بالمعنى داخل محرك بحث الموقع</td><td>ميزة منشورة</td><td class="c"><span class="b v1">V1</span></td><td class="code">AI-04</td></tr>
+      <tr><td class="code">AI-12</td><td>استخراج المصطلحات المرشحة لمعجم المفاهيم</td><td>قائمة مرشحة</td><td class="c"><span class="b v2">V2</span></td><td class="code">AI-04</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.8 -->
+  <h3>14.8 البنية السحابية والاستضافة <span class="tag">CLD · مطور الواجهة الخلفية و DevOps</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">CLD-01</td><td>إنشاء الحسابات وتنظيمها مع المصادقة الثنائية: Cloudflare، Vercel، Neon أو Supabase، Anthropic</td><td>حسابات مؤمّنة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-03</td></tr>
+      <tr><td class="code">CLD-02</td><td>النطاق، وDNS على Cloudflare (دون وكيل)، وجدار حماية Vercel</td><td>نطاق مفعَّل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-03</td><td>PostgreSQL مع pgvector في أوروبا: البدء على Neon المجاني، والانتقال إلى Supabase المدفوع إن تجاوزت البيانات 1 جيغا بعد الجرد</td><td>قاعدة البيانات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-04</td><td>تثبيت Meilisearch على الخادم (Docker)، ومفاتيح بصلاحيات محدودة، ولقطة أسبوعية</td><td>محرك البحث</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-05</td><td>تخزين R2: حاويات عامة، وخاصة، وأرشيفية</td><td>التخزين</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-06</td><td>خادم VPS لخط Python ونموذجَي المتجهات وإعادة الترتيب، مع Docker وتقوية الأمان</td><td>الخادم</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-01</td></tr>
+      <tr><td class="code">CLD-07</td><td>البيئات الثلاث (تطوير، ما قبل الإنتاج، إنتاج) وإدارة الأسرار</td><td>البيئات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-03, CLD-04, CLD-05</td></tr>
+      <tr><td class="code">CLD-08</td><td>النسخ الاحتياطي اليومي، واختبار الاسترجاع</td><td>خطة النسخ</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-07</td></tr>
+      <tr><td class="code">CLD-09</td><td>المراقبة والتنبيهات: التوفر، الأخطاء، التكاليف</td><td>لوحات وتنبيهات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-07</td></tr>
+      <tr><td class="code">CLD-10</td><td>البنية كشيفرة (Terraform) للموارد الأساسية</td><td>ملفات IaC</td><td class="c"><span class="b v1">V1</span></td><td class="code">CLD-07</td></tr>
+      <tr><td class="code">CLD-11</td><td>خطة الاستمرارية واستبدال المزودين</td><td>وثيقة</td><td class="c"><span class="b v1">V1</span></td><td class="code">CLD-08</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.9 -->
+  <h3>14.9 التكامل والنشر المستمران <bdi>CI/CD</bdi> <span class="tag">OPS · مطور الواجهة الخلفية و DevOps</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">OPS-01</td><td>مستودع Git، واستراتيجية الفروع، وحماية الفرع الرئيسي</td><td>مستودع جاهز</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">OPS-02</td><td>خط التكامل: التثبيت، التدقيق، الأنواع، الاختبارات، البناء</td><td>سير عمل GitHub Actions</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-01</td></tr>
+      <tr><td class="code">OPS-03</td><td>بيئة معاينة لكل طلب دمج، مع فرع قاعدة بيانات</td><td>معاينات آلية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-02, CLD-03</td></tr>
+      <tr><td class="code">OPS-04</td><td>اختبارات المسارات والانحدار البصري في خط التكامل</td><td>مهمة CI</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-03</td></tr>
+      <tr><td class="code">OPS-05</td><td>Lighthouse CI وaxe كبوابتي جودة</td><td>بوابات الجودة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-03</td></tr>
+      <tr><td class="code">OPS-06</td><td>تقييم المساعد في خط التكامل عند تغيير خط الذكاء الاصطناعي</td><td>بوابة جودة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-02</td></tr>
+      <tr><td class="code">OPS-07</td><td>النشر الآلي: الفرع الرئيسي إلى ما قبل الإنتاج، والوسم إلى الإنتاج، مع التراجع</td><td>خط النشر</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-07</td></tr>
+      <tr><td class="code">OPS-08</td><td>هجرات قاعدة البيانات الآمنة داخل خط النشر</td><td>هجرات آلية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-07</td></tr>
+      <tr><td class="code">OPS-09</td><td>بناء صور Docker لخط Python ونشرها</td><td>صور Docker</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-06</td></tr>
+      <tr><td class="code">OPS-10</td><td>فحص التبعيات والأسرار والكود (Dependabot، CodeQL)</td><td>فحوص أمنية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-01</td></tr>
+      <tr><td class="code">OPS-11</td><td>الإصدارات الدلالية وسجل التغييرات الآلي</td><td>إصدارات موسومة</td><td class="c"><span class="b v1">V1</span></td><td class="code">OPS-07</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.10 -->
+  <h3>14.10 الجودة والاختبارات <span class="tag">QA · فريق التطوير والمرجع العلمي</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">QA-01</td><td>خطة الاختبار ومعايير القبول لكل ميزة</td><td>خطة الاختبار</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">QA-02</td><td>اختبارات المسارات الأساسية الكاملة</td><td>مجموعة اختبارات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">OPS-04</td></tr>
+      <tr><td class="code">QA-03</td><td>تدقيق الولوج: آلياً، وبقارئات الشاشة بالعربية</td><td>تقرير الولوج</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-13</td></tr>
+      <tr><td class="code">QA-04</td><td>اختبارات الأداء على أجهزة متوسطة وبشبكة 4G</td><td>تقرير الأداء</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-13</td></tr>
+      <tr><td class="code">QA-05</td><td>اختبار التحمل للبحث والمحادثة</td><td>تقرير التحمل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-06</td></tr>
+      <tr><td class="code">QA-06</td><td>الاستلام مع المرجع العلمي: المحتوى والمساعد</td><td>محضر الاستلام</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-10</td></tr>
+      <tr><td class="code">QA-07</td><td>النسخة التجريبية المغلقة مع 30 إلى 50 مختبِراً</td><td>تقرير الملاحظات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">QA-06</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.11 -->
+  <h3>14.11 الأمن وحماية المعطيات <span class="tag">SEC · مطور الواجهة الخلفية وصاحب المشروع</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">SEC-01</td><td>رؤوس الأمان وسياسة CSP</td><td>إعدادات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">FE-01</td></tr>
+      <tr><td class="code">SEC-02</td><td>المصادقة الثنائية للوحة الإدارة، وسجل التدقيق</td><td>إعدادات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-03</td></tr>
+      <tr><td class="code">SEC-03</td><td>تدقيق أمني وفق قائمة OWASP Top 10</td><td>تقرير التدقيق</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-15</td></tr>
+      <tr><td class="code">SEC-04</td><td>سياسة الخصوصية، والتصريح لدى اللجنة الوطنية <bdi>(CNDP)</bdi></td><td>وثائق وتصريح</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">SEC-05</td><td>إخفاء الهوية ومدد الاحتفاظ في سجلات المحادثة</td><td>إعدادات</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">AI-09</td></tr>
+      <tr><td class="code">SEC-06</td><td>الإشعارات القانونية وشروط الاستعمال</td><td>صفحات قانونية</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">SEC-04</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 14.12 -->
+  <h3>14.12 الإطلاق والتشغيل <span class="tag">RUN · صاحب المشروع</span></h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:9%">الرمز</th><th>المهمة</th><th style="width:20%">المخرَج</th><th class="c" style="width:9%">الأولوية</th><th style="width:14%">يعتمد على</th></tr></thead>
+    <tbody>
+      <tr><td class="code">RUN-01</td><td>خطة الإطلاق: الإعلان، الشبكات الاجتماعية، الشركاء الأكاديميون</td><td>خطة الإطلاق</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">—</td></tr>
+      <tr><td class="code">RUN-02</td><td>صفحة «كيف يعمل المساعد؟»</td><td>صفحة منشورة</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">GOV-02</td></tr>
+      <tr><td class="code">RUN-03</td><td>تكوين فريق التحرير على لوحة الإدارة</td><td>دليل وجلسة تكوين</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">BE-05</td></tr>
+      <tr><td class="code">RUN-04</td><td>دليل التشغيل: الحوادث، النسخ الاحتياطي، التكاليف</td><td>دليل التشغيل</td><td class="c"><span class="b mvp">MVP</span></td><td class="code">CLD-09</td></tr>
+      <tr><td class="code">RUN-05</td><td>مراجعة شهرية للمؤشرات، وللأسئلة التي لم يجد لها المساعد جواباً</td><td>تقرير شهري</td><td class="c"><span class="b cont">مستمر</span></td><td class="code">AI-09</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="chapter" id="s15">
+  <span class="marker">QQS15QQ</span>
+  <div class="chapter-head"><span class="no">15</span><div><span class="kicker">من يفعل ماذا، ومتى</span><h2>الفريق والجدول الزمني</h2></div></div>
+
+  <h3 class="mt0">الفريق الأدنى</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:22%">الدور</th><th>المسؤوليات</th><th style="width:16%">المسارات</th><th style="width:19%">الالتزام</th></tr></thead>
+    <tbody>
+      <tr><td><b>صاحب المشروع</b><span class="sub">ومنسق المحتوى</span></td><td>التأطير، وجمع المحتوى، والتحرير، والإطلاق</td><td class="code">GOV, COL, RUN</td><td>مستمر</td></tr>
+      <tr><td><b>المرجع العلمي</b></td><td>المصادقة على المحتوى وعلى سلوك المساعد، ومجموعة التقييم</td><td class="code">DAT-09, AI-01, QA-06</td><td>حضور منتظم طوال المشروع</td></tr>
+      <tr><td><b>مصمم UX/UI</b><span class="sub">خبرة بالعربية والاتجاه من اليمين</span></td><td>البحث، والهوية، ونظام التصميم، والنماذج</td><td class="code">UX</td><td>متفرغ خلال مرحلة التصميم، ثم حسب الحاجة</td></tr>
+      <tr><td><b>مطور الواجهة الأمامية</b></td><td>القوالب، والقارئ، والبحث، والمحادثة، والأداء</td><td class="code">FE, QA</td><td>متفرغ عند تقدم التصميم</td></tr>
+      <tr><td><b>مطور الواجهة الخلفية و DevOps</b></td><td>نظام إدارة المحتوى، والواجهات البرمجية، ومنصة المراجعة، والسحابة، وCI/CD، والأمن</td><td class="code">BE, CLD, OPS, SEC</td><td>متفرغ بعد التأطير</td></tr>
+      <tr><td><b>مهندس البيانات والذكاء الاصطناعي</b></td><td>المعالجة، والتعرف الضوئي، والتفريغ، والاسترجاع والتوليد، والتقييم</td><td class="code">DAT, AI</td><td>متفرغ بعد التأطير</td></tr>
+      <tr><td><b>المراجعون</b></td><td>مراجعة النصوص والتفريغات</td><td class="code">DAT-09</td><td>3 إلى 6 أشخاص بدوام جزئي</td></tr>
+    </tbody>
+  </table>
+
+  <h3>المحطات</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:8%">المحطة</th><th style="width:28%">الحدث</th><th>معيار الاجتياز</th></tr></thead>
+    <tbody>
+      <tr><td><b>م1</b></td><td>انتهاء التأطير</td><td>الجرد منطلق، وقرار المساعد متخذ، ودفتر التحملات معتمد</td></tr>
+      <tr><td><b>م2</b></td><td>اعتماد التصميم</td><td>نظام التصميم والنماذج مصادق عليها، والمسارات الأربعة مختبرة مع المستخدمين</td></tr>
+      <tr><td><b>م3</b></td><td>اكتمال وظائف MVP</td><td>الموقع ولوحة الإدارة والبحث تعمل في ما قبل الإنتاج، ومحتوى الموجة 1 منشور</td></tr>
+      <tr><td><b>م4</b></td><td>جاهزية المساعد</td><td>بلوغ عتبات التقييم في الفصل 08، ومصادقة المرجع العلمي</td></tr>
+      <tr><td><b>م5</b></td><td>الإطلاق العام</td><td>بوابات الجودة كلها ناجحة، وملاحظات النسخة التجريبية معالجة، وخطة الإطلاق جاهزة</td></tr>
+    </tbody>
+  </table>
+  <h3>مخطط غانت</h3>
+  <div class="chart">
+    <p class="ct">تسلسل المسارات حتى الإطلاق العام</p>
+    <p class="cs">يُقرأ من اليمين إلى اليسار. يبيّن ترتيب المسارات وتداخلها، لا مدداً محددة. فالمدة الفعلية تتوقف على نتائج الجرد (COL-02 وCOL-03) وعلى حجم الفريق المتاح.</p>
+    <div class="legend">
+      <span><i style="background:var(--green)"></i>المنتج والتقنية</span>
+      <span><i style="background:var(--ochre)"></i>المحتوى</span>
+      <span><i style="background:var(--blue)"></i>الذكاء الاصطناعي</span>
+      <span><i style="background:var(--neutral)"></i>القيادة والجودة</span>
+      <span><i style="background:transparent;border:1.5px dashed var(--ochre)"></i>نشاط مستمر</span>
+      <span><i style="background:var(--ink);width:9px;height:9px;transform:rotate(45deg);border-radius:0"></i>محطة</span>
+    </div>
+    <div class="gantt">
+      <div class="grid"><i style="--w:3"></i><i style="--w:12"></i><i style="--w:20"></i></div>
+      <div class="row head"><div class="lab muted">المرحلة</div>
+        <div class="months">
+          <span style="grid-column:span 3">التأطير</span><span style="grid-column:span 9">التصميم والأسس</span>
+          <span style="grid-column:span 8">البناء</span><span style="grid-column:span 6">التجريب والإطلاق</span>
+        </div>
+      </div>
+      <div class="row"><div class="lab"><b>التأطير والحوكمة</b></div><div class="trk"><div class="bar n" style="--s:1;--e:3"></div></div></div>
+      <div class="row"><div class="lab"><b>جمع المحتوى</b></div><div class="trk"><div class="bar o" style="--s:2;--e:10"></div></div></div>
+      <div class="row"><div class="lab"><b>إعداد البيانات ومعالجتها</b></div><div class="trk"><div class="bar o" style="--s:4;--e:26"></div></div></div>
+      <div class="row"><div class="lab"><b>المراجعة على موجات</b><span class="k">مستمرة</span></div><div class="trk"><div class="bar ghost" style="--s:8;--e:26"></div></div></div>
+      <div class="row"><div class="lab"><b>تصميم UX/UI</b></div><div class="trk"><div class="bar g" style="--s:3;--e:12"></div></div></div>
+      <div class="row"><div class="lab"><b>السحابة و CI/CD</b></div><div class="trk"><div class="bar g" style="--s:5;--e:10"></div></div></div>
+      <div class="row"><div class="lab"><b>الواجهة الخلفية</b></div><div class="trk"><div class="bar g" style="--s:6;--e:20"></div></div></div>
+      <div class="row"><div class="lab"><b>الواجهة الأمامية</b></div><div class="trk"><div class="bar g" style="--s:8;--e:22"></div></div></div>
+      <div class="row"><div class="lab"><b>الذكاء الاصطناعي</b></div><div class="trk"><div class="bar bl" style="--s:12;--e:24"></div></div></div>
+      <div class="row"><div class="lab"><b>الأمن وحماية المعطيات</b></div><div class="trk"><div class="bar g" style="--s:18;--e:24"></div></div></div>
+      <div class="row"><div class="lab"><b>الجودة والاختبارات</b></div><div class="trk"><div class="bar n" style="--s:14;--e:26"></div></div></div>
+      <div class="row"><div class="lab"><b>النسخة التجريبية المغلقة</b></div><div class="trk"><div class="bar n" style="--s:21;--e:25"></div></div></div>
+      <div class="row"><div class="lab"><b>الإطلاق</b></div><div class="trk"><div class="bar n" style="--s:24;--e:26"></div></div></div>
+      <div class="row ms-row" style="border-bottom:none"><div class="lab"><b>المحطات</b></div>
+        <div class="trk">
+          <i class="ms" style="--w:3"></i><span class="msl" style="--w:3">م1</span>
+          <i class="ms" style="--w:12"></i><span class="msl" style="--w:12">م2</span>
+          <i class="ms" style="--w:20"></i><span class="msl" style="--w:20">م3</span>
+          <i class="ms" style="--w:24"></i><span class="msl" style="--w:24">م4</span>
+          <i class="ms" style="--w:25.6"></i><span class="msl" style="--w:25.6">م5</span>
+        </div>
+      </div>
+    </div>
+    <p class="src">م5 = الإطلاق العام، ويستمر العمل بعده على مزايا V1 ثم V2. وتُحدَّد التواريخ بعد الجرد وتشكيل الفريق.</p>
+  </div>
+
+</section>
+
+<section class="chapter" id="s16">
+  <span class="marker">QQS16QQ</span>
+  <div class="chapter-head"><span class="no">16</span><div><span class="kicker">الاستباق</span><h2>المخاطر</h2></div></div>
+
+  <h3 class="mt0">مصفوفة الاحتمال والأثر</h3>
+  <div class="chart">
+    <p class="ct">موقع كل خطر حسب احتمال وقوعه وأثره المحتمل</p>
+    <p class="cs">الأرقام تحيل إلى الجدول أدناه. ولون الخلفية يدل على درجة الخطورة: منخفضة، أو متوسطة، أو مرتفعة</p>
+    <div class="matrix">
+      <div class="vaxis axis">الاحتمال</div>
+      <div class="ylab" style="grid-row:1;grid-column:2">مرتفع</div>
+      <div class="ylab" style="grid-row:2;grid-column:2">متوسط</div>
+      <div class="ylab" style="grid-row:3;grid-column:2">منخفض</div>
+
+      <div class="cell me" style="grid-row:1;grid-column:3"></div>
+      <div class="cell hi" style="grid-row:1;grid-column:4"><span class="dot">1</span><span class="dot">9</span></div>
+      <div class="cell hi" style="grid-row:1;grid-column:5"><span class="dot">2</span></div>
+
+      <div class="cell lo" style="grid-row:2;grid-column:3"></div>
+      <div class="cell me" style="grid-row:2;grid-column:4"><span class="dot">5</span><span class="dot">8</span></div>
+      <div class="cell hi" style="grid-row:2;grid-column:5"><span class="dot">4</span></div>
+
+      <div class="cell lo" style="grid-row:3;grid-column:3"><span class="dot">7</span></div>
+      <div class="cell lo" style="grid-row:3;grid-column:4"><span class="dot">6</span></div>
+      <div class="cell me" style="grid-row:3;grid-column:5"><span class="dot">3</span></div>
+
+      <div class="xlab" style="grid-row:4;grid-column:3">منخفض</div>
+      <div class="xlab" style="grid-row:4;grid-column:4">متوسط</div>
+      <div class="xlab" style="grid-row:4;grid-column:5">مرتفع</div>
+      <div class="xlab axis" style="grid-row:5;grid-column:3 / 6">الأثر</div>
+    </div>
+    <div class="legend" style="margin:10px 0 0">
+      <span><i style="background:var(--good-tint);border:1px solid #c9e4c9"></i>خطورة منخفضة</span>
+      <span><i style="background:var(--warn-tint);border:1px solid #f0dca5"></i>خطورة متوسطة</span>
+      <span><i style="background:var(--crit-tint);border:1px solid #ecc3bf"></i>خطورة مرتفعة</span>
+    </div>
+  </div>
+
+  <h3>سجل المخاطر</h3>
+  <table class="tbl compact">
+    <thead><tr><th class="c" style="width:4%">#</th><th style="width:25%">الخطر</th><th style="width:15%">الأثر</th><th>الإجراء الوقائي</th><th style="width:13%">المهام</th></tr></thead>
+    <tbody>
+      <tr><td class="c"><b>1</b></td><td>ضعف جودة التعرف الضوئي أو التفريغ</td><td>تأخير وأخطاء</td><td>مقارنات قبل الاختيار، وملفات الناشرين الرقمية، ومراجعة بشرية، وترتيب الأولويات</td><td class="code">DAT-02, DAT-03</td></tr>
+      <tr><td class="c"><b>2</b></td><td>الاستهانة بعبء المراجعة</td><td>تأخير كبير</td><td>تقدير على عينة، وفريق مراجعين، وإطلاق على موجات</td><td class="code">DAT-08, COL-10</td></tr>
+      <tr><td class="c"><b>3</b></td><td>خطأ في آية قرآنية</td><td>خطير: المصداقية والبعد الديني</td><td>تحقق آلي منهجي من كل آية، ثم مصادقة بشرية</td><td class="code">DAT-07</td></tr>
+      <tr><td class="c"><b>4</b></td><td>أن ينسب المساعد إلى العالِم ما لم يقله</td><td>خطير</td><td>الخيار (أ)، وإحالات إلزامية، وامتناع عند غياب المصدر، وتقييم، وإشراف دائم</td><td class="code">GOV-02, AI-06, AI-10</td></tr>
+      <tr><td class="c"><b>5</b></td><td>انتقادات لمبدأ ربط الذكاء الاصطناعي بعالِم</td><td>السمعة</td><td>مباركة العالِم، والشفافية، وصفحة «كيف يعمل المساعد؟»</td><td class="code">GOV-02, RUN-02</td></tr>
+      <tr><td class="c"><b>6</b></td><td>ارتفاع مفاجئ في تكاليف الذكاء الاصطناعي بسبب سوء الاستعمال أو الروبوتات</td><td>الميزانية</td><td>حد للطلبات، وTurnstile، وسقف شهري، وذاكرة مؤقتة</td><td class="code">BE-11, CLD-09</td></tr>
+      <tr><td class="c"><b>7</b></td><td>الاعتماد على يوتيوب</td><td>التوفر</td><td>حفظ الملفات الأصلية، وإمكانية الانتقال إلى استضافة مستقلة</td><td class="code">COL-06, COL-09</td></tr>
+      <tr><td class="c"><b>8</b></td><td>عيوب في الاتجاه من اليمين أو في الخط العربي</td><td>الجودة المدرَكة</td><td>تصميم الاتجاه منذ النماذج، واختبارات بصرية آلية، ومراجعون ناطقون بالعربية</td><td class="code">UX-06, OPS-04</td></tr>
+      <tr><td class="c"><b>9</b></td><td>تضخم النطاق</td><td>تأخير</td><td>الالتزام بأولويات MVP وV1 وV2، وكل إضافة تذهب إلى قائمة الانتظار</td><td class="code">GOV-07</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="chapter" id="s17">
+  <span class="marker">QQS17QQ</span>
+  <div class="chapter-head"><span class="no">17</span><div><span class="kicker">القياس والقرار</span><h2>مؤشرات النجاح والأسئلة المفتوحة</h2></div></div>
+
+  <h3 class="mt0">مؤشرات النجاح</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:18%">المحور</th><th>المؤشر</th><th style="width:26%">الهدف</th><th style="width:18%">الأداة</th></tr></thead>
+    <tbody>
+      <tr><td><b>المتن</b></td><td>نسبة الأعمال المجرودة التي نُشرت وصودق عليها</td><td>100% من الموجة 1 عند الإطلاق</td><td>لوحة متابعة المعالجة</td></tr>
+      <tr><td><b>الجودة التقنية</b></td><td>مؤشرات الويب الأساسية ونقاط Lighthouse</td><td>«جيد» في كل القوالب، و95 على الأقل</td><td>Lighthouse CI</td></tr>
+      <tr><td><b>الاستعمال</b></td><td>الزوار الشهريون، ومدة القراءة والاستماع، ونسبة العودة بعد 30 يوماً</td><td>تُحدَّد القيم المرجعية بعد 3 أشهر</td><td>Umami</td></tr>
+      <tr><td><b>المساعد</b></td><td>نسبة الأجوبة المقيَّمة إيجاباً، ونسبة الامتناع، والإحالات الخاطئة المؤكدة</td><td>80% على الأقل، و0 إحالة خاطئة</td><td>Langfuse ولوحة الإشراف</td></tr>
+      <tr><td><b>الإشعاع</b></td><td>الاستشهاد بالمنصة في أعمال جامعية، والمشاركات</td><td>تتبع ربع سنوي</td><td>رصد يدوي</td></tr>
+    </tbody>
+  </table>
+
+  <h3>الأسئلة المفتوحة: قرارات مطلوبة من صاحب المشروع</h3>
+  <div class="grid2">
+    <div class="card pcard"><span class="n">1</span><div><p class="small mt0"><b>الحجم الفعلي للمتن:</b> كم كتاباً ومقالاً وساعة محاضرات؟ وبأي صيغ؟</p></div></div>
+    <div class="card pcard"><span class="n">2</span><div><p class="small mt0"><b>الموجود حالياً:</b> هل هناك موقع، أو قناة يوتيوب رسمية، أو ملفات رقمية لدى الناشرين؟</p></div></div>
+    <div class="card pcard"><span class="n">3</span><div><p class="small mt0"><b>المساعد:</b> الخيار (أ) أم الخيار (ب)؟ (الفصل 08)</p></div></div>
+    <div class="card pcard"><span class="n">4</span><div><p class="small mt0"><b>التحميل:</b> هل تحميل ملفات PDF مرغوب فيه؟</p></div></div>
+    <div class="card pcard"><span class="n">5</span><div><p class="small mt0"><b>الميزانية والآجال:</b> ما الميزانية والموعد المستهدفان؟ وهل الفريق داخلي، أم متعاقدون، أم متطوعون؟</p></div></div>
+    <div class="card pcard"><span class="n">6</span><div><p class="small mt0"><b>الهوية:</b> ما اسم المنصة واسم نطاقها؟</p></div></div>
+    <div class="card pcard"><span class="n">7</span><div><p class="small mt0"><b>الاستضافة:</b> خدمات مُدارة (المقترح)، أم خادم واحد مستضاف ذاتياً بتكلفة أقل وجهد تشغيل أكبر؟</p></div></div>
+  </div>
+
+  <h3>الخطوات التالية المقترحة</h3>
+  <div class="flow">
+    <div class="step n"><b>أولاً</b>الإجابة عن الأسئلة المفتوحة</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o"><b>بالتوازي</b>إطلاق الجرد<span class="k"><bdi>COL-01 … COL-03</bdi></span></div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g hl"><b>بعد ذلك</b>اعتماد دفتر التحملات 1.0<span class="k">GOV-05 · المحطة م1</span></div>
+  </div>
+
+  <p class="quote" style="margin:12px 30px 0;font-size:12.5pt">والحمد لله الذي بنعمته تتم الصالحات</p>
+</section>
+
+</body>
+</html>

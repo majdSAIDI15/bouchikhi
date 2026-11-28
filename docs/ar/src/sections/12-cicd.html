@@ -1,0 +1,62 @@
+<section class="chapter" id="s12">
+  <span class="marker">QQS12QQ</span>
+  <div class="chapter-head"><span class="no">12</span><div><span class="kicker">DevOps</span><h2>التكامل والنشر المستمران <bdi>CI/CD</bdi></h2></div></div>
+
+  <p class="lead">يُختبر كل تغيير في الكود آلياً، ويُعاين في بيئة مستقلة، قبل أن يصل إلى المستخدمين. ويكون النشر في الإنتاج قراراً بشرياً بسيطاً بوسم إصدار، مع إمكانية التراجع الفوري.</p>
+
+  <h3 class="mt0">خط الإنتاج</h3>
+  <div class="flow-label">عند كل طلب دمج</div>
+  <div class="flow">
+    <div class="step n"><b>دفع الكود</b>فرع قصير العمر</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>التكامل المستمر</b>تدقيق الكود، فحص الأنواع، اختبارات الوحدات، البناء</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>نشر معاينة</b><bdi>Vercel Preview</bdi> + فرع قاعدة بيانات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>بوابات الجودة</b>اختبارات المسارات، الأداء، الولوج، تقييم الذكاء الاصطناعي</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n hl"><b>مراجعة الكود</b>موافقة شخص واحد على الأقل</div>
+  </div>
+  <div class="flow-label">بعد الدمج</div>
+  <div class="flow">
+    <div class="step g"><b>الدمج في main</b>بعد نجاح كل الفحوص</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>ما قبل الإنتاج</b>نشر آلي وهجرات قاعدة البيانات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o"><b>وسم إصدار</b><bdi>vX.Y.Z</bdi> + سجل التغييرات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g hl"><b>الإنتاج</b>نشر آلي، وتراجع فوري عند الحاجة</div>
+  </div>
+
+  <h3>استراتيجية الفروع</h3>
+  <ul>
+    <li>فرع رئيسي واحد محمي هو <bdi>main</bdi>، وفروع ميزات قصيرة العمر لا تتجاوز بضعة أيام (<bdi>trunk-based</bdi>).</li>
+    <li>لا دمج إلا عبر طلب دمج، بعد نجاح الفحوص وموافقة مراجع واحد على الأقل.</li>
+    <li>رسائل الإيداع موحّدة (<bdi>Conventional Commits</bdi>)، ويولَّد منها سجل التغييرات وأرقام الإصدارات آلياً.</li>
+    <li>هجرات قاعدة البيانات متوافقة مع الإصدار السابق (توسيع ثم تقليص)، حتى يبقى التراجع ممكناً دون فقدان معطيات.</li>
+  </ul>
+
+  <h3>بوابات الجودة</h3>
+  <table class="tbl compact">
+    <thead><tr><th style="width:19%">البوابة</th><th style="width:27%">الأداة</th><th>شرط النجاح</th><th style="width:16%">متى</th></tr></thead>
+    <tbody>
+      <tr><td>تدقيق وتنسيق</td><td><bdi>ESLint</bdi>، <bdi>Prettier</bdi>، <bdi>Ruff</bdi></td><td>لا أخطاء</td><td>كل دفع</td></tr>
+      <tr><td>الأنواع</td><td><bdi>tsc</bdi>، <bdi>mypy</bdi></td><td>لا أخطاء</td><td>كل دفع</td></tr>
+      <tr><td>اختبارات الوحدات</td><td><bdi>Vitest</bdi>، <bdi>pytest</bdi></td><td>نجاح الكل، وتغطية لا تقل عن 70% لمنطق الأعمال</td><td>كل دفع</td></tr>
+      <tr><td>المسارات الكاملة</td><td><bdi>Playwright</bdi></td><td>نجاح المسارات الأربعة في الوضعين الفاتح والداكن</td><td>كل طلب دمج</td></tr>
+      <tr><td>الانحدار البصري</td><td>لقطات <bdi>Playwright</bdi></td><td>لا فرق غير مقصود مع الصور المرجعية</td><td>كل طلب دمج</td></tr>
+      <tr><td>الولوج</td><td><bdi>axe-core</bdi></td><td>صفر مخالفة حرجة أو جدية</td><td>كل طلب دمج</td></tr>
+      <tr><td>الأداء</td><td><bdi>Lighthouse CI</bdi></td><td>لا يقل عن 95 على الهاتف، مع احترام ميزانية JavaScript</td><td>كل طلب دمج</td></tr>
+      <tr><td>تقييم المساعد</td><td>مجموعة <bdi>eval/</bdi></td><td>عتبات الفصل 08: صفر إحالة مختلقة، وأمانة لا تقل عن 90%</td><td>عند تغيير خط الذكاء الاصطناعي</td></tr>
+      <tr><td>الأمن</td><td><bdi>Dependabot</bdi>، فحص الأسرار، <bdi>CodeQL</bdi></td><td>لا ثغرة حرجة مفتوحة</td><td>يومياً وعند كل طلب دمج</td></tr>
+      <tr><td>الهجرات</td><td>هجرات <bdi>Payload</bdi></td><td>تنجح على فرع المعاينة قبل الدمج</td><td>كل طلب دمج</td></tr>
+    </tbody>
+  </table>
+
+  <h3>نشر خط المعالجة <bdi>(Python)</bdi></h3>
+  <p class="small">تُبنى صورة <bdi>Docker</bdi> عند كل إصدار، وتُخزَّن في <bdi>GitHub Container Registry</bdi>، ثم تُنشر على الخادم آلياً. وتُدار الأسرار في <bdi>GitHub Secrets</bdi> وفي متغيرات بيئة <bdi>Vercel</bdi>، ولا تُكتب في الكود أبداً.</p>
+<pre class="code"><span class="c"># .github/workflows/ci.yml — هيكل مختصر</span>
+on: [pull_request, push]
+jobs:
+  quality:   <span class="c"># تدقيق، أنواع، اختبارات وحدات، بناء</span>
+    steps: [checkout, setup-node, "pnpm install", "pnpm lint", "pnpm typecheck", "pnpm test", "pnpm build"]
+  e2e:       <span class="c"># على رابط المعاينة</span>
+    needs: quality
+    steps: ["playwright test --project=light,dark", "lhci autorun", "axe"]
+  ai-eval:   <span class="c"># فقط إذا تغيّر pipeline/ أو التعليمات</span>
+    if: <span class="s">contains(changed_files, 'pipeline/')</span>
+    steps: ["python -m eval.run --thresholds eval/thresholds.yml"]</pre>
+</section>

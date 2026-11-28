@@ -1,0 +1,7 @@
+{
+  "name": "cahier-des-charges-ar",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build/build.mjs full", "build:simple": "node build/build.mjs simple" },
+  "devDependencies": { "puppeteer-core": "24.10.0" }
+}

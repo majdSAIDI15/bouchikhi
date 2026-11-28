@@ -1,0 +1,54 @@
+<section class="chapter" id="s16">
+  <span class="marker">QQS16QQ</span>
+  <div class="chapter-head"><span class="no">16</span><div><span class="kicker">الاستباق</span><h2>المخاطر</h2></div></div>
+
+  <h3 class="mt0">مصفوفة الاحتمال والأثر</h3>
+  <div class="chart">
+    <p class="ct">موقع كل خطر حسب احتمال وقوعه وأثره المحتمل</p>
+    <p class="cs">الأرقام تحيل إلى الجدول أدناه. ولون الخلفية يدل على درجة الخطورة: منخفضة، أو متوسطة، أو مرتفعة</p>
+    <div class="matrix">
+      <div class="vaxis axis">الاحتمال</div>
+      <div class="ylab" style="grid-row:1;grid-column:2">مرتفع</div>
+      <div class="ylab" style="grid-row:2;grid-column:2">متوسط</div>
+      <div class="ylab" style="grid-row:3;grid-column:2">منخفض</div>
+
+      <div class="cell me" style="grid-row:1;grid-column:3"></div>
+      <div class="cell hi" style="grid-row:1;grid-column:4"><span class="dot">1</span><span class="dot">9</span></div>
+      <div class="cell hi" style="grid-row:1;grid-column:5"><span class="dot">2</span></div>
+
+      <div class="cell lo" style="grid-row:2;grid-column:3"></div>
+      <div class="cell me" style="grid-row:2;grid-column:4"><span class="dot">5</span><span class="dot">8</span></div>
+      <div class="cell hi" style="grid-row:2;grid-column:5"><span class="dot">4</span></div>
+
+      <div class="cell lo" style="grid-row:3;grid-column:3"><span class="dot">7</span></div>
+      <div class="cell lo" style="grid-row:3;grid-column:4"><span class="dot">6</span></div>
+      <div class="cell me" style="grid-row:3;grid-column:5"><span class="dot">3</span></div>
+
+      <div class="xlab" style="grid-row:4;grid-column:3">منخفض</div>
+      <div class="xlab" style="grid-row:4;grid-column:4">متوسط</div>
+      <div class="xlab" style="grid-row:4;grid-column:5">مرتفع</div>
+      <div class="xlab axis" style="grid-row:5;grid-column:3 / 6">الأثر</div>
+    </div>
+    <div class="legend" style="margin:10px 0 0">
+      <span><i style="background:var(--good-tint);border:1px solid #c9e4c9"></i>خطورة منخفضة</span>
+      <span><i style="background:var(--warn-tint);border:1px solid #f0dca5"></i>خطورة متوسطة</span>
+      <span><i style="background:var(--crit-tint);border:1px solid #ecc3bf"></i>خطورة مرتفعة</span>
+    </div>
+  </div>
+
+  <h3>سجل المخاطر</h3>
+  <table class="tbl compact">
+    <thead><tr><th class="c" style="width:4%">#</th><th style="width:25%">الخطر</th><th style="width:15%">الأثر</th><th>الإجراء الوقائي</th><th style="width:13%">المهام</th></tr></thead>
+    <tbody>
+      <tr><td class="c"><b>1</b></td><td>ضعف جودة التعرف الضوئي أو التفريغ</td><td>تأخير وأخطاء</td><td>مقارنات قبل الاختيار، وملفات الناشرين الرقمية، ومراجعة بشرية، وترتيب الأولويات</td><td class="code">DAT-02, DAT-03</td></tr>
+      <tr><td class="c"><b>2</b></td><td>الاستهانة بعبء المراجعة</td><td>تأخير كبير</td><td>تقدير على عينة، وفريق مراجعين، وإطلاق على موجات</td><td class="code">DAT-08, COL-10</td></tr>
+      <tr><td class="c"><b>3</b></td><td>خطأ في آية قرآنية</td><td>خطير: المصداقية والبعد الديني</td><td>تحقق آلي منهجي من كل آية، ثم مصادقة بشرية</td><td class="code">DAT-07</td></tr>
+      <tr><td class="c"><b>4</b></td><td>أن ينسب المساعد إلى العالِم ما لم يقله</td><td>خطير</td><td>الخيار (أ)، وإحالات إلزامية، وامتناع عند غياب المصدر، وتقييم، وإشراف دائم</td><td class="code">GOV-02, AI-06, AI-10</td></tr>
+      <tr><td class="c"><b>5</b></td><td>انتقادات لمبدأ ربط الذكاء الاصطناعي بعالِم</td><td>السمعة</td><td>مباركة العالِم، والشفافية، وصفحة «كيف يعمل المساعد؟»</td><td class="code">GOV-02, RUN-02</td></tr>
+      <tr><td class="c"><b>6</b></td><td>ارتفاع مفاجئ في تكاليف الذكاء الاصطناعي بسبب سوء الاستعمال أو الروبوتات</td><td>الميزانية</td><td>حد للطلبات، وTurnstile، وسقف شهري، وذاكرة مؤقتة</td><td class="code">BE-11, CLD-09</td></tr>
+      <tr><td class="c"><b>7</b></td><td>الاعتماد على يوتيوب</td><td>التوفر</td><td>حفظ الملفات الأصلية، وإمكانية الانتقال إلى استضافة مستقلة</td><td class="code">COL-06, COL-09</td></tr>
+      <tr><td class="c"><b>8</b></td><td>عيوب في الاتجاه من اليمين أو في الخط العربي</td><td>الجودة المدرَكة</td><td>تصميم الاتجاه منذ النماذج، واختبارات بصرية آلية، ومراجعون ناطقون بالعربية</td><td class="code">UX-06, OPS-04</td></tr>
+      <tr><td class="c"><b>9</b></td><td>تضخم النطاق</td><td>تأخير</td><td>الالتزام بأولويات MVP وV1 وV2، وكل إضافة تذهب إلى قائمة الانتظار</td><td class="code">GOV-07</td></tr>
+    </tbody>
+  </table>
+</section>

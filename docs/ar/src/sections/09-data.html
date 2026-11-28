@@ -1,0 +1,53 @@
+<section class="chapter" id="s09">
+  <span class="marker">QQS09QQ</span>
+  <div class="chapter-head"><span class="no">09</span><div><span class="kicker">المسار الحرج</span><h2>جمع المحتوى ومعالجته</h2></div></div>
+
+  <p class="lead">أطول ورش في المشروع ليس الموقع، بل تحويل التراث إلى نص موثوق ومهيكل. ولذلك ينطلق هذا الورش منذ بداية المشروع، ويستمر بالتوازي مع التصميم والتطوير.</p>
+
+  <h3 class="mt0">1. جمع المحتوى</h3>
+  <div class="grid3">
+    <div class="card"><h4 class="mt0">الكتب والمقالات</h4><p class="small">يُطلب من الناشرين ملفهم الأصلي (<bdi>Word</bdi>/<bdi>InDesign</bdi>)، لأنه يغني عن التعرف الضوئي. فإن تعذّر فملف PDF. وإلا فمسح ضوئي بدقة <bdi>400 dpi</bdi>.</p></div>
+    <div class="card"><h4 class="mt0">المحاضرات</h4><p class="small">جرد القنوات والروابط، ثم تنزيل الصوت والصورة بأفضل جودة متاحة، وحفظ الأصل.</p></div>
+    <div class="card"><h4 class="mt0">السيرة والوثائق</h4><p class="small">صور، وشهادات، ومراحل المسار، وأغلفة الكتب، وفهارسها، وتواريخ المحاضرات وأماكنها.</p></div>
+  </div>
+  <p class="small">تُحفظ كل المصادر الأصلية في أرشيف آمن بنسختين، إحداهما خارج الموقع، قبل أي معالجة.</p>
+
+  <h3>2. معالجة الكتب والمقالات</h3>
+  <div class="flow">
+    <div class="step o"><b>المصدر</b>ملف الناشر أو صور الصفحات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>التعرف الضوئي</b>المحرك الفائز في المقارنة</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>الهيكلة</b>عناوين، فقرات، حواشٍ، آيات، أرقام الصفحات</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>تصحيح آلي</b>مقارنة الآيات، وتعليم المواضع المشكوك فيها</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o"><b>مراجعة بشرية</b>صفحة بصفحة</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n hl"><b>المصادقة والنشر</b>ثم الفهرسة</div>
+  </div>
+  <p class="small"><b>مقارنة محركات التعرف الضوئي</b> على 20 صفحة تمثيلية، بين محركين أو ثلاثة: مثلاً <bdi>Google Document AI</bdi>، و<bdi>Azure Document Intelligence</bdi>، وتعرف ضوئي بنموذج رؤية. والمعيار نسبة الخطأ في الحروف، وجودة التعامل مع الحواشي والآيات والتخطيط.</p>
+
+  <h3>3. معالجة المحاضرات</h3>
+  <div class="flow">
+    <div class="step o"><b>الصوت الأصلي</b>بعد الجرد والتنزيل</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step g"><b>تفريغ آلي</b>مقاطع مؤقتة بالثانية</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step bl"><b>معالجة لاحقة</b>ترقيم، فقرات، آيات، فصل الأسئلة، فصول، ملخص</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step o"><b>مراجعة بشرية</b>الصوت والنص متزامنان</div><div class="arr"><svg><use href="#arrow"/></svg></div>
+    <div class="step n hl"><b>المصادقة والنشر</b>تفريغ متزامن، بحث، مساعد</div>
+  </div>
+  <p class="small"><b>مقارنة محركات التفريغ</b> على 30 دقيقة تمثيلية تجمع الفصحى ومقاطع بالدارجة وأسئلة الجمهور، بين محركين أو ثلاثة: مثلاً <bdi>Whisper large-v3</bdi> مستضافاً ذاتياً، وواجهة أو اثنتان تجاريتان. والمعيار نسبة الخطأ ودقة التوقيت.</p>
+
+  <h3>4. الصيغة المحورية: مصدر واحد لكل الاستعمالات</h3>
+  <p class="small">يُخزَّن كل عمل في ملف <bdi>JSON</bdi> مقسم إلى كتل. ولكل كتلة نوع، ونص، والصفحة الأصلية، ومعرّف ثابت للفقرة. وهذه الصيغة محفوظة بنسخ متتابعة، وتغذي القارئ والبحث والمساعد والتصدير (<bdi>EPUB</bdi> و<bdi>PDF</bdi> في <span class="b v2">V2</span>).</p>
+<pre class="code"><span class="c">// مثال مختصر — صيغة محورية لكتاب</span>
+{
+  "work": "book-0007",  "edition": "<span class="c">ط 1</span>",  "version": 3,
+  "blocks": [
+    { "id": "b-0451", "type": "heading",   "level": 2, "page": 45, "text": "<span class="s">…</span>" },
+    { "id": "b-0452", "type": "paragraph", "page": 45, "text": "<span class="s">…</span>", "notes": ["n-031"] },
+    { "id": "b-0453", "type": "verse",     "page": 45, "surah": 2, "ayah": 31, "verified": true },
+    { "id": "n-031",  "type": "footnote",  "page": 45, "text": "<span class="s">…</span>" }
+  ],
+  "review": { "status": "validated", "by": "<span class="s">reviewer-02</span>", "at": "2027-01-12" }
+}</pre>
+
+  <h3>5. المراجعة البشرية</h3>
+  <p class="small">المراجعة البشرية للنصوص والتفريغات هي أثقل عمل في المشروع، ويتوقف حجمها على نتائج الجرد. لذلك تُقاس على عينة من الصفحات والمحاضرات قبل أي تخطيط. ويتولاها فريق من 3 إلى 6 مراجعين، طلبةٍ يُكوَّنون على دليل المراجعة، ويصادق المرجع العلمي على عملهم.</p>
+  <div class="callout"><span class="title">النشر على موجات</span>تُنشر أولاً الأعمال الكبرى والمحاضرات الأكثر مشاهدة (الموجة 1)، ثم يغتني الموقع والمساعد تدريجياً (الموجتان 2 و3). ولا ينتظر الإطلاقُ اكتمالَ المتن كله.</div>
+</section>

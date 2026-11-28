@@ -1,0 +1,124 @@
+{
+  "traitement": "Frame vidéo -> agrandissement x4 Real-ESRGAN (realesrgan-x4plus, sans restauration de visage) -> détourage BiRefNet-portrait (rembg) -> recadrage -> WebP. Variante -ink : bichromie encre #102A22 / papier #F3EAD8.",
+  "droits": "Images issues de la chaîne YouTube « الشاهد البوشيخي » et du site de la fondation Mobdii. Usage POC ; à faire valider par l'entourage du Dr. avant mise en ligne publique.",
+  "photos": [
+    {
+      "file": "portrait-black.webp",
+      "ink": "portrait-black-ink.webp",
+      "source": "youtube",
+      "video_id": "ZgrYjoR0TxM",
+      "url": "https://www.youtube.com/watch?v=ZgrYjoR0TxM&t=1710s",
+      "timestamp_s": 1710,
+      "video_title": "Al-Shahid Al-Bouchikhi: The Concept of Fiqh (Jurisprudence) in the Holy Quran",
+      "note": null
+    },
+    {
+      "file": "teaching-zellige.webp",
+      "ink": "teaching-zellige-ink.webp",
+      "source": "youtube",
+      "video_id": "C08QIiexw3I",
+      "url": "https://www.youtube.com/watch?v=C08QIiexw3I&t=165s",
+      "timestamp_s": 165,
+      "video_title": "الصيام طهارة 2  الشاهد البوشيخي",
+      "note": null
+    },
+    {
+      "file": "gesture-raised.webp",
+      "ink": "gesture-raised-ink.webp",
+      "source": "youtube",
+      "video_id": "SnmdQg_Lu_I",
+      "url": "https://www.youtube.com/watch?v=SnmdQg_Lu_I&t=998s",
+      "timestamp_s": 998,
+      "video_title": "الصيام طهارة 1  الشاهد البوشيخي",
+      "note": null
+    },
+    {
+      "file": "gesture-point.webp",
+      "ink": "gesture-point-ink.webp",
+      "source": "youtube",
+      "video_id": "SnmdQg_Lu_I",
+      "url": "https://www.youtube.com/watch?v=SnmdQg_Lu_I&t=472s",
+      "timestamp_s": 472,
+      "video_title": "الصيام طهارة 1  الشاهد البوشيخي",
+      "note": null
+    },
+    {
+      "file": "brown-open.webp",
+      "ink": "brown-open-ink.webp",
+      "source": "youtube",
+      "video_id": "dV_wHrcrlrc",
+      "url": "https://www.youtube.com/watch?v=dV_wHrcrlrc&t=1010s",
+      "timestamp_s": 1010,
+      "video_title": "الشاهد البوشيخي - الهدى المنهاجي الدرس 26 : سورة النجم 2",
+      "note": null
+    },
+    {
+      "file": "interview.webp",
+      "ink": "interview-ink.webp",
+      "source": "youtube",
+      "video_id": "xrTrGgOZSbg",
+      "url": "https://www.youtube.com/watch?v=xrTrGgOZSbg&t=2481s",
+      "timestamp_s": 2481,
+      "video_title": "حديث الذكريات - الشاهِد البوشيخي",
+      "note": null
+    },
+    {
+      "file": "era-1990s.webp",
+      "ink": "era-1990s-ink.webp",
+      "source": "youtube",
+      "video_id": "9Uf3YR8uYMg",
+      "url": "https://www.youtube.com/watch?v=9Uf3YR8uYMg&t=809s",
+      "timestamp_s": 809,
+      "video_title": "دراسة التراث 2 ـ الشاهد البوشيخي",
+      "note": "Horodatage caméscope 1.1.1990 — probablement la date par défaut de l'appareil : présenter comme « années 1990 »"
+    },
+    {
+      "file": "era-1995.webp",
+      "ink": "era-1995-ink.webp",
+      "source": "youtube",
+      "video_id": "g7Dp3za78jo",
+      "url": "https://www.youtube.com/watch?v=g7Dp3za78jo&t=566s",
+      "timestamp_s": 566,
+      "video_title": "القراءة في التراث و موقع الدراسات المصطلحية - الشاهد البوشيخي",
+      "note": "Horodatage caméscope 10.1.1995"
+    },
+    {
+      "file": "era-2001.webp",
+      "ink": "era-2001-ink.webp",
+      "source": "youtube",
+      "video_id": "bG7WATmpmK8",
+      "url": "https://www.youtube.com/watch?v=bG7WATmpmK8&t=4539s",
+      "timestamp_s": 4539,
+      "video_title": "The Prophetic Method of Education: Al-Shahid Al-Bouchikhi",
+      "note": "Horodatage caméscope 5.6.2001"
+    },
+    {
+      "file": "grey-cap.webp",
+      "ink": "grey-cap-ink.webp",
+      "source": "youtube",
+      "video_id": "d1jl2b_5bcU",
+      "url": "https://www.youtube.com/watch?v=d1jl2b_5bcU&t=1283s",
+      "timestamp_s": 1283,
+      "video_title": "Al-Shahid Al-Bouchikhi - Perspectives on the Concept of Civilization in the Quran",
+      "note": null
+    },
+    {
+      "file": "podium.webp",
+      "ink": "podium-ink.webp",
+      "source": "youtube",
+      "video_id": "dSBAN3ms8QY",
+      "url": "https://www.youtube.com/watch?v=dSBAN3ms8QY&t=691s",
+      "timestamp_s": 691,
+      "video_title": "Al-Shahid Bouchikhi: The Quran and Mankind",
+      "note": null
+    },
+    {
+      "file": "recent.webp",
+      "ink": "recent-ink.webp",
+      "source": "web",
+      "url": "https://www.mobdii.com/files/2020/07/ohstad.jpg",
+      "page": "https://www.mobdii.com/سيرة-ذاتية-مختصرة/",
+      "note": "Visuel de la fondation Mobdii (bas recadré : bandeau texte retiré)"
+    }
+  ]
+}
