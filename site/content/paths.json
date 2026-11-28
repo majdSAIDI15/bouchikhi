@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "madkhal-mustalah",
+    "title": "مدخل إلى الدراسة المصطلحية",
+    "intro": "من سؤال «لماذا المصطلح؟» إلى منهج دراسة المفاهيم القرآنية ومشروع المعجم التاريخي.",
+    "items": [
+      { "type": "video", "ref": "g7Dp3za78jo" },
+      { "type": "article", "ref": "m6240" },
+      { "type": "article", "ref": "m6232" },
+      { "type": "book", "ref": "dirasat-mustalahiyya", "page": 95, "label": "القرآن الكريم والدراسة المصطلحية" },
+      { "type": "video", "ref": "8z8jwHkvkjE" },
+      { "type": "book", "ref": "mujam-tarikhi", "page": 359, "label": "مفهوم المعجم التاريخي للمصطلحات القرآنية المعرَّفة" },
+      { "type": "video", "ref": "PHlvgsqtqmM" }
+    ]
+  },
+  {
+    "slug": "quran-insan",
+    "title": "القرآن والإنسان",
+    "intro": "طبيعة الإنسان ووظيفته، ومظاهر تكريمه، وخطاب القرآن له.",
+    "items": [
+      { "type": "book", "ref": "al-quran-wal-insan", "page": 9, "label": "طبيعة الإنسان ووظيفته" },
+      { "type": "video", "ref": "tki4F8JRGH0" },
+      { "type": "article", "ref": "h4927" },
+      { "type": "book", "ref": "takrim-al-insan", "page": 7, "label": "مقدمة في مفهوم تكريم الله عز وجل للإنسان" },
+      { "type": "article", "ref": "h6098" },
+      { "type": "book", "ref": "al-masala-al-nisaiyya", "page": 9, "label": "النظرة الأولى: خطاب القرآن، خطاب للإنسان" }
+    ]
+  },
+  {
+    "slug": "huda-minhaji",
+    "title": "الهدى المنهاجي في القرآن الكريم",
+    "intro": "المفهوم أولًا، ثم السور على ترتيب النزول: محاضرةً ومقالةً ودرسًا.",
+    "items": [
+      { "type": "video", "ref": "hRq65nfCn2w" },
+      { "type": "article", "ref": "h6278" },
+      { "type": "article", "ref": "m6323" },
+      { "type": "video", "ref": "KDWULSRfHKs" },
+      { "type": "article", "ref": "m6325" },
+      { "type": "video", "ref": "knJOJE9rcks" },
+      { "type": "article", "ref": "m6388" }
+    ]
+  },
+  {
+    "slug": "awda-quran",
+    "title": "العودة إلى القرآن",
+    "intro": "لماذا هُجر القرآن؟ وما شروط الانتفاع به؟ وكيف نعود إليه؟",
+    "items": [
+      { "type": "book", "ref": "shurut-al-intifa", "page": 17, "label": "الشرط الأول: قراءة القرآن" },
+      { "type": "video", "ref": "DiKcSfyPpaU" },
+      { "type": "article", "ref": "h3264" },
+      { "type": "book", "ref": "tabiatuhu-wa-wazifatuhu", "page": 55, "label": "كيف نعود للقرآن" },
+      { "type": "book", "ref": "ruh-al-umma", "page": 31, "label": "كيف تحل فينا روح القرآن؟" }
+    ]
+  }
+]

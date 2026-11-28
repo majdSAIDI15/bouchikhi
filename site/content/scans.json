@@ -1,0 +1,58 @@
+{
+ "ruh-al-umma": {
+  "count": 49,
+  "w": 889,
+  "h": 1300,
+  "hasBack": false,
+  "pdfBytes": 533934
+ },
+ "dirasat-mustalahiyya": {
+  "count": 267,
+  "w": 946,
+  "h": 1300,
+  "hasBack": false,
+  "pdfBytes": 9045490
+ },
+ "mujam-tarikhi": {
+  "count": 38,
+  "w": 819,
+  "h": 1300,
+  "hasBack": false,
+  "pdfBytes": 477762
+ },
+ "shurut-al-intifa": {
+  "count": 56,
+  "w": 920,
+  "h": 1300,
+  "hasBack": true,
+  "pdfBytes": 5694306
+ },
+ "tabiatuhu-wa-wazifatuhu": {
+  "count": 66,
+  "w": 786,
+  "h": 1106,
+  "hasBack": true,
+  "pdfBytes": 3758922
+ },
+ "al-quran-wal-insan": {
+  "count": 58,
+  "w": 806,
+  "h": 1136,
+  "hasBack": true,
+  "pdfBytes": 3970013
+ },
+ "takrim-al-insan": {
+  "count": 60,
+  "w": 797,
+  "h": 1129,
+  "hasBack": true,
+  "pdfBytes": 3888043
+ },
+ "al-masala-al-nisaiyya": {
+  "count": 48,
+  "w": 802,
+  "h": 1127,
+  "hasBack": true,
+  "pdfBytes": 3344524
+ }
+}

@@ -1,0 +1,1373 @@
+{
+ "themes": [
+  {
+   "slug": "quran",
+   "title": "القرآن الكريم ومفاهيمه",
+   "short": "القرآن ومفاهيمه"
+  },
+  {
+   "slug": "huda",
+   "title": "الهدى المنهاجي",
+   "short": "الهدى المنهاجي"
+  },
+  {
+   "slug": "mustalah",
+   "title": "الدراسة المصطلحية والتراث",
+   "short": "المصطلح والتراث"
+  },
+  {
+   "slug": "lisan",
+   "title": "اللسان العربي",
+   "short": "اللسان العربي"
+  },
+  {
+   "slug": "umma",
+   "title": "الأمة وقضايا النهضة",
+   "short": "الأمة والنهضة"
+  },
+  {
+   "slug": "tarbiya",
+   "title": "التربية والتزكية",
+   "short": "التربية والتزكية"
+  },
+  {
+   "slug": "sira",
+   "title": "السيرة النبوية",
+   "short": "السيرة النبوية"
+  },
+  {
+   "slug": "shahadat",
+   "title": "شهادات ولقاءات",
+   "short": "شهادات ولقاءات"
+  }
+ ],
+ "series": [
+  {
+   "slug": "huda-durus",
+   "title": "الهدى المنهاجي في القرآن الكريم",
+   "subtitle": "دروس في السور على ترتيب النزول",
+   "theme": "huda",
+   "intro": "سلسلة دروس يتتبع فيها الدكتور الشاهد البوشيخي «الهدى المنهاجي» في سور القرآن الكريم، سورةً سورة، على ترتيب النزول: من العلق والقلم والمزمل والمدثر إلى قصار السور. سُجّلت أغلب حلقاتها سنة 2013م، ولا تتوفر على القناة الحلقتان 24 و25.",
+   "ids": [
+    "b6ZLaKWrBx4",
+    "KDWULSRfHKs",
+    "3JWXy9nA5KY",
+    "tthhymUHqQU",
+    "Ga7QP5SrZMk",
+    "knJOJE9rcks",
+    "YDwa9Ng0-Kw",
+    "iMNaAUHyseo",
+    "kRcorrJemSg",
+    "SkI_V0nMKjM",
+    "D7FpiRO5ZaE",
+    "NuEzADVNQXc",
+    "wdShKBX-Nno",
+    "5_iUi9fyfkM",
+    "tFuGqEJ_0Jo",
+    "4JXCdbIkznA",
+    "FcVHtZD1qgE",
+    "aB56rL03yMg",
+    "TIFfPkWO2F0",
+    "1cFMnghhakM",
+    "mvYhTmXcS0g",
+    "GvXOpLGUSWo",
+    "sjHoQYRkOyU",
+    "dV_wHrcrlrc"
+   ]
+  },
+  {
+   "slug": "huda-2010",
+   "title": "الهدى المنهاجي في القرآن الكريم",
+   "subtitle": "محاضرة في خمسة أجزاء",
+   "theme": "huda",
+   "intro": "محاضرة تأسيسية في مفهوم «الهدى المنهاجي» نُشرت على القناة مجزأةً في خمسة مقاطع.",
+   "ids": [
+    "hRq65nfCn2w",
+    "wqfBwgljIa8",
+    "jDZjlmQkVlA",
+    "2VAUUG-mrTU",
+    "cHxVsJ26yrI"
+   ]
+  },
+  {
+   "slug": "quran-insan",
+   "title": "القرآن والإنسان",
+   "subtitle": "محاضرة في سبعة أجزاء",
+   "theme": "quran",
+   "intro": "محاضرة نُشرت مجزأةً في سبعة مقاطع، وهي من أكثر تسجيلات القناة مشاهدةً. وقد طُبع موضوعها في رسالة «القرآن والإنسان: أية علاقة؟».",
+   "ids": [
+    "tki4F8JRGH0",
+    "FW_LKRXSnGM",
+    "ARL9efuZZAw",
+    "-OMYC-lVgho",
+    "Z8kgOZTqyVk",
+    "iJembLp9W5Q",
+    "ypQubrSQfUM"
+   ],
+   "book": "al-quran-wal-insan"
+  },
+  {
+   "slug": "arabiyya-tajdid",
+   "title": "العربية وتجديد الدين",
+   "subtitle": "محاضرة في ثلاثة أجزاء",
+   "theme": "lisan",
+   "intro": "محاضرة في منزلة العربية من تجديد أمر الدين، نُشرت في ثلاثة مقاطع، ونُشرت كاملةً في تسجيل مستقل.",
+   "ids": [
+    "fKXAXYHGTq8",
+    "nk8IWmuloDM",
+    "-4k9Y4oKDGg"
+   ]
+  },
+  {
+   "slug": "amn",
+   "title": "مفهوم الأمن في القرآن الكريم",
+   "subtitle": "محاضرة في ثلاثة أجزاء",
+   "theme": "quran",
+   "intro": "دراسة مفهومية لـ«الأمن» في القرآن الكريم، نُشرت في ثلاثة مقاطع.",
+   "ids": [
+    "NezUex8wCsw",
+    "Y7_2k20Oayo",
+    "9_vhzpnOuPU"
+   ]
+  },
+  {
+   "slug": "lisan-arabi",
+   "title": "منزلة اللسان العربي",
+   "subtitle": "أربعة مجالس",
+   "theme": "lisan",
+   "intro": "أربعة مجالس في منزلة اللسان العربي، سُجّلت في أبريل 2014م.",
+   "ids": [
+    "qWZFYsGVU_o",
+    "Kh3a_3QOj1g",
+    "ELx7lK7Hcfc",
+    "L2AibaM7xZw"
+   ]
+  },
+  {
+   "slug": "azmat-tarbiya",
+   "title": "نظرات في أزمة التربية في الأمة الإسلامية",
+   "subtitle": "أربعة أجزاء",
+   "theme": "tarbiya",
+   "intro": "نظرات في أزمة التربية، نُشرت في أربعة مقاطع، ولها تسجيل مطوّل مستقل.",
+   "ids": [
+    "x4JXf0SbZsA",
+    "Efhl9_UrueY",
+    "iyCP_MJ8Ooc",
+    "E2UOtLYPuiQ"
+   ]
+  },
+  {
+   "slug": "manhaj",
+   "title": "المنهج وأهميته",
+   "subtitle": "جزآن",
+   "theme": "mustalah",
+   "intro": null,
+   "ids": [
+    "96WQD7vpE-c",
+    "8ki8u7ZkGRU"
+   ]
+  },
+  {
+   "slug": "siyam",
+   "title": "الصيام طهارة",
+   "subtitle": "جزآن",
+   "theme": "tarbiya",
+   "intro": null,
+   "ids": [
+    "SnmdQg_Lu_I",
+    "C08QIiexw3I"
+   ]
+  },
+  {
+   "slug": "turath",
+   "title": "دراسة التراث",
+   "subtitle": "جزآن",
+   "theme": "mustalah",
+   "intro": null,
+   "ids": [
+    "f_6PPbLlM3Q",
+    "9Uf3YR8uYMg"
+   ]
+  },
+  {
+   "slug": "ruh-shabab",
+   "title": "روح الشباب",
+   "subtitle": "الندوة العالمية للشباب الإسلامي",
+   "theme": "umma",
+   "intro": null,
+   "ids": [
+    "clSRV0BV2WY",
+    "rz0jEr8J-IA"
+   ]
+  },
+  {
+   "slug": "ihtifa",
+   "title": "أمسية احتفاء بالأستاذ الدكتور الشاهد البوشيخي",
+   "subtitle": "ثلاثة أجزاء",
+   "theme": "shahadat",
+   "intro": "أمسية تكريمية سُجّلت في فبراير 2016م.",
+   "ids": [
+    "mGAc89hA5YE",
+    "DoT9DU6ZqUc",
+    "BnNY7Symt9E"
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "rVFEdkUzQ6w",
+   "title": "كلمة في مؤتمر القدس",
+   "ytTitle": "مؤتمر القدس الشاهد البوشيخي",
+   "date": "2016-05-24",
+   "duration": 779,
+   "views": 1563,
+   "series": null,
+   "part": null,
+   "theme": "umma"
+  },
+  {
+   "id": "gGukkLnWq1o",
+   "title": "نحو رؤية شاملة متكاملة في خدمة التراث العربي الإسلامي",
+   "ytTitle": "نحو رؤية شاملة متكاملة في خدمة التراث العربي الإسلامي الشاهد البوشيخي",
+   "date": "2016-04-06",
+   "duration": 4651,
+   "views": 2062,
+   "series": null,
+   "part": null,
+   "theme": "mustalah"
+  },
+  {
+   "id": "rz0jEr8J-IA",
+   "title": "روح الشباب — الجزء ٢",
+   "ytTitle": "الندوة العالمية للشباب الإسلامي : روح الشباب الشاهد البوشيخي 2",
+   "date": "2016-02-22",
+   "duration": 347,
+   "views": 1001,
+   "series": "ruh-shabab",
+   "part": 2,
+   "theme": "umma"
+  },
+  {
+   "id": "clSRV0BV2WY",
+   "title": "روح الشباب — الجزء ١",
+   "ytTitle": "الندوة العالمية للشباب الإسلامي : روح الشباب الشاهد البوشيخي 1",
+   "date": "2016-02-22",
+   "duration": 1112,
+   "views": 1467,
+   "series": "ruh-shabab",
+   "part": 1,
+   "theme": "umma"
+  },
+  {
+   "id": "mGAc89hA5YE",
+   "title": "أمسية احتفاء بالأستاذ الدكتور الشاهد البوشيخي — الجزء ١",
+   "ytTitle": "أمسية احتفاء بالأستاذ الدكتور   الشاهد محمد البوشيخي  الجزء الأول",
+   "date": "2016-02-08",
+   "duration": 966,
+   "views": 492,
+   "series": "ihtifa",
+   "part": 1,
+   "theme": "shahadat"
+  },
+  {
+   "id": "2vAn0y9uCRU",
+   "title": "نظرات في مفهوم الأمن في القرآن الكريم",
+   "ytTitle": "نظرات في مفهوم الأمن في القرآن الكريم للدكتور الشاهد البوشيخي",
+   "date": "2016-02-08",
+   "duration": 3059,
+   "views": 1343,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "1CfDATKnLuA",
+   "title": "مداخلة في ندوة",
+   "ytTitle": "الشاهد محمد البوشيخي",
+   "date": "2016-02-07",
+   "duration": 266,
+   "views": 391,
+   "series": null,
+   "part": null,
+   "theme": "shahadat"
+  },
+  {
+   "id": "BnNY7Symt9E",
+   "title": "أمسية احتفاء بالأستاذ الدكتور الشاهد البوشيخي — الجزء ٣",
+   "ytTitle": "أمسية احتفاء بالأستاذ الدكتور   الشاهد محمد البوشيخي  الجزء الثالث",
+   "date": "2016-02-07",
+   "duration": 2228,
+   "views": 768,
+   "series": "ihtifa",
+   "part": 3,
+   "theme": "shahadat"
+  },
+  {
+   "id": "DoT9DU6ZqUc",
+   "title": "أمسية احتفاء بالأستاذ الدكتور الشاهد البوشيخي — الجزء ٢",
+   "ytTitle": "أمسية احتفاء بالأستاذ الدكتور   الشاهد محمد البوشيخي  الجزء الثاني",
+   "date": "2016-02-07",
+   "duration": 2554,
+   "views": 712,
+   "series": "ihtifa",
+   "part": 2,
+   "theme": "shahadat"
+  },
+  {
+   "id": "Ccq46Chx1N4",
+   "title": "«دراسات مصطلحية»: تقديم د. محمد العوضي للكتاب",
+   "ytTitle": "دراسات مصطلحية تأليف أ د  الشاهد البوشيخي تقديم د  محمد العوضي",
+   "date": "2016-02-07",
+   "duration": 287,
+   "views": 2123,
+   "series": null,
+   "part": null,
+   "theme": "mustalah"
+  },
+  {
+   "id": "h7mK6fI19xM",
+   "title": "نظرات في الوعي الحضاري وإشكالات المصطلح والمفهوم",
+   "ytTitle": "الشاهد البوشيخي - نظرات في الوعي الحضاري وإشكالات المصطلح والمفهوم",
+   "date": "2016-02-07",
+   "duration": 1791,
+   "views": 2339,
+   "series": null,
+   "part": null,
+   "theme": "mustalah"
+  },
+  {
+   "id": "GftYm4TDR3M",
+   "title": "محاضرة من الأرشيف",
+   "ytTitle": "الشاهد البوشيخي",
+   "date": "2016-01-13",
+   "duration": 3816,
+   "views": 690,
+   "series": null,
+   "part": null,
+   "theme": "shahadat"
+  },
+  {
+   "id": "QVZQGM9JH5M",
+   "title": "قصة آدم",
+   "ytTitle": "قصة آدم الشاهد البوشيخي",
+   "date": "2016-01-13",
+   "duration": 9867,
+   "views": 3917,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "v0k23Crq00U",
+   "title": "المؤتمر العالمي الأول للقرآن الكريم: الافتتاحية",
+   "ytTitle": "الشاهد البوشيخي - المؤتمر العالمي الأول للقرآن الكريم   الافتتاحية",
+   "date": "2016-01-12",
+   "duration": 3913,
+   "views": 273,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "RTz3KYEj7Ws",
+   "title": "المدارسات القرآنية: المنهجية والتطبيق",
+   "ytTitle": "الشاهد البوشيخي - المدارسات القرآنية    المنهجية والتطبيق",
+   "date": "2016-01-12",
+   "duration": 5899,
+   "views": 4485,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "PHlvgsqtqmM",
+   "title": "نحو معجم تاريخي لمصطلحات النقد العربي",
+   "ytTitle": "الشاهد البوشيخي - نحو معجم تاريخي لمصطلحات النقد العربي",
+   "date": "2016-01-12",
+   "duration": 7320,
+   "views": 1962,
+   "series": null,
+   "part": null,
+   "theme": "mustalah"
+  },
+  {
+   "id": "d1jl2b_5bcU",
+   "title": "نظرات في مفهوم العمران في القرآن",
+   "ytTitle": "الشاهد البوشيخي - نظرات في مفهوم العمران في القرآن",
+   "date": "2016-01-11",
+   "duration": 4400,
+   "views": 1710,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "dV_wHrcrlrc",
+   "title": "الدرس ٢٦: سورة النجم (٢)",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 26 : سورة النجم 2",
+   "date": "2015-04-18",
+   "duration": 1617,
+   "views": 1525,
+   "series": "huda-durus",
+   "part": 24,
+   "theme": "huda"
+  },
+  {
+   "id": "i584jM_StnU",
+   "title": "المسلمون وشروط العودة",
+   "ytTitle": "المسلمون و شروط العودة الشاهد البوشيخي",
+   "date": "2015-04-11",
+   "duration": 6098,
+   "views": 8155,
+   "series": null,
+   "part": null,
+   "theme": "umma"
+  },
+  {
+   "id": "ZyLWIiB3P44",
+   "title": "محمد رسول الله",
+   "ytTitle": "محمد رسول الله الشاهد البوشيخي",
+   "date": "2015-04-11",
+   "duration": 5227,
+   "views": 2452,
+   "series": null,
+   "part": null,
+   "theme": "sira"
+  },
+  {
+   "id": "bG7WATmpmK8",
+   "title": "التعليم عند رسول الله",
+   "ytTitle": "التعليم عند رسول الله الشاهد البوشيخي",
+   "date": "2015-04-11",
+   "duration": 4686,
+   "views": 2765,
+   "series": null,
+   "part": null,
+   "theme": "sira"
+  },
+  {
+   "id": "0RnFOKJGqmY",
+   "title": "المسلمون وواجب الوقت",
+   "ytTitle": "المسلمون و واجب الوقت الشاهد البوشيخي",
+   "date": "2015-04-11",
+   "duration": 4483,
+   "views": 1840,
+   "series": null,
+   "part": null,
+   "theme": "umma"
+  },
+  {
+   "id": "b7v802Y-s04",
+   "title": "الهدى المنهاجي في القرآن الكريم (٢٠١٥)",
+   "ytTitle": "الهدى المنهاجي في القرآن الكريم الشاهد البوشيخي",
+   "date": "2015-04-08",
+   "duration": 3514,
+   "views": 3565,
+   "series": null,
+   "part": null,
+   "theme": "huda"
+  },
+  {
+   "id": "EDAvxiaTyc8",
+   "title": "المسلمون والمسألة العلمية",
+   "ytTitle": "المسلمون و المسألة العلمية الشاهد البوشيخي",
+   "date": "2014-06-01",
+   "duration": 3899,
+   "views": 717,
+   "series": null,
+   "part": null,
+   "theme": "umma"
+  },
+  {
+   "id": "vt0rXjp7h0U",
+   "title": "القرآن الكريم روح الأمة",
+   "ytTitle": "القرآن الكريم  روح الأمة الشاهد البوشيخي",
+   "date": "2014-06-01",
+   "duration": 4634,
+   "views": 1441,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "CYOej0uvz5k",
+   "title": "نظرات في مفهوم الأمة في القرآن الكريم",
+   "ytTitle": "نظرات في مفهوم الأمة في القرآن الكريم الشاهد البوشيخي",
+   "date": "2014-05-30",
+   "duration": 4308,
+   "views": 1031,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "8ki8u7ZkGRU",
+   "title": "المنهج وأهميته — الجزء ٢",
+   "ytTitle": "المنهج و أهميته 2  الشاهد البوشيخي",
+   "date": "2014-04-29",
+   "duration": 437,
+   "views": 1708,
+   "series": "manhaj",
+   "part": 2,
+   "theme": "mustalah"
+  },
+  {
+   "id": "96WQD7vpE-c",
+   "title": "المنهج وأهميته — الجزء ١",
+   "ytTitle": "المنهج و أهميته 1  الشاهد البوشيخي",
+   "date": "2014-04-29",
+   "duration": 1359,
+   "views": 5537,
+   "series": "manhaj",
+   "part": 1,
+   "theme": "mustalah"
+  },
+  {
+   "id": "C08QIiexw3I",
+   "title": "الصيام طهارة — الجزء ٢",
+   "ytTitle": "الصيام طهارة 2  الشاهد البوشيخي",
+   "date": "2014-04-29",
+   "duration": 795,
+   "views": 345,
+   "series": "siyam",
+   "part": 2,
+   "theme": "tarbiya"
+  },
+  {
+   "id": "SnmdQg_Lu_I",
+   "title": "الصيام طهارة — الجزء ١",
+   "ytTitle": "الصيام طهارة 1  الشاهد البوشيخي",
+   "date": "2014-04-29",
+   "duration": 1261,
+   "views": 546,
+   "series": "siyam",
+   "part": 1,
+   "theme": "tarbiya"
+  },
+  {
+   "id": "E2UOtLYPuiQ",
+   "title": "نظرات في أزمة التربية في الأمة الإسلامية — الجزء ٤",
+   "ytTitle": "نظرات في أزمة التربية في الأمة الإسلامية 4 الشاهد البوشيخي",
+   "date": "2014-04-29",
+   "duration": 1102,
+   "views": 300,
+   "series": "azmat-tarbiya",
+   "part": 4,
+   "theme": "tarbiya"
+  },
+  {
+   "id": "iyCP_MJ8Ooc",
+   "title": "نظرات في أزمة التربية في الأمة الإسلامية — الجزء ٣",
+   "ytTitle": "نظرات في أزمة التربية في الأمة الإسلامية 3 الشاهد البوشيخي",
+   "date": "2014-04-29",
+   "duration": 1443,
+   "views": 325,
+   "series": "azmat-tarbiya",
+   "part": 3,
+   "theme": "tarbiya"
+  },
+  {
+   "id": "Efhl9_UrueY",
+   "title": "نظرات في أزمة التربية في الأمة الإسلامية — الجزء ٢",
+   "ytTitle": "نظرات في أزمة التربية في الأمة الإسلامية 2 الشاهد البوشيخي",
+   "date": "2014-04-29",
+   "duration": 1473,
+   "views": 341,
+   "series": "azmat-tarbiya",
+   "part": 2,
+   "theme": "tarbiya"
+  },
+  {
+   "id": "x4JXf0SbZsA",
+   "title": "نظرات في أزمة التربية في الأمة الإسلامية — الجزء ١",
+   "ytTitle": "نظرات في أزمة التربية في الأمة الإسلامية 1 الشاهد البوشيخي",
+   "date": "2014-04-27",
+   "duration": 1483,
+   "views": 782,
+   "series": "azmat-tarbiya",
+   "part": 1,
+   "theme": "tarbiya"
+  },
+  {
+   "id": "ELx7lK7Hcfc",
+   "title": "منزلة اللسان العربي — الجزء ٣",
+   "ytTitle": "منزلة اللسان العربي 3 الشاهد البوشيخي",
+   "date": "2014-04-26",
+   "duration": 3694,
+   "views": 268,
+   "series": "lisan-arabi",
+   "part": 3,
+   "theme": "lisan"
+  },
+  {
+   "id": "L2AibaM7xZw",
+   "title": "منزلة اللسان العربي — الجزء ٤",
+   "ytTitle": "منزلة اللسان العربي 4 الشاهد البوشيخي",
+   "date": "2014-04-26",
+   "duration": 3502,
+   "views": 263,
+   "series": "lisan-arabi",
+   "part": 4,
+   "theme": "lisan"
+  },
+  {
+   "id": "oMTqiVGhC9Q",
+   "title": "المعجم التاريخي للغة العربية",
+   "ytTitle": "المعجم التاريخي للغة العربية ـ الشاهد البوشيخي",
+   "date": "2014-04-26",
+   "duration": 457,
+   "views": 2475,
+   "series": null,
+   "part": null,
+   "theme": "mustalah"
+  },
+  {
+   "id": "Kh3a_3QOj1g",
+   "title": "منزلة اللسان العربي — الجزء ٢",
+   "ytTitle": "منزلة اللسان العربي 2 الشاهد البوشيخي",
+   "date": "2014-04-26",
+   "duration": 3745,
+   "views": 297,
+   "series": "lisan-arabi",
+   "part": 2,
+   "theme": "lisan"
+  },
+  {
+   "id": "qWZFYsGVU_o",
+   "title": "منزلة اللسان العربي — الجزء ١",
+   "ytTitle": "منزلة اللسان العربي 1  الشاهد البوشيخي",
+   "date": "2014-04-26",
+   "duration": 3579,
+   "views": 846,
+   "series": "lisan-arabi",
+   "part": 1,
+   "theme": "lisan"
+  },
+  {
+   "id": "tlgKjpR3k-A",
+   "title": "القرويين بين الحاضر والمستقبل",
+   "ytTitle": "القرويين بين الحاضر والمستقبل ـ الشاهد البوشيخي",
+   "date": "2014-04-23",
+   "duration": 917,
+   "views": 533,
+   "series": null,
+   "part": null,
+   "theme": "umma"
+  },
+  {
+   "id": "9Uf3YR8uYMg",
+   "title": "دراسة التراث — الجزء ٢",
+   "ytTitle": "دراسة التراث 2 ـ الشاهد البوشيخي",
+   "date": "2014-04-22",
+   "duration": 1525,
+   "views": 185,
+   "series": "turath",
+   "part": 2,
+   "theme": "mustalah"
+  },
+  {
+   "id": "f_6PPbLlM3Q",
+   "title": "دراسة التراث — الجزء ١",
+   "ytTitle": "دراسة التراث 1 ـ الشاهد البوشيخي",
+   "date": "2014-04-22",
+   "duration": 4786,
+   "views": 811,
+   "series": "turath",
+   "part": 1,
+   "theme": "mustalah"
+  },
+  {
+   "id": "roLrH0E1x8Q",
+   "title": "نظرات في الهدى المنهاجي في القرآن الكريم",
+   "ytTitle": "نظرات في الهدى المنهاجي في القرآن الكريم",
+   "date": "2013-10-12",
+   "duration": 3235,
+   "views": 462,
+   "series": null,
+   "part": null,
+   "theme": "huda"
+  },
+  {
+   "id": "8z8jwHkvkjE",
+   "title": "الدراسات المصطلحية ونهضة الأمة",
+   "ytTitle": "الدراسات المصطلحية ونهضة الأمة",
+   "date": "2013-10-12",
+   "duration": 2945,
+   "views": 984,
+   "series": null,
+   "part": null,
+   "theme": "mustalah"
+  },
+  {
+   "id": "8L5cWKvNIQI",
+   "title": "نظرات في سورة الحجرات",
+   "ytTitle": "نظرات في سورة الحجرات الشاهد البوشيخي",
+   "date": "2013-08-26",
+   "duration": 4694,
+   "views": 14972,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "MccJDuMM-yo",
+   "title": "نظرات في العلم والعلماء",
+   "ytTitle": "الشاهد البوشيخي نظرات في العلم و العلماء",
+   "date": "2013-02-19",
+   "duration": 2258,
+   "views": 2159,
+   "series": null,
+   "part": null,
+   "theme": "umma"
+  },
+  {
+   "id": "ZgrYjoR0TxM",
+   "title": "مفهوم الفقه في القرآن الكريم",
+   "ytTitle": "الشاهد البوشيخي مفهوم الفقه في القرآن الكريم",
+   "date": "2013-02-18",
+   "duration": 4004,
+   "views": 1554,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "FcVHtZD1qgE",
+   "title": "الدرس ١٧: سورة الكوثر",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 17: الكوثر",
+   "date": "2013-02-18",
+   "duration": 4679,
+   "views": 407,
+   "series": "huda-durus",
+   "part": 17,
+   "theme": "huda"
+  },
+  {
+   "id": "aB56rL03yMg",
+   "title": "الدرس ١٨: سورة التكاثر",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 18: التكاثر",
+   "date": "2013-02-18",
+   "duration": 3714,
+   "views": 860,
+   "series": "huda-durus",
+   "part": 18,
+   "theme": "huda"
+  },
+  {
+   "id": "TIFfPkWO2F0",
+   "title": "الدرس ١٩: سورة الماعون",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 19: الماعون",
+   "date": "2013-02-18",
+   "duration": 5154,
+   "views": 414,
+   "series": "huda-durus",
+   "part": 19,
+   "theme": "huda"
+  },
+  {
+   "id": "1cFMnghhakM",
+   "title": "الدرس ٢٠: سورة الكافرون",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 20 : الكافرون",
+   "date": "2013-02-18",
+   "duration": 4843,
+   "views": 342,
+   "series": "huda-durus",
+   "part": 20,
+   "theme": "huda"
+  },
+  {
+   "id": "mvYhTmXcS0g",
+   "title": "الدرس ٢١: سورة الفيل",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 21: الفيل",
+   "date": "2013-02-17",
+   "duration": 4166,
+   "views": 322,
+   "series": "huda-durus",
+   "part": 21,
+   "theme": "huda"
+  },
+  {
+   "id": "GvXOpLGUSWo",
+   "title": "الدرس ٢٢: سورة الفلق",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 22: الفلق",
+   "date": "2013-02-17",
+   "duration": 5101,
+   "views": 566,
+   "series": "huda-durus",
+   "part": 22,
+   "theme": "huda"
+  },
+  {
+   "id": "sjHoQYRkOyU",
+   "title": "الدرس ٢٣: سورة الناس",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 23  : سورة الناس",
+   "date": "2013-02-16",
+   "duration": 5097,
+   "views": 780,
+   "series": "huda-durus",
+   "part": 23,
+   "theme": "huda"
+  },
+  {
+   "id": "KDWULSRfHKs",
+   "title": "الدرس ٢: سورة العلق",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس2 : سورة العلق",
+   "date": "2013-02-16",
+   "duration": 4797,
+   "views": 1874,
+   "series": "huda-durus",
+   "part": 2,
+   "theme": "huda"
+  },
+  {
+   "id": "WW7qB9dHTsc",
+   "title": "نظرات في أزمة التربية (التسجيل المطوّل)",
+   "ytTitle": "الشاهد البوشيخي نظرات في أزمة التربية",
+   "date": "2013-02-14",
+   "duration": 5492,
+   "views": 1568,
+   "series": null,
+   "part": null,
+   "theme": "tarbiya"
+  },
+  {
+   "id": "4JXCdbIkznA",
+   "title": "الدرس ١٦: سورة العاديات",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 16 سورة العاديات",
+   "date": "2013-02-09",
+   "duration": 3893,
+   "views": 584,
+   "series": "huda-durus",
+   "part": 16,
+   "theme": "huda"
+  },
+  {
+   "id": "NuEzADVNQXc",
+   "title": "الدرس ١٢: سورة الضحى",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 12: سورة الضحى",
+   "date": "2013-02-08",
+   "duration": 4075,
+   "views": 915,
+   "series": "huda-durus",
+   "part": 12,
+   "theme": "huda"
+  },
+  {
+   "id": "Ga7QP5SrZMk",
+   "title": "الدرس ٥: سورة المدثر",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس5: سورة المدثر",
+   "date": "2013-02-08",
+   "duration": 4801,
+   "views": 1194,
+   "series": "huda-durus",
+   "part": 5,
+   "theme": "huda"
+  },
+  {
+   "id": "tFuGqEJ_0Jo",
+   "title": "الدرس ١٥: سورة العصر (٢)",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 15 : سورة العصر 2",
+   "date": "2013-02-07",
+   "duration": 3644,
+   "views": 589,
+   "series": "huda-durus",
+   "part": 15,
+   "theme": "huda"
+  },
+  {
+   "id": "5_iUi9fyfkM",
+   "title": "الدرس ١٤: سورة العصر (١)",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي  الدرس 14 : سورة العصر 1",
+   "date": "2013-02-07",
+   "duration": 4783,
+   "views": 1768,
+   "series": "huda-durus",
+   "part": 14,
+   "theme": "huda"
+  },
+  {
+   "id": "wdShKBX-Nno",
+   "title": "الدرس ١٣: سورة الشرح",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي  الدرس 13: سورة الشرح",
+   "date": "2013-02-07",
+   "duration": 4184,
+   "views": 463,
+   "series": "huda-durus",
+   "part": 13,
+   "theme": "huda"
+  },
+  {
+   "id": "D7FpiRO5ZaE",
+   "title": "الدرس ١١: سورة الفجر (٢)",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي  الدرس 11: سورة الفجر 2",
+   "date": "2013-02-07",
+   "duration": 4373,
+   "views": 954,
+   "series": "huda-durus",
+   "part": 11,
+   "theme": "huda"
+  },
+  {
+   "id": "kRcorrJemSg",
+   "title": "الدرس ٩: سورة الليل",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 9  سورة الليل",
+   "date": "2013-02-06",
+   "duration": 4524,
+   "views": 597,
+   "series": "huda-durus",
+   "part": 9,
+   "theme": "huda"
+  },
+  {
+   "id": "iMNaAUHyseo",
+   "title": "الدرس ٨: سورة الأعلى",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي الدرس 8  سورة الأعلى",
+   "date": "2013-02-06",
+   "duration": 4785,
+   "views": 474,
+   "series": "huda-durus",
+   "part": 8,
+   "theme": "huda"
+  },
+  {
+   "id": "knJOJE9rcks",
+   "title": "الدرس ٦: سورة الفاتحة",
+   "ytTitle": "الشاهد البوشيخي الهدى المنهاجي الدرس6: سورة الفاتحة",
+   "date": "2013-02-02",
+   "duration": 4513,
+   "views": 1723,
+   "series": "huda-durus",
+   "part": 6,
+   "theme": "huda"
+  },
+  {
+   "id": "YDwa9Ng0-Kw",
+   "title": "الدرس ٧: سورتا المسد والتكوير",
+   "ytTitle": "الشاهد البوشيخي الهدى المنهاجي الدرس 7 سورة المسد و التكوير",
+   "date": "2013-02-02",
+   "duration": 4336,
+   "views": 780,
+   "series": "huda-durus",
+   "part": 7,
+   "theme": "huda"
+  },
+  {
+   "id": "SkI_V0nMKjM",
+   "title": "الدرس ١٠: سورة الفجر (١)",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي  الدرس 10 : سورة الفجر 1",
+   "date": "2013-02-02",
+   "duration": 3829,
+   "views": 904,
+   "series": "huda-durus",
+   "part": 10,
+   "theme": "huda"
+  },
+  {
+   "id": "3JWXy9nA5KY",
+   "title": "الدرس ٣: سورة القلم",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي سورة القلم الدرس3",
+   "date": "2013-02-02",
+   "duration": 3728,
+   "views": 1181,
+   "series": "huda-durus",
+   "part": 3,
+   "theme": "huda"
+  },
+  {
+   "id": "tthhymUHqQU",
+   "title": "الدرس ٤: سورة المزمل",
+   "ytTitle": "الشاهد البوشيخي - الهدى المنهاجي سورة المزمل الدرس4",
+   "date": "2013-02-01",
+   "duration": 4536,
+   "views": 2227,
+   "series": "huda-durus",
+   "part": 4,
+   "theme": "huda"
+  },
+  {
+   "id": "drG7jHvWiqU",
+   "title": "المضامين التنموية للثقافة الإسلامية",
+   "ytTitle": "المضامين التنموية للثقافة الإسلامية الشاهد البوشيخي",
+   "date": "2012-10-05",
+   "duration": 1075,
+   "views": 150,
+   "series": null,
+   "part": null,
+   "theme": "umma"
+  },
+  {
+   "id": "UBOvk4q1NKo",
+   "title": "المسلمون والمسألة المنهجية",
+   "ytTitle": "المسلمون و المسألة المنهجية الشاهد البوشيخي",
+   "date": "2012-09-30",
+   "duration": 6204,
+   "views": 2366,
+   "series": null,
+   "part": null,
+   "theme": "umma"
+  },
+  {
+   "id": "A2p19-Q4hhM",
+   "title": "قصة آدم (مقتطف)",
+   "ytTitle": "قصة آدم الشاهد البوشيخي",
+   "date": "2012-09-30",
+   "duration": 1024,
+   "views": 1547,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "g7Dp3za78jo",
+   "title": "القراءة في التراث وموقع الدراسات المصطلحية",
+   "ytTitle": "القراءة في التراث و موقع الدراسات المصطلحية - الشاهد البوشيخي",
+   "date": "2012-09-29",
+   "duration": 1394,
+   "views": 2029,
+   "series": null,
+   "part": null,
+   "theme": "mustalah"
+  },
+  {
+   "id": "x8p3lHACSGU",
+   "title": "مفهوم الأرض وشروط وراثتها",
+   "ytTitle": "مفهوم الأرض و شروط وراثتها الشاهد البوشيخي",
+   "date": "2012-09-23",
+   "duration": 4651,
+   "views": 430,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "DiKcSfyPpaU",
+   "title": "شروط الانتفاع بالقرآن",
+   "ytTitle": "شروط الإنتفاع بالقرآن الشاهد البوشيخي",
+   "date": "2012-09-13",
+   "duration": 501,
+   "views": 2334,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "dSBAN3ms8QY",
+   "title": "القرآن والإنسان (٢٠١٢)",
+   "ytTitle": "الشاهد البوشيخي القرأن و الإنسان",
+   "date": "2012-09-12",
+   "duration": 1054,
+   "views": 3236,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "K6d40CcCnYU",
+   "title": "رمضان شهر القرآن",
+   "ytTitle": "رمضان شهر القرآن الشاهد البوشيخي",
+   "date": "2012-05-20",
+   "duration": 5478,
+   "views": 990,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "lIx8Ng-uwYg",
+   "title": "مفهوم الإخلاص في القرآن الكريم",
+   "ytTitle": "الشاهد البوشيخي مفهوم الإخلاص في القرآن الكريم",
+   "date": "2012-05-15",
+   "duration": 4053,
+   "views": 4322,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "b6ZLaKWrBx4",
+   "title": "الدرس ١: مدخل إلى الهدى المنهاجي",
+   "ytTitle": "الشاهد البوشيخي الهدى المنهاجي في القرآن الكريم الدرس1",
+   "date": "2012-05-15",
+   "duration": 2023,
+   "views": 734,
+   "series": "huda-durus",
+   "part": 1,
+   "theme": "huda"
+  },
+  {
+   "id": "mHCe8letnw0",
+   "title": "العربية وتجديد الدين (التسجيل الكامل)",
+   "ytTitle": "الشاهد البوشيخي العربية وتجديد الدين",
+   "date": "2012-05-15",
+   "duration": 4607,
+   "views": 1754,
+   "series": null,
+   "part": null,
+   "theme": "lisan"
+  },
+  {
+   "id": "E62xyAZtR-I",
+   "title": "مفهوم الحياة في القرآن الكريم",
+   "ytTitle": "الشاهد البوشيخي مفهوم الحياة في القرآن الكريم",
+   "date": "2012-05-15",
+   "duration": 4405,
+   "views": 4030,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "67PkEQlO2f8",
+   "title": "دروس من الهجرة",
+   "ytTitle": "الشاهد البوشيخي دروس من الهجرة",
+   "date": "2012-05-08",
+   "duration": 4547,
+   "views": 379,
+   "series": null,
+   "part": null,
+   "theme": "sira"
+  },
+  {
+   "id": "H5KRjqvqOcA",
+   "title": "مقدمات لفهم القرآن",
+   "ytTitle": "الشاهد البوشيخي  مقدمات لفهم القرآن",
+   "date": "2012-05-06",
+   "duration": 4300,
+   "views": 14081,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "xrTrGgOZSbg",
+   "title": "حديث الذكريات",
+   "ytTitle": "حديث الذكريات - الشاهِد البوشيخي",
+   "date": "2012-05-02",
+   "duration": 2941,
+   "views": 916,
+   "series": null,
+   "part": null,
+   "theme": "shahadat"
+  },
+  {
+   "id": "0RnEa__paKA",
+   "title": "مصطلح الأمة في القرآن",
+   "ytTitle": "الشاهد البوشيخي مصطلح الأمة في القرآن",
+   "date": "2012-05-02",
+   "duration": 2070,
+   "views": 1970,
+   "series": null,
+   "part": null,
+   "theme": "quran"
+  },
+  {
+   "id": "igjxwg_s1Fk",
+   "title": "كيف يصوغ الإسلام الإنسان",
+   "ytTitle": "كيف يصوغ الإسلام الإنسان الشاهد البوشيخي",
+   "date": "2012-04-30",
+   "duration": 4312,
+   "views": 3104,
+   "series": null,
+   "part": null,
+   "theme": "tarbiya"
+  },
+  {
+   "id": "cHxVsJ26yrI",
+   "title": "الهدى المنهاجي في القرآن الكريم — الجزء ٥",
+   "ytTitle": "الشاهد البوشيخي الهدى المنهاجي في القرآن الكريم 5",
+   "date": "2010-11-30",
+   "duration": 94,
+   "views": 479,
+   "series": "huda-2010",
+   "part": 5,
+   "theme": "huda"
+  },
+  {
+   "id": "2VAUUG-mrTU",
+   "title": "الهدى المنهاجي في القرآن الكريم — الجزء ٤",
+   "ytTitle": "الشاهد البوشيخي الهدى المنهاجي في القرآن الكريم 4",
+   "date": "2010-11-29",
+   "duration": 899,
+   "views": 501,
+   "series": "huda-2010",
+   "part": 4,
+   "theme": "huda"
+  },
+  {
+   "id": "jDZjlmQkVlA",
+   "title": "الهدى المنهاجي في القرآن الكريم — الجزء ٣",
+   "ytTitle": "الشاهد البوشيخي الهدى المنهاجي في القرآن الكريم 3",
+   "date": "2010-11-29",
+   "duration": 899,
+   "views": 451,
+   "series": "huda-2010",
+   "part": 3,
+   "theme": "huda"
+  },
+  {
+   "id": "wqfBwgljIa8",
+   "title": "الهدى المنهاجي في القرآن الكريم — الجزء ٢",
+   "ytTitle": "الشاهد البوشيخي الهدى المنهاجي في القرآن الكريم 2",
+   "date": "2010-11-29",
+   "duration": 899,
+   "views": 679,
+   "series": "huda-2010",
+   "part": 2,
+   "theme": "huda"
+  },
+  {
+   "id": "hRq65nfCn2w",
+   "title": "الهدى المنهاجي في القرآن الكريم — الجزء ١",
+   "ytTitle": "الشاهد البوشيخي الهدى المنهاجي في القرآن الكريم 1",
+   "date": "2010-11-29",
+   "duration": 899,
+   "views": 2405,
+   "series": "huda-2010",
+   "part": 1,
+   "theme": "huda"
+  },
+  {
+   "id": "-4k9Y4oKDGg",
+   "title": "العربية وتجديد الدين — الجزء ٣",
+   "ytTitle": "الشاهد البوشيخي العربية وتجديد الدين 3",
+   "date": "2010-11-29",
+   "duration": 503,
+   "views": 1538,
+   "series": "arabiyya-tajdid",
+   "part": 3,
+   "theme": "lisan"
+  },
+  {
+   "id": "nk8IWmuloDM",
+   "title": "العربية وتجديد الدين — الجزء ٢",
+   "ytTitle": "الشاهد البوشيخي العربية وتجديد الدين 2",
+   "date": "2010-11-29",
+   "duration": 899,
+   "views": 2205,
+   "series": "arabiyya-tajdid",
+   "part": 2,
+   "theme": "lisan"
+  },
+  {
+   "id": "fKXAXYHGTq8",
+   "title": "العربية وتجديد الدين — الجزء ١",
+   "ytTitle": "الشاهد البوشيخي العربية وتجديد الدين 1",
+   "date": "2010-11-29",
+   "duration": 899,
+   "views": 4649,
+   "series": "arabiyya-tajdid",
+   "part": 1,
+   "theme": "lisan"
+  },
+  {
+   "id": "9_vhzpnOuPU",
+   "title": "مفهوم الأمن في القرآن الكريم — الجزء ٣",
+   "ytTitle": "الشاهد البوشيخي مفهوم الأمن في القرآن الكريم 3",
+   "date": "2010-11-29",
+   "duration": 712,
+   "views": 1084,
+   "series": "amn",
+   "part": 3,
+   "theme": "quran"
+  },
+  {
+   "id": "Y7_2k20Oayo",
+   "title": "مفهوم الأمن في القرآن الكريم — الجزء ٢",
+   "ytTitle": "الشاهد البوشيخي مفهوم الأمن في القرآن الكريم 2",
+   "date": "2010-11-29",
+   "duration": 899,
+   "views": 1651,
+   "series": "amn",
+   "part": 2,
+   "theme": "quran"
+  },
+  {
+   "id": "NezUex8wCsw",
+   "title": "مفهوم الأمن في القرآن الكريم — الجزء ١",
+   "ytTitle": "الشاهد البوشيخي مفهوم الأمن في القرآن الكريم 1",
+   "date": "2010-11-29",
+   "duration": 899,
+   "views": 3431,
+   "series": "amn",
+   "part": 1,
+   "theme": "quran"
+  },
+  {
+   "id": "ypQubrSQfUM",
+   "title": "القرآن والإنسان — الجزء ٧",
+   "ytTitle": "7 الشاهد البوشيخي   القرأن و الإنسان",
+   "date": "2009-06-12",
+   "duration": 600,
+   "views": 2281,
+   "series": "quran-insan",
+   "part": 7,
+   "theme": "quran"
+  },
+  {
+   "id": "iJembLp9W5Q",
+   "title": "القرآن والإنسان — الجزء ٦",
+   "ytTitle": "الشاهد البوشيخي   القرأن و الإنسان 6",
+   "date": "2009-06-12",
+   "duration": 600,
+   "views": 2027,
+   "series": "quran-insan",
+   "part": 6,
+   "theme": "quran"
+  },
+  {
+   "id": "Z8kgOZTqyVk",
+   "title": "القرآن والإنسان — الجزء ٥",
+   "ytTitle": "الشاهد البوشيخي   القرأن و الإنسان 5",
+   "date": "2009-06-12",
+   "duration": 601,
+   "views": 2244,
+   "series": "quran-insan",
+   "part": 5,
+   "theme": "quran"
+  },
+  {
+   "id": "-OMYC-lVgho",
+   "title": "القرآن والإنسان — الجزء ٤",
+   "ytTitle": "الشاهد البوشيخي   القرأن و الإنسان 4",
+   "date": "2009-06-12",
+   "duration": 601,
+   "views": 2835,
+   "series": "quran-insan",
+   "part": 4,
+   "theme": "quran"
+  },
+  {
+   "id": "ARL9efuZZAw",
+   "title": "القرآن والإنسان — الجزء ٣",
+   "ytTitle": "الشاهد البوشيخي   القرأن و الإنسان 3",
+   "date": "2009-06-12",
+   "duration": 600,
+   "views": 3716,
+   "series": "quran-insan",
+   "part": 3,
+   "theme": "quran"
+  },
+  {
+   "id": "FW_LKRXSnGM",
+   "title": "القرآن والإنسان — الجزء ٢",
+   "ytTitle": "الشاهد البوشيخي   القرأن و الإنسان 2",
+   "date": "2009-06-12",
+   "duration": 600,
+   "views": 5419,
+   "series": "quran-insan",
+   "part": 2,
+   "theme": "quran"
+  },
+  {
+   "id": "tki4F8JRGH0",
+   "title": "القرآن والإنسان — الجزء ١",
+   "ytTitle": "الشاهد البوشيخي   القرأن و الإنسان 1",
+   "date": "2009-06-12",
+   "duration": 600,
+   "views": 13998,
+   "series": "quran-insan",
+   "part": 1,
+   "theme": "quran"
+  }
+ ]
+}
