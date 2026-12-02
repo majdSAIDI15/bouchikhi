@@ -29,7 +29,7 @@ export default function BooksPage() {
         <ul className="grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {books.map((b, i) => (
             <Reveal as="li" key={b.slug} delay={(i % 4) * 0.07}>
-              <Link href={`/kutub/${b.slug}/`} className="group flex h-full flex-col items-center rounded-[26px] px-4 pb-6 pt-10 transition-colors duration-500 hover:bg-paper-2/70">
+              <Link href={`/kutub/${b.slug}/`} className="group flex h-full flex-col items-center rounded-[28px] px-4 pb-6 pt-10 transition-colors duration-500 hover:bg-paper-2/70">
                 <ViewTransition name={`cover-${b.slug}`} share="morph" default="none">
                   <div>
                     <Book3D
@@ -44,9 +44,9 @@ export default function BooksPage() {
                   <p className="text-xs text-gold">
                     {b.kind} · {ar(b.year)}
                   </p>
-                  <h2 className="mt-2 text-balance font-kufi text-xl leading-snug text-ink">{b.title}</h2>
+                  <h2 className="mt-2 text-balance card-title text-xl leading-snug text-ink">{b.title}</h2>
                   {b.series && <p className="mt-1 line-clamp-1 text-xs text-ink-3">{ar(b.series)}</p>}
-                  <p className="mt-4 line-clamp-3 text-start font-read text-[1.02rem] leading-8 text-ink-2">{b.intro}</p>
+                  <p className="mt-4 line-clamp-3 text-start font-read text-base leading-8 text-ink-2">{b.intro}</p>
                   <span className="mt-4 inline-flex items-center gap-2 text-sm text-ink-3 transition group-hover:text-ink">
                     <BookOpen className="size-4 text-gold" />
                     {ar(b.scan.count)} صفحة · الفهرس والتعريف
@@ -69,7 +69,7 @@ export default function BooksPage() {
             <ol className="mt-8 divide-y divide-line">
               {listed.map((it, i) => (
                 <li key={i} className="flex items-baseline gap-4 py-3">
-                  <span className="w-12 shrink-0 font-kufi text-gold num">{it.year ? ar(it.year) : "—"}</span>
+                  <span className="w-12 shrink-0 card-title text-gold num">{it.year ? ar(it.year) : "—"}</span>
                   <span className="flex-1">
                     {"slug" in it && it.slug ? (
                       <Link href={`/kutub/${it.slug}/`} className="ink-link text-ink">

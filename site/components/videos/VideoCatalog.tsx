@@ -6,6 +6,7 @@ import { AnimatePresence, LayoutGroup, motion } from "motion/react";
 import { Grid2x2, List, Search, X } from "lucide-react";
 import VideoCard, { type VideoCardData } from "./VideoCard";
 import { ar, arDuration, arDurationWords, arYear, normalizeArabic, plural } from "@/lib/arabic";
+import { videoThumb } from "@/lib/thumbs";
 
 type V = VideoCardData & { series: string | null; theme: string };
 type S = { slug: string; title: string; subtitle: string; theme: string; intro: string | null; ids: string[] };
@@ -99,7 +100,7 @@ export default function VideoCatalog({ videos, series, themes }: { videos: V[]; 
                 className={`group flex items-center gap-3 rounded-2xl p-2 pe-4 text-start ring-1 transition ${ser === s.slug ? "bg-accent text-accent-ink ring-accent" : "bg-card text-ink ring-line hover:ring-gold/50"}`}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`https://i.ytimg.com/vi/${s.ids[0]}/mqdefault.jpg`} alt="" loading="lazy" className="h-12 w-20 rounded-lg object-cover [filter:grayscale(.5)_sepia(.3)]" />
+                <img src={videoThumb(s.ids[0], "mq")} alt="مشهد من السلسلة" loading="lazy" className="h-12 w-20 rounded-lg object-cover [filter:grayscale(.5)_sepia(.3)]" />
                 <span>
                   <span className="block max-w-[220px] truncate text-sm">{s.title}</span>
                   <span className={`block text-xs ${ser === s.slug ? "opacity-80" : "text-ink-3"}`}>
@@ -171,12 +172,12 @@ export default function VideoCatalog({ videos, series, themes }: { videos: V[]; 
       </div>
 
       {activeSeries && (
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mt-8 flex flex-wrap items-start justify-between gap-6 rounded-[24px] bg-deep p-7 text-deep-ink md:p-9">
+        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mt-8 flex flex-wrap items-start justify-between gap-6 rounded-[28px] bg-deep p-7 text-deep-ink md:p-9">
           <div className="max-w-3xl">
             <p className="text-sm text-gold-2">سلسلة · {activeSeries.subtitle}</p>
             <h2 className="mt-2 font-kufi text-4xl">{activeSeries.title}</h2>
-            {activeSeries.intro && <p className="mt-4 font-read text-lg leading-9 text-deep-ink/80">{activeSeries.intro}</p>}
-            <p className="mt-4 text-sm text-deep-ink/60">
+            {activeSeries.intro && <p className="mt-4 font-read text-xl leading-9 text-deep-ink/80">{activeSeries.intro}</p>}
+            <p className="mt-4 text-sm text-deep-ink/75">
               {plural(list.length, "تسجيل واحد", "تسجيلان", "تسجيلات", "تسجيلًا")} · {arDurationWords(total)}
             </p>
           </div>
@@ -208,13 +209,13 @@ export default function VideoCatalog({ videos, series, themes }: { videos: V[]; 
           </AnimatePresence>
         </motion.ul>
       ) : (
-        <ol className="mt-6 divide-y divide-line overflow-hidden rounded-[22px] bg-card ring-1 ring-line">
+        <ol className="mt-6 divide-y divide-line overflow-hidden rounded-2xl bg-card ring-1 ring-line">
           {list.map((v, i) => (
             <li key={v.id}>
               <Link href={`/muhadarat/${v.id}/`} className="group flex items-center gap-4 p-3 transition hover:bg-paper-2 md:p-4">
-                <span className="w-8 shrink-0 text-center font-kufi text-gold num">{ar(activeSeries ? (v.part ?? i + 1) : i + 1)}</span>
+                <span className="w-8 shrink-0 text-center card-title text-gold num">{ar(activeSeries ? (v.part ?? i + 1) : i + 1)}</span>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" loading="lazy" className="hidden h-14 w-24 shrink-0 rounded-lg object-cover [filter:grayscale(.45)_sepia(.25)] transition group-hover:[filter:none] sm:block" />
+                <img src={videoThumb(v.id, "mq")} alt="مشهد من التسجيل" loading="lazy" className="hidden h-14 w-24 shrink-0 rounded-lg object-cover [filter:grayscale(.45)_sepia(.25)] transition group-hover:[filter:none] sm:block" />
                 <span className="min-w-0 flex-1">
                   <span className="line-clamp-1 text-ink">{v.title}</span>
                   <span className="line-clamp-1 text-xs text-ink-3">{v.seriesTitle ?? v.themeTitle}</span>

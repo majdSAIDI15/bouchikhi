@@ -56,6 +56,8 @@ export default function CiteButton({
       <button
         type="button"
         onClick={show}
+        aria-label={label ? undefined : "استشهد بهذه الصفحة"}
+        title={label ? undefined : "استشهد"}
         className={
           className ||
           `inline-flex items-center gap-2 rounded-full ${compact ? "px-3 py-1.5 text-sm" : "px-5 py-3"} text-ink-2 ring-1 ring-line transition hover:bg-ink/5 hover:text-ink`
@@ -76,17 +78,17 @@ export default function CiteButton({
               animate={{ y: 0, scale: 1 }}
               exit={{ y: 10, opacity: 0 }}
               transition={{ type: "spring", stiffness: 420, damping: 34 }}
-              className="relative w-full max-w-xl rounded-[24px] bg-card p-6 shadow-lift ring-1 ring-line md:p-8"
+              className="relative w-full max-w-xl rounded-[28px] bg-card p-6 shadow-lift ring-1 ring-line md:p-8"
             >
               <button type="button" aria-label="إغلاق" onClick={() => setOpen(false)} className="absolute left-4 top-4 grid size-9 place-items-center rounded-full text-ink-3 hover:bg-ink/5">
                 <X className="size-4" />
               </button>
-              <h2 className="flex items-center gap-2 font-kufi text-2xl text-ink">
+              <h2 className="flex items-center gap-2 card-title text-2xl text-ink">
                 <Quote className="size-5 text-gold" />
                 استشهد بهذا المصدر
               </h2>
               <p className="mt-5 text-xs text-ink-3">المرجع</p>
-              <div className="mt-2 rounded-2xl bg-paper-2 p-4 font-read text-lg leading-9 text-ink ring-1 ring-line">
+              <div className="mt-2 rounded-2xl bg-paper-2 p-4 font-read text-xl leading-9 text-ink ring-1 ring-line">
                 {c.text}
                 <span className="mt-1 block break-all font-ui text-sm text-link" dir="ltr">
                   {url}

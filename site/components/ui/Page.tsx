@@ -86,7 +86,7 @@ export function SectionTitle({ eyebrow, title, href, linkLabel, className = "" }
         <h2 className="mt-3 font-kufi text-4xl leading-tight text-ink md:text-5xl">{title}</h2>
       </div>
       {href && (
-        <Link href={href} className="group inline-flex items-center gap-2 rounded-full px-4 py-2 text-ink-2 ring-1 ring-line transition hover:bg-ink hover:text-paper">
+        <Link href={href} className="group inline-flex min-h-11 items-center gap-2 rounded-full px-4 py-2 text-ink-2 ring-1 ring-line transition hover:bg-ink hover:text-paper">
           {linkLabel ?? "عرض الكل"}
           <ChevronLeft className="size-4 transition-transform group-hover:-translate-x-1" />
         </Link>

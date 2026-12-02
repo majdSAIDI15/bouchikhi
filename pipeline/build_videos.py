@@ -31,10 +31,10 @@ SURAS = {"b6ZLaKWrBx4": (1, "مدخل"), "KDWULSRfHKs": (2, "سورة العلق
          "GvXOpLGUSWo": (22, "سورة الفلق"), "sjHoQYRkOyU": (23, "سورة الناس"), "dV_wHrcrlrc": (26, "سورة النجم (2)")}
 
 SERIES = [
-    {"slug": "huda-durus", "title": "الهدى المنهاجي في القرآن الكريم", "subtitle": "دروس في السور على ترتيب النزول", "theme": "huda",
+    {"slug": "huda-durus", "title": "دروس الهدى المنهاجي في القرآن الكريم", "subtitle": "في السور على ترتيب النزول", "theme": "huda",
      "intro": "سلسلة دروس يتتبع فيها الدكتور الشاهد البوشيخي «الهدى المنهاجي» في سور القرآن الكريم، سورةً سورة، على ترتيب النزول: من العلق والقلم والمزمل والمدثر إلى قصار السور. سُجّلت أغلب حلقاتها سنة 2013م، ولا تتوفر على القناة الحلقتان 24 و25.",
      "ids": sorted(SURAS, key=lambda k: SURAS[k][0])},
-    {"slug": "huda-2010", "title": "الهدى المنهاجي في القرآن الكريم", "subtitle": "محاضرة في خمسة أجزاء", "theme": "huda",
+    {"slug": "huda-2010", "title": "محاضرة الهدى المنهاجي في القرآن الكريم", "subtitle": "في خمسة أجزاء", "partBase": "الهدى المنهاجي في القرآن الكريم", "theme": "huda",
      "intro": "محاضرة تأسيسية في مفهوم «الهدى المنهاجي» نُشرت على القناة مجزأةً في خمسة مقاطع.",
      "ids": ["hRq65nfCn2w", "wqfBwgljIa8", "jDZjlmQkVlA", "2VAUUG-mrTU", "cHxVsJ26yrI"]},
     {"slug": "quran-insan", "title": "القرآن والإنسان", "subtitle": "محاضرة في سبعة أجزاء", "theme": "quran",
@@ -121,7 +121,8 @@ for vid, v in vids.items():
     else:
         title = clean(v["title"])
         if sslug:
-            base = next(s for s in SERIES if s["slug"] == sslug)["title"]
+            ser = next(s for s in SERIES if s["slug"] == sslug)
+            base = ser.get("partBase", ser["title"])
             title = f"{base} — الجزء {part}"
     theme = None
     if sslug:

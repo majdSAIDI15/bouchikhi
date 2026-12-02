@@ -67,7 +67,7 @@ export default function Header() {
                     <Link
                       href={item.href}
                       aria-current={active ? "page" : undefined}
-                      className={`relative block rounded-full px-4 py-2 text-[0.94rem] transition-colors ${
+                      className={`relative block rounded-full px-4 py-2 text-base transition-colors ${
                         active ? "text-ink" : "text-ink-2 hover:text-ink"
                       }`}
                     >
@@ -80,7 +80,7 @@ export default function Header() {
                       )}
                       {item.label}
                       {"soon" in item && item.soon && (
-                        <span className="absolute -top-1 left-1 rounded-full bg-gold px-1.5 text-[0.58rem] leading-4 text-paper">قريبًا</span>
+                        <span className="absolute -top-1 left-1 rounded-full bg-gold px-1.5 text-xs leading-4 text-paper">قريبًا</span>
                       )}
                     </Link>
                   </li>
@@ -93,19 +93,19 @@ export default function Header() {
             <button
               type="button"
               onClick={() => openSearch()}
-              className="group flex h-10 items-center gap-2 rounded-full ps-3 pe-2 text-ink-2 ring-1 ring-line transition hover:bg-ink/5 hover:text-ink sm:pe-3"
+              className="group flex h-11 min-w-11 items-center justify-center gap-2 rounded-full ps-3 pe-2 text-ink-2 ring-1 ring-line transition hover:bg-ink/5 hover:text-ink sm:pe-3"
               aria-label="البحث (Ctrl+K)"
             >
               <Search className="size-[17px] transition-transform duration-500 group-hover:-rotate-12" />
               <span className="hidden text-sm sm:inline">ابحث</span>
-              <kbd className="hidden rounded-md bg-ink/5 px-1.5 py-0.5 font-sans text-[0.68rem] text-ink-3 md:inline" dir="ltr">
+              <kbd className="hidden rounded-lg bg-ink/5 px-1.5 py-0.5 font-sans text-xs text-ink-3 md:inline" dir="ltr">
                 Ctrl K
               </kbd>
             </button>
             <ThemeToggle />
             <button
               type="button"
-              className="grid size-10 place-items-center rounded-full text-ink lg:hidden"
+              className="grid size-11 place-items-center rounded-full text-ink lg:hidden"
               onClick={() => setOpen((v) => !v)}
               aria-expanded={open}
               aria-label={open ? "إغلاق القائمة" : "فتح القائمة"}

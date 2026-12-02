@@ -136,8 +136,8 @@ export default function ArticleList({ items }: { items: ArticleRow[] }) {
                           {a.date && a.dateReliable && <span>{arDate(a.date)}</span>}
                           {a.series && <span className="rounded-full bg-gold-soft px-2 py-0.5 text-gold">الحلقة {ar(a.series.part)}</span>}
                         </p>
-                        <h3 className="mt-2 text-balance font-kufi text-2xl leading-snug text-ink transition-colors group-hover:text-accent">{a.title}</h3>
-                        <p className="mt-2 line-clamp-2 font-read text-lg leading-9 text-ink-2">{a.excerpt}</p>
+                        <h3 className="mt-2 text-balance card-title text-2xl leading-snug text-ink transition-colors group-hover:text-accent">{a.title}</h3>
+                        <p className="mt-2 line-clamp-2 font-read text-xl leading-9 text-ink-2">{a.excerpt}</p>
                       </div>
                       <div className="flex items-center gap-4 text-sm text-ink-3 md:flex-col md:items-end md:justify-between">
                         <span className="inline-flex items-center gap-1.5">

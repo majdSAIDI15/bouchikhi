@@ -18,7 +18,9 @@
   --deep: #102a22;
   --deep-2: #163a2e;
   --deep-ink: #efe5cf;
-  --gold: #a8781e;
+  /* Or du texte : foncé pour passer WCAG AA sur papier et carte. L'or clair reste pour les filets et décors. */
+  --gold: #7f5a12;
+  --gold-deco: #a8781e;
   --gold-2: #c9a24a;
   --gold-soft: rgb(201 162 74 / 0.18);
   --ayah: #1f5a45;
@@ -46,6 +48,7 @@
   --deep-2: #0d1d17;
   --deep-ink: #ede3ce;
   --gold: #d9b45f;
+  --gold-deco: #c9a24a;
   --gold-2: #e8c873;
   --gold-soft: rgb(217 180 95 / 0.16);
   --ayah: #a9d6bd;
@@ -74,6 +77,7 @@
   --color-deep-ink: var(--deep-ink);
   --color-gold: var(--gold);
   --color-gold-2: var(--gold-2);
+  --color-gold-deco: var(--gold-deco);
   --color-gold-soft: var(--gold-soft);
   --font-ui: var(--font-plex), system-ui, sans-serif;
   --font-read: var(--font-amiri), "Traditional Arabic", serif;
@@ -137,9 +141,15 @@ img {
 h1,
 h2,
 h3,
+/* Rôles des polices : Reem Kufi = titres de section (30 px et plus) ; IBM Plex = interface et titres de cartes ;
+   Amiri = corps de lecture ; Amiri Quran = versets ; Aref Ruqaa (tracés SVG) = le nom seul. */
 .font-kufi {
   font-family: var(--font-kufi);
   letter-spacing: 0;
+}
+.card-title {
+  font-family: var(--font-ui);
+  font-weight: 600;
 }
 
 /* Lenis */
@@ -434,17 +444,12 @@ mark.hit {
 }
 
 /* ───────────────────────── Accueil ───────────────────────── */
-.js .hero-fade {
-  opacity: 0;
-}
+/* Le nom et le texte du hero sont lisibles dès le premier rendu : seuls la rosace et le reflet doré s'animent. */
 .js .hero-rosette {
   visibility: hidden;
 }
 .hero-name .name-path {
   stroke-width: 0;
-}
-.js .hero-name .name-path {
-  fill-opacity: 0;
 }
 
 @property --pr {
@@ -461,6 +466,22 @@ mark.hit {
 }
 .portrait-color {
   mask-image: radial-gradient(circle var(--pr) at var(--px, 50%) var(--py, 40%), #000 55%, transparent 100%);
+}
+/* Écran tactile : pas de survol, le portrait se colore seul, lentement, puis revient. */
+@media (hover: none) and (prefers-reduced-motion: no-preference) {
+  .portrait-reveal {
+    animation: portrait-breathe 9s ease-in-out 1.2s infinite;
+  }
+}
+@keyframes portrait-breathe {
+  0%,
+  100% {
+    --pr: 0px;
+  }
+  45%,
+  60% {
+    --pr: 420px;
+  }
 }
 
 @keyframes scrollcue {

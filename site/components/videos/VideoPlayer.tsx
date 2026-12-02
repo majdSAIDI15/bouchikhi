@@ -6,6 +6,7 @@ import { Gauge, History, Link2, Play } from "lucide-react";
 import CiteButton, { copy } from "@/components/ui/CiteButton";
 import { getProgress, saveProgress } from "@/lib/progress";
 import { ar, arDuration } from "@/lib/arabic";
+import { hasThumbOverride, videoThumb } from "@/lib/thumbs";
 
 const RATES = [0.75, 1, 1.25, 1.5, 2];
 
@@ -20,6 +21,7 @@ export default function VideoPlayer({ id, title, duration, date, seriesTitle }: 
 
   // Miniature HD seulement si elle existe (les vidéos anciennes n'ont que hqdefault)
   useEffect(() => {
+    if (hasThumbOverride(id)) return;
     const img = new Image();
     img.onload = () => img.naturalWidth > 200 && setHd(true);
     img.src = `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
@@ -74,7 +76,7 @@ export default function VideoPlayer({ id, title, duration, date, seriesTitle }: 
 
   return (
     <div>
-      <div className="relative aspect-video overflow-hidden rounded-[22px] bg-deep shadow-lift ring-1 ring-line">
+      <div className="relative aspect-video overflow-hidden rounded-2xl bg-deep shadow-lift ring-1 ring-line">
         {playing ? (
           <iframe
             ref={frame}
@@ -89,7 +91,7 @@ export default function VideoPlayer({ id, title, duration, date, seriesTitle }: 
           <button type="button" onClick={() => play()} className="group absolute inset-0 h-full w-full" aria-label={`تشغيل: ${title}`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={`https://i.ytimg.com/vi/${id}/${hd ? "maxresdefault" : "hqdefault"}.jpg`}
+              src={videoThumb(id, hd ? "maxres" : "hq")}
               alt=""
               className="absolute inset-0 h-full w-full scale-[1.02] object-cover [filter:grayscale(.35)_sepia(.2)_brightness(.78)] transition duration-[1.4s] ease-[var(--ease-out-expo)] group-hover:scale-[1.06] group-hover:[filter:brightness(.85)]"
             />
@@ -104,9 +106,9 @@ export default function VideoPlayer({ id, title, duration, date, seriesTitle }: 
             </span>
             <span className="absolute bottom-5 start-6 text-start text-deep-ink">
               <span className="block text-sm text-gold-2">{seriesTitle ?? "محاضرة"}</span>
-              <span className="mt-1 block font-kufi text-xl md:text-2xl">{title}</span>
+              <span className="mt-1 block card-title text-xl md:text-2xl">{title}</span>
             </span>
-            <span className="absolute bottom-5 end-6 rounded-md bg-deep/70 px-2 py-1 text-sm text-deep-ink num" dir="ltr">
+            <span className="absolute bottom-5 end-6 rounded-lg bg-deep/70 px-2 py-1 text-sm text-deep-ink num" dir="ltr">
               {arDuration(duration)}
             </span>
           </button>

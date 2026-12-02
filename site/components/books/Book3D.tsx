@@ -13,17 +13,17 @@ export type BookFace = {
   series: string | null;
 };
 
-/** Couverture typographique pour les ouvrages sans couverture scannée. */
+/** Couverture typographique pour les ouvrages sans couverture scannée (une image : son texte est décoratif). */
 export function DesignedCover({ book }: { book: BookFace }) {
   return (
-    <div className="relative flex h-full w-full flex-col items-center justify-between overflow-hidden p-[9%] text-center" style={{ background: book.accent, color: "#efe5cf" }}>
+    <div role="img" aria-label={`غلاف «${book.title}»`} className="relative flex h-full w-full flex-col items-center justify-between overflow-hidden p-[9%] text-center" style={{ background: book.accent, color: "#efe5cf" }}>
       <ZelligePattern id={`dz-${book.slug}`} className="absolute inset-0 text-[#e8c873]" size={38} opacity={0.22} />
       <div className="relative mt-[6%] h-px w-1/2 bg-[#e8c873]/60" />
-      <div className="relative">
+      <div className="relative" aria-hidden>
         <p className="font-kufi text-[0.68em] text-[#e8c873]">{book.kind}</p>
         <p className="mt-[0.4em] font-kufi text-[1.25em] leading-[1.45]">{book.title}</p>
       </div>
-      <p className="relative mb-[4%] font-read text-[0.72em] opacity-85">الشاهد البوشيخي</p>
+      <p aria-hidden className="relative mb-[4%] font-read text-[0.72em] opacity-85">الشاهد البوشيخي</p>
     </div>
   );
 }
@@ -93,7 +93,7 @@ export default function Book3D({
             <DesignedCover book={book} />
           )}
         </div>
-        <div className="face spine" style={{ background: book.accent }}>
+        <div className="face spine" aria-hidden style={{ background: book.accent }}>
           <span className="absolute inset-0 grid place-items-center">
             <span className="whitespace-nowrap font-kufi text-[0.55em] text-[#f3e7c9] [writing-mode:vertical-rl]">{book.title.slice(0, 34)}</span>
           </span>
@@ -102,7 +102,7 @@ export default function Book3D({
         <div className="face back" style={{ background: book.accent }}>
           {book.hasBack ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={`/kutub/${book.slug}/back.webp`} alt="" className="h-full w-full object-cover" loading="lazy" draggable={false} />
+            <img src={`/kutub/${book.slug}/back.webp`} alt={`ظهر غلاف «${book.title}»`} className="h-full w-full object-cover" loading="lazy" draggable={false} />
           ) : (
             <ZelligePattern id={`bz-${book.slug}`} className="absolute inset-0 text-[#e8c873]" size={34} opacity={0.25} />
           )}

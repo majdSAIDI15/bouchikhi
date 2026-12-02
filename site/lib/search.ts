@@ -5,7 +5,8 @@ import { normalizeArabic, stripPrefix, termPattern } from "./arabic";
 
 export type DocType = "book" | "chapter" | "video" | "series" | "article" | "page" | "para" | "back";
 export type SearchDoc = { id: string; type: DocType; title: string; sub: string; url: string; text: string };
-export type Hit = SearchDoc & { score: number; terms: string[] };
+/** exact : nombre de mots de la requête trouvés tels quels (ou en début de mot), pour classer avant le score. */
+export type Hit = SearchDoc & { score: number; terms: string[]; exact: number };
 
 const TYPE_LABEL: Record<DocType, string> = {
   book: "الكتب",
@@ -81,16 +82,24 @@ export function parseQuery(q: string) {
 export function runSearch(ms: MiniSearch<SearchDoc>, q: string, limit = 60): Hit[] {
   const { text, phrases } = parseQuery(q);
   if (!text) return [];
+  // Tolérance aux fautes seulement sur les mots longs (sinon « تكريم » ramène « كريم »).
   let res: SearchResult[] = ms.search(text, {
     processTerm: queryTerm as (t: string) => string,
     prefix: (t) => t.length > 2,
-    fuzzy: (t) => (t.length > 4 ? 0.2 : false),
+    fuzzy: (t) => (t.length > 5 ? 1 : false),
     boost: { title: 3 },
     combineWith: "AND",
   });
   if (!res.length && !phrases.length) {
-    res = ms.search(text, { processTerm: queryTerm as (t: string) => string, prefix: true, fuzzy: 0.25, boost: { title: 3 }, combineWith: "OR" });
+    res = ms.search(text, { processTerm: queryTerm as (t: string) => string, prefix: true, fuzzy: (t) => (t.length > 4 ? 1 : false), boost: { title: 3 }, combineWith: "OR" });
   }
+  // Les correspondances exactes (mot entier ou début de mot) passent avant les rapprochements approximatifs.
+  const qTerms = [...new Set(tokenize(text).map(queryTerm).filter((t): t is string => !!t))];
+  const exactness = (r: SearchResult) => qTerms.filter((q) => r.terms.some((t) => t === q || t.startsWith(q))).length;
+  res = res
+    .map((r) => ({ r, e: exactness(r) }))
+    .sort((a, b) => b.e - a.e || b.r.score - a.r.score)
+    .map((x) => Object.assign(x.r, { exact: x.e }));
   if (phrases.length) {
     const np = phrases.map(normalizeArabic);
     res = res.filter((r) => {
@@ -106,6 +115,7 @@ export function runSearch(ms: MiniSearch<SearchDoc>, q: string, limit = 60): Hit
     url: r.url,
     text: r.text,
     score: r.score,
+    exact: (r as SearchResult & { exact?: number }).exact ?? 0,
     terms: phrases.length ? phrases.map(normalizeArabic) : [...new Set(r.terms)],
   }));
 }

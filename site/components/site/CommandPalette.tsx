@@ -79,7 +79,7 @@ export default function CommandPalette() {
             role="dialog"
             aria-modal="true"
             aria-label="البحث"
-            className="relative w-full max-w-[680px] overflow-hidden rounded-[22px] bg-card shadow-lift ring-1 ring-line"
+            className="relative w-full max-w-[680px] overflow-hidden rounded-2xl bg-card shadow-lift ring-1 ring-line"
             initial={{ y: -16, scale: 0.97, opacity: 0 }}
             animate={{ y: 0, scale: 1, opacity: 1 }}
             exit={{ y: -10, scale: 0.98, opacity: 0 }}
@@ -93,9 +93,9 @@ export default function CommandPalette() {
                   value={q}
                   onValueChange={setQ}
                   placeholder="ابحث في الكتب والمحاضرات والمقالات…"
-                  className="h-16 w-full bg-transparent text-lg text-ink outline-none placeholder:text-ink-3"
+                  className="h-16 w-full bg-transparent text-xl text-ink outline-none placeholder:text-ink-3"
                 />
-                <kbd className="rounded-md bg-ink/5 px-2 py-1 text-[0.7rem] text-ink-3" dir="ltr">
+                <kbd className="rounded-lg bg-ink/5 px-2 py-1 text-xs text-ink-3" dir="ltr">
                   Esc
                 </kbd>
               </div>
@@ -126,7 +126,7 @@ export default function CommandPalette() {
                       <Command.Group
                         key={type}
                         heading={typeLabel(type)}
-                        className="mb-1 [&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pb-1 [&_[cmdk-group-heading]]:pt-3 [&_[cmdk-group-heading]]:text-[0.72rem] [&_[cmdk-group-heading]]:text-ink-3"
+                        className="mb-1 [&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pb-1 [&_[cmdk-group-heading]]:pt-3 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:text-ink-3"
                       >
                         {items.map((h) => {
                           const Icon = ICON[h.type];
@@ -135,13 +135,13 @@ export default function CommandPalette() {
                               key={h.id}
                               value={h.id}
                               onSelect={() => go(h.url)}
-                              className="group flex cursor-pointer items-center gap-3 rounded-xl px-3 py-2.5 text-ink-2 data-[selected=true]:bg-paper-2 data-[selected=true]:text-ink"
+                              className="group flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2.5 text-ink-2 data-[selected=true]:bg-paper-2 data-[selected=true]:text-ink"
                             >
                               <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-paper-2 text-gold ring-1 ring-line group-data-[selected=true]:bg-accent group-data-[selected=true]:text-accent-ink">
                                 <Icon className="size-[17px]" />
                               </span>
                               <span className="min-w-0 flex-1">
-                                <span className="block truncate text-[0.98rem] text-ink" dangerouslySetInnerHTML={{ __html: snippet(h.title, h.terms, 200) }} />
+                                <span className="block truncate text-base text-ink" dangerouslySetInnerHTML={{ __html: snippet(h.title, h.terms, 200) }} />
                                 <span className="block truncate text-xs text-ink-3">{h.sub}</span>
                               </span>
                             </Command.Item>
@@ -152,7 +152,7 @@ export default function CommandPalette() {
                     <Command.Item
                       value="__full"
                       onSelect={() => go(`/bahth/?q=${encodeURIComponent(q)}`)}
-                      className="mt-1 flex cursor-pointer items-center gap-3 rounded-xl border border-dashed border-line-2 px-3 py-3 text-ink-2 data-[selected=true]:border-gold data-[selected=true]:bg-gold-soft data-[selected=true]:text-ink"
+                      className="mt-1 flex cursor-pointer items-center gap-3 rounded-lg border border-dashed border-line-2 px-3 py-3 text-ink-2 data-[selected=true]:border-gold data-[selected=true]:bg-gold-soft data-[selected=true]:text-ink"
                     >
                       <TextSearch className="size-5 text-gold" />
                       <span>
@@ -162,7 +162,7 @@ export default function CommandPalette() {
                   </>
                 )}
               </Command.List>
-              <div className="flex items-center gap-4 border-t border-line bg-paper-2/60 px-5 py-2.5 text-[0.72rem] text-ink-3">
+              <div className="flex items-center gap-4 border-t border-line bg-paper-2/60 px-5 py-2.5 text-xs text-ink-3">
                 <span>
                   <kbd className="font-sans">↵</kbd> فتح
                 </span>

@@ -74,8 +74,8 @@ export default function Timeline({ items }: { items: TimelineItem[] }) {
                   <Counter value={it.year} duration={1.6} />
                   {it.to && <span className="text-3xl text-gold/60 md:text-4xl"> – {ar(it.to)}</span>}
                 </p>
-                <h3 className="mt-3 font-kufi text-2xl text-ink">{it.title}</h3>
-                <p className="mt-2 font-read text-lg leading-9 text-ink-2">{it.text}</p>
+                <h3 className="mt-3 card-title text-2xl text-ink">{it.title}</h3>
+                <p className="mt-2 font-read text-xl leading-9 text-ink-2">{it.text}</p>
                 {it.books && it.books.length > 0 && (
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {it.books.map((b) => (
@@ -91,7 +91,7 @@ export default function Timeline({ items }: { items: TimelineItem[] }) {
               </div>
               {it.photo && (
                 <figure className={`pe-16 md:pe-0 ${left ? "md:col-start-1 md:row-start-1 md:pe-14" : "md:ps-14"}`}>
-                  <div className="tl-photo relative overflow-hidden rounded-[22px] bg-deep">
+                  <div className="tl-photo relative overflow-hidden rounded-2xl bg-deep">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={`/photos/${it.photo}-ink.webp`} alt={PHOTO_LABEL[it.photo] ?? ""} loading="lazy" className="h-60 w-full object-cover object-top md:h-72" />
                     <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-deep/80 to-transparent" />

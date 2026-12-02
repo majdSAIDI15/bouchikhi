@@ -9,6 +9,7 @@ import { Reveal } from "@/components/ui/motion";
 import { articles, books, getSeries, getTheme, getVideo, seriesVideos, SOURCES, videos } from "@/lib/content";
 import { videoCardData } from "@/lib/links";
 import { ar, arDate, arDuration, arDurationWords, normalizeArabic, plural, stripPrefix } from "@/lib/arabic";
+import { videoThumb } from "@/lib/thumbs";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -60,7 +61,7 @@ export default async function VideoPage({ params }: PageProps<"/muhadarat/[id]">
     "@type": "VideoObject",
     name: v.title,
     description: `محاضرة للدكتور الشاهد البوشيخي${s ? ` ضمن «${s.title}»` : ""}.`,
-    thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
+    thumbnailUrl: videoThumb(v.id),
     uploadDate: v.date,
     duration: `PT${Math.floor(v.duration / 60)}M${v.duration % 60}S`,
     embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`,
@@ -104,7 +105,7 @@ export default async function VideoPage({ params }: PageProps<"/muhadarat/[id]">
               {s?.intro && (
                 <div className="mt-8 rounded-2xl bg-card p-6 ring-1 ring-line">
                   <p className="text-xs text-ink-3">عن السلسلة · تعريف تحريري</p>
-                  <p className="mt-2 font-read text-lg leading-9 text-ink-2">{s.intro}</p>
+                  <p className="mt-2 font-read text-xl leading-9 text-ink-2">{s.intro}</p>
                 </div>
               )}
               <p className="mt-6 text-sm text-ink-3">
@@ -142,7 +143,7 @@ export default async function VideoPage({ params }: PageProps<"/muhadarat/[id]">
 
             {(relatedBooks.length > 0 || relatedArticles.length > 0) && (
               <Reveal as="section" className="mt-14">
-                <h2 className="font-kufi text-2xl text-ink">اقرأ في الموضوع نفسه</h2>
+                <h2 className="card-title text-2xl text-ink">اقرأ في الموضوع نفسه</h2>
                 <ul className="mt-5 grid gap-3">
                   {relatedBooks.map((b) => (
                     <li key={b.slug}>
@@ -178,8 +179,8 @@ export default async function VideoPage({ params }: PageProps<"/muhadarat/[id]">
 
           <aside className="space-y-6">
             {s && (
-              <section className="rounded-[22px] bg-card p-5 ring-1 ring-line lg:sticky lg:top-24">
-                <h2 className="flex items-center gap-2 font-kufi text-lg text-ink">
+              <section className="rounded-2xl bg-card p-5 ring-1 ring-line lg:sticky lg:top-24">
+                <h2 className="flex items-center gap-2 card-title text-xl text-ink">
                   <Layers className="size-5 text-gold" />
                   {s.title}
                 </h2>
@@ -194,9 +195,9 @@ export default async function VideoPage({ params }: PageProps<"/muhadarat/[id]">
                         <Link
                           href={`/muhadarat/${x.id}/`}
                           aria-current={active ? "page" : undefined}
-                          className={`flex items-center gap-3 rounded-xl p-2 transition ${active ? "bg-accent text-accent-ink" : "hover:bg-paper-2"}`}
+                          className={`flex items-center gap-3 rounded-lg p-2 transition ${active ? "bg-accent text-accent-ink" : "hover:bg-paper-2"}`}
                         >
-                          <span className={`w-6 shrink-0 text-center font-kufi text-sm num ${active ? "" : "text-gold"}`}>{ar(x.part ?? i + 1)}</span>
+                          <span className={`w-6 shrink-0 text-center card-title text-sm num ${active ? "" : "text-gold"}`}>{ar(x.part ?? i + 1)}</span>
                           <span className="min-w-0 flex-1">
                             <span className={`line-clamp-1 text-sm ${active ? "" : "text-ink"}`}>{x.title}</span>
                             <span className={`text-xs num ${active ? "opacity-80" : "text-ink-3"}`}>{arDuration(x.duration)}</span>

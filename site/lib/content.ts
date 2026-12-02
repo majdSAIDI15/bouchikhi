@@ -7,6 +7,7 @@ import quotesRaw from "@/content/quotes.json";
 import pathsRaw from "@/content/paths.json";
 import bioRaw from "@/content/bio.json";
 import photosRaw from "@/content/photos.json";
+import { videoThumb } from "@/lib/thumbs";
 
 export type TocEntry = { t: string; p: number | null; l: number };
 export type Book = {
@@ -145,9 +146,7 @@ export function scanIndex(book: Pick<Book, "pageMap" | "scan">, page: number): n
   return 0;
 }
 
-export function videoThumb(id: string, q: "hq" | "mq" | "maxres" = "hq") {
-  return `https://i.ytimg.com/vi/${id}/${q === "maxres" ? "maxresdefault" : q === "mq" ? "mqdefault" : "hqdefault"}.jpg`;
-}
+export { videoThumb };
 
 export const totals = {
   videos: videos.length,

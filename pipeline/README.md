@@ -9,11 +9,13 @@ Dépendances : `pip install requests beautifulsoup4 lxml pymupdf pillow numpy yt
 | Articles « حراء » | `scrape_hiragate.py <out.json>` | API WordPress publique de hiragate.com | JSON brut |
 | Articles « المحجة » | `scrape_mahajja.py <dossier>` | pages auteur d'almahajjafes.net | HTML bruts + `list.json` |
 | Articles → blocs | `build_articles.py <dossier> <site/content/articles.json>` | les deux sources ci-dessus | articles dédoublonnés, versets balisés |
+| Extraits d'articles | `excerpts.py <site/content/articles.json>` | `articles.json` | premier vrai paragraphe de chaque article (sans remerciements, formules d'ouverture ni début de liste) ; aucun texte rédigé |
 | Vidéos | `build_videos.py <meta.jsonl> <site/content>` | `yt-dlp -O ...` sur la chaîne | `videos.json` (séries, axes) |
 | Livres | `render_books.py <data> <site/public/kutub> <manifest.json>` | PDF scannés | pages WebP (doubles pages coupées au pli), vignettes, couvertures |
 | Lecture visuelle | `crop_page.py` | PDF | recadrages pour transcrire colophons et sommaires |
-| Nom calligraphié | `text_to_svg.py <font.ttf> "<texte>" <out.json>` | Aref Ruqaa | tracés SVG mis en forme par HarfBuzz |
+| Nom calligraphié | `text_to_svg.py ArefRuqaa-Bold.ttf "الشاهد البو~شيخي" name-ruqaa.json --tighten=0.44 --features=ss01:1` | Aref Ruqaa Bold (Google Fonts) | tracés SVG mis en forme par HarfBuzz ; « ~ » rapproche « شيخي » de « البو » pour que le nom se lise d'un seul tenant |
 | Photos | `grab_frames.py`, `cutout.py`, `crop_rename.py`, `finish.py` | vidéos YouTube | portraits détourés (`assets/photos/`) |
+| Image de partage | `og_image.py <racine du dépôt>` | portrait, nom calligraphié, polices de `docs/ar/fonts` | `site/app/opengraph-image.png` (1200×630) |
 
 Points de vigilance :
 

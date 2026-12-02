@@ -40,7 +40,7 @@ export default function ThemeToggle({ className = "" }: { className?: string }) 
       type="button"
       onClick={toggle}
       aria-label={theme === "dark" ? "الوضع النهاري" : "الوضع الليلي"}
-      className={`relative grid size-10 place-items-center rounded-full text-ink-2 transition-colors hover:bg-ink/5 hover:text-ink ${className}`}
+      className={`relative grid size-11 place-items-center rounded-full text-ink-2 transition-colors hover:bg-ink/5 hover:text-ink ${className}`}
     >
       <Sun className={`absolute size-[18px] transition-all duration-500 ${theme === "dark" ? "rotate-0 scale-100 opacity-100" : "-rotate-90 scale-50 opacity-0"}`} />
       <Moon className={`absolute size-[18px] transition-all duration-500 ${theme === "dark" ? "rotate-90 scale-50 opacity-0" : "rotate-0 scale-100 opacity-100"}`} />

@@ -42,7 +42,7 @@ export default function SearchPage() {
     if (debounced.trim().length < 2) return [] as Hit[];
     const a = light ? runSearch(light, debounced, 120) : [];
     const b = full ? runSearch(full, debounced, 400) : [];
-    return [...a, ...b].sort((x, y) => ORDER.indexOf(x.type) - ORDER.indexOf(y.type) || y.score - x.score);
+    return [...a, ...b].sort((x, y) => y.exact - x.exact || ORDER.indexOf(x.type) - ORDER.indexOf(y.type) || y.score - x.score);
   }, [light, full, debounced]);
 
   const counts = useMemo(() => {
@@ -50,7 +50,7 @@ export default function SearchPage() {
     hits.forEach((h) => c.set(h.type, (c.get(h.type) ?? 0) + 1));
     return c;
   }, [hits]);
-  const shown = (type === "all" ? [...hits].sort((x, y) => y.score - x.score) : hits.filter((h) => h.type === type)).slice(0, limit);
+  const shown = (type === "all" ? [...hits].sort((x, y) => y.exact - x.exact || y.score - x.score) : hits.filter((h) => h.type === type)).slice(0, limit);
   const total = type === "all" ? hits.length : (counts.get(type) ?? 0);
 
   return (
@@ -62,7 +62,7 @@ export default function SearchPage() {
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="ابحث في الكتب والمحاضرات والنصوص الكاملة للمقالات…"
-          className="h-20 w-full rounded-[26px] bg-card ps-16 pe-6 font-read text-2xl text-ink shadow-paper ring-1 ring-line outline-none transition placeholder:text-ink-3 focus:ring-2 focus:ring-gold"
+          className="h-20 w-full rounded-[28px] bg-card ps-16 pe-6 font-read text-2xl text-ink shadow-paper ring-1 ring-line outline-none transition placeholder:text-ink-3 focus:ring-2 focus:ring-gold"
           aria-label="البحث"
         />
       </div>
@@ -96,19 +96,19 @@ export default function SearchPage() {
                 const Icon = ICON[h.type];
                 return (
                   <motion.li key={h.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: Math.min(i, 10) * 0.02 }}>
-                    <Link href={h.url} className="group flex gap-4 rounded-[20px] bg-card p-5 ring-1 ring-line transition hover:ring-gold/50">
-                      <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-paper-2 text-gold ring-1 ring-line transition group-hover:bg-accent group-hover:text-accent-ink">
+                    <Link href={h.url} className="group flex gap-4 rounded-2xl bg-card p-5 ring-1 ring-line transition hover:ring-gold/50">
+                      <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-paper-2 text-gold ring-1 ring-line transition group-hover:bg-accent group-hover:text-accent-ink">
                         <Icon className="size-[18px]" />
                       </span>
                       <span className="min-w-0 flex-1">
                         <span className="flex flex-wrap items-baseline gap-x-3">
-                          <span className="font-kufi text-lg text-ink" dangerouslySetInnerHTML={{ __html: snippet(h.title, h.terms, 300) }} />
+                          <span className="card-title text-xl text-ink" dangerouslySetInnerHTML={{ __html: snippet(h.title, h.terms, 300) }} />
                           <span className="text-xs text-ink-3">
                             {typeLabel(h.type)} · {h.sub}
                           </span>
                         </span>
                         {h.text && (h.type === "para" || h.type === "back" || h.type === "article" || h.type === "book") && (
-                          <span className="mt-2 block font-read text-[1.08rem] leading-8 text-ink-2" dangerouslySetInnerHTML={{ __html: snippet(h.text, h.terms, 130) }} />
+                          <span className="mt-2 block font-read text-xl leading-8 text-ink-2" dangerouslySetInnerHTML={{ __html: snippet(h.text, h.terms, 130) }} />
                         )}
                       </span>
                     </Link>

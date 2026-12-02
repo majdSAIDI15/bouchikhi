@@ -68,7 +68,6 @@ export default function Reader({ book }: { book: ReaderBook }) {
   const [zoom, setZoom] = useState(1);
   const [night, setNight] = useState(false);
   const [panel, setPanel] = useState<null | "toc" | "thumbs">(null);
-  const [flip, setFlip] = useState<null | { dir: 1 | -1; from: number[]; to: number[] }>(null);
   const [slideDir, setSlideDir] = useState<1 | -1>(1);
   const [loaded, setLoaded] = useState<Record<number, boolean>>({});
   const stageRef = useRef<HTMLDivElement>(null);
@@ -147,35 +146,22 @@ export default function Reader({ book }: { book: ReaderBook }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current, index === null]);
 
+  // Navigation par flèches : la page glisse simplement (pas de feuille 3D qui tourne).
   const go = useCallback(
     (dir: 1 | -1) => {
-      if (flip || index === null) return;
+      if (index === null) return;
       let next: number;
       if (spread) {
         const s = spreadStart(index);
         next = dir > 0 ? (s === 0 ? 1 : s + 2) : s <= 1 ? 0 : s - 2;
       } else next = index + dir;
       if (next < 0 || next >= count || next === index) return;
-      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const from = pagesAt(index);
-      const to = pagesAt(next);
-      if (spread && zoom === 1 && !reduce && from.length === 2 && to.length === 2) {
-        // L'index est engagé à la fin de l'animation de feuille (voir onFlipEnd).
-        pendingRef.current = next;
-        setFlip({ dir, from, to });
-      } else {
-        setSlideDir(dir);
-        setIndex(next);
-      }
+      setSlideDir(dir);
+      setIndex(next);
+      stageRef.current?.scrollTo({ top: 0 });
     },
-    [flip, spread, index, count, zoom, pagesAt],
+    [spread, index, count],
   );
-  const pendingRef = useRef<number | null>(null);
-  function onFlipEnd() {
-    if (pendingRef.current !== null) setIndex(pendingRef.current);
-    pendingRef.current = null;
-    setFlip(null);
-  }
 
   const jump = (i: number) => {
     setSlideDir(i >= (index ?? 0) ? 1 : -1);
@@ -243,7 +229,8 @@ export default function Reader({ book }: { book: ReaderBook }) {
   const ratio = scan.w / scan.h;
   const pageStyle = (n: number): React.CSSProperties => ({
     aspectRatio: `${scan.w} / ${scan.h}`,
-    height: zoom === 1 ? "min(calc(100dvh - 150px), calc((100vw - 48px) / " + n * ratio + "))" : `calc((100dvh - 150px) * ${zoom})`,
+    // --gutter : place laissée aux flèches latérales (voir la scène).
+    height: zoom === 1 ? "min(calc(100dvh - 150px), calc((100vw - var(--gutter, 32px)) / " + n * ratio + "))" : `calc((100dvh - 150px) * ${zoom})`,
   });
 
   const Page = ({ i, side }: { i: number; side?: "r" | "l" }) => (
@@ -265,13 +252,14 @@ export default function Reader({ book }: { book: ReaderBook }) {
     </div>
   );
 
-  // Pendant une feuille qui tourne : dessous = ancienne page du côté d'arrivée + nouvelle page du côté de départ
-  let under: number[] = visible;
-  if (flip) {
-    const [fr, fl] = [flip.from[0], flip.from[1]];
-    const [tr, tl] = [flip.to[0], flip.to[1]];
-    under = flip.dir > 0 ? [fr, tl ?? -1] : [tr, fl ?? -1];
-  }
+  // « ص ٩٤–٩٥ » : la page imprimée seule ; le numéro d'image du scan est étiqueté à part.
+  const spreadLabel = (() => {
+    const ps = visible.map(printed);
+    if (visible.length === 2 && ps[0] && ps[1]) return `ص ${ar(ps[0])}–${ar(ps[1])}`;
+    return visible.map(label).join(" – ");
+  })();
+  const atStart = current === 0;
+  const atEnd = visible[visible.length - 1] >= count - 1;
 
   const citation = () => {
     const p = printed(current);
@@ -284,18 +272,22 @@ export default function Reader({ book }: { book: ReaderBook }) {
   const btn = "grid size-10 place-items-center rounded-full text-ink-2 transition hover:bg-ink/8 hover:text-ink disabled:opacity-30";
 
   return (
-    <div className={`fixed inset-0 z-40 flex flex-col ${night ? "bg-[#0b0f0d]" : "bg-paper-3"}`} data-reader>
+    <div className={`fixed inset-0 z-40 flex flex-col [--gutter:32px] md:[--gutter:200px] ${night ? "bg-[#0b0f0d]" : "bg-paper-3"}`} data-reader>
       {/* Barre supérieure */}
       <div className={`relative z-20 flex h-16 shrink-0 items-center gap-2 border-b px-3 md:px-5 ${night ? "border-white/10 bg-[#101614] text-[#d9d2c3]" : "border-line bg-paper/90 backdrop-blur"}`}>
         <Link href={`/kutub/${slug}/`} className={btn} aria-label="العودة إلى صفحة الكتاب">
           <X className="size-5" />
         </Link>
         <div className="min-w-0 flex-1 px-1">
-          <p className="truncate font-kufi text-[1.05rem] text-ink">{book.title}</p>
+          <p className="truncate card-title text-xl text-ink">{book.title}</p>
           <p className="truncate text-xs text-ink-3">{chapter?.t ?? "أ.د. الشاهد البوشيخي"}</p>
         </div>
         <span className="hidden rounded-full bg-ink/5 px-3 py-1.5 text-sm text-ink-2 sm:inline num">
-          {visible.map(label).join(" – ")} <span className="text-ink-3">· {ar(current + 1)}/{ar(count)}</span>
+          {spreadLabel}
+          <span className="text-ink-3">
+            {" "}
+            · الصورة {ar(current + 1)} من {ar(count)}
+          </span>
         </span>
         <div className="flex items-center">
           <button type="button" className={`${btn} hidden md:grid`} onClick={() => setSpread((s) => !s)} aria-label={spread ? "صفحة واحدة" : "صفحتان"}>
@@ -351,44 +343,24 @@ export default function Reader({ book }: { book: ReaderBook }) {
           onPointerUp={onPointerUp}
           onDoubleClick={() => setZoom((z) => (z > 1 ? 1 : 2))}
         >
-          <div className="flex min-h-full min-w-full items-center justify-center p-4 md:p-6 [perspective:2600px]">
+          <div className="flex min-h-full min-w-full items-center justify-center px-4 py-4 md:px-24 md:py-6">
             {index === null ? (
               <div className="animate-pulse rounded-[3px] bg-paper-2" style={pageStyle(1)} />
-            ) : flip ? (
-              <div className="relative flex shadow-[0_30px_70px_-25px_rgba(0,0,0,.55)] [transform-style:preserve-3d]">
-                {under[0] >= 0 && <Page i={under[0]} side={under[1] !== undefined && under[1] >= 0 ? "r" : undefined} />}
-                {under[1] !== undefined && under[1] >= 0 && <Page i={under[1]} side="l" />}
-                {/* La feuille qui tourne autour de la reliure */}
-                <motion.div
-                  className="absolute inset-y-0 w-1/2 [transform-style:preserve-3d]"
-                  style={{ [flip.dir > 0 ? "left" : "right"]: 0, transformOrigin: flip.dir > 0 ? "right center" : "left center" } as React.CSSProperties}
-                  initial={{ rotateY: 0 }}
-                  animate={{ rotateY: flip.dir > 0 ? 180 : -180 }}
-                  transition={{ duration: 0.85, ease: [0.645, 0.045, 0.355, 1] }}
-                  onAnimationComplete={onFlipEnd}
-                >
-                  <div className="absolute inset-0 [backface-visibility:hidden]">
-                    <FlipFace srcUrl={src(flip.dir > 0 ? (flip.from[1] ?? flip.from[0]) : flip.from[0])} night={night} />
-                  </div>
-                  <div className="absolute inset-0 [backface-visibility:hidden] [transform:rotateY(180deg)]">
-                    <FlipFace srcUrl={src(flip.dir > 0 ? flip.to[0] : (flip.to[1] ?? flip.to[0]))} night={night} />
-                  </div>
-                </motion.div>
-              </div>
             ) : (
               <AnimatePresence mode="popLayout" initial={false} custom={slideDir}>
                 <motion.div
                   key={visible.join("-")}
                   custom={slideDir}
+                  // RTL : la page suivante arrive par la gauche, la précédente par la droite.
                   variants={{
-                    enter: (d: number) => ({ opacity: 0, x: d > 0 ? -50 : 50, rotateY: d > 0 ? -8 : 8 }),
-                    center: { opacity: 1, x: 0, rotateY: 0 },
-                    exit: (d: number) => ({ opacity: 0, x: d > 0 ? 50 : -50, rotateY: d > 0 ? 8 : -8 }),
+                    enter: (d: number) => ({ opacity: 0, x: d > 0 ? -60 : 60 }),
+                    center: { opacity: 1, x: 0 },
+                    exit: (d: number) => ({ opacity: 0, x: d > 0 ? 60 : -60 }),
                   }}
                   initial="enter"
                   animate="center"
                   exit="exit"
-                  transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
                   className="flex shadow-[0_30px_70px_-25px_rgba(0,0,0,.55)]"
                 >
                   {visible.length === 2 ? (
@@ -405,22 +377,26 @@ export default function Reader({ book }: { book: ReaderBook }) {
           </div>
         </div>
 
-        {/* Flèches de navigation (RTL : suivante à gauche) */}
-        <button type="button" onClick={() => go(-1)} disabled={current === 0} aria-label="الصفحة السابقة" className="group absolute inset-y-0 right-0 z-10 hidden w-20 items-center justify-center disabled:hidden md:flex">
-          <span className="grid size-12 place-items-center rounded-full bg-paper/85 text-ink opacity-0 shadow-paper ring-1 ring-line transition group-hover:opacity-100">
-            <ChevronRight className="size-6" />
-          </span>
+        {/* Flèches de navigation, toujours visibles (RTL : la flèche de droite revient, celle de gauche avance) */}
+        <button
+          type="button"
+          onClick={() => go(-1)}
+          disabled={atStart}
+          aria-label="الصفحة السابقة"
+          title="الصفحة السابقة (→)"
+          className="absolute top-1/2 right-2 z-10 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-paper/90 text-ink shadow-paper ring-1 ring-line transition hover:bg-accent hover:text-accent-ink disabled:pointer-events-none disabled:opacity-30 md:right-6 md:size-14"
+        >
+          <ChevronRight className="size-6 md:size-7" />
         </button>
         <button
           type="button"
           onClick={() => go(1)}
-          disabled={visible[visible.length - 1] >= count - 1}
+          disabled={atEnd}
           aria-label="الصفحة التالية"
-          className="group absolute inset-y-0 left-0 z-10 hidden w-20 items-center justify-center disabled:hidden md:flex"
+          title="الصفحة التالية (←)"
+          className="absolute top-1/2 left-2 z-10 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-paper/90 text-ink shadow-paper ring-1 ring-line transition hover:bg-accent hover:text-accent-ink disabled:pointer-events-none disabled:opacity-30 md:left-6 md:size-14"
         >
-          <span className="grid size-12 place-items-center rounded-full bg-paper/85 text-ink opacity-0 shadow-paper ring-1 ring-line transition group-hover:opacity-100">
-            <ChevronLeft className="size-6" />
-          </span>
+          <ChevronLeft className="size-6 md:size-7" />
         </button>
 
         {/* Panneau latéral */}
@@ -435,7 +411,7 @@ export default function Reader({ book }: { book: ReaderBook }) {
             >
               {panel === "toc" ? (
                 <>
-                  <h2 className="flex items-center gap-2 font-kufi text-xl text-ink">
+                  <h2 className="flex items-center gap-2 card-title text-xl text-ink">
                     <ListTree className="size-5 text-gold" /> الفهرس
                   </h2>
                   <ol className="mt-4 space-y-0.5">
@@ -450,7 +426,7 @@ export default function Reader({ book }: { book: ReaderBook }) {
                             className={`flex w-full items-baseline gap-3 rounded-lg px-3 py-2 text-start transition hover:bg-paper-2 disabled:opacity-50 ${active ? "bg-gold-soft" : ""}`}
                           >
                             <span className={`flex-1 ${t.l === 1 ? "text-ink" : "text-sm text-ink-2"}`}>{t.t}</span>
-                            <span className="font-kufi text-sm text-gold num">{t.p ? ar(t.p) : ""}</span>
+                            <span className="card-title text-sm text-gold num">{t.p ? ar(t.p) : ""}</span>
                           </button>
                         </li>
                       );
@@ -459,16 +435,16 @@ export default function Reader({ book }: { book: ReaderBook }) {
                 </>
               ) : (
                 <>
-                  <h2 className="flex items-center gap-2 font-kufi text-xl text-ink">
+                  <h2 className="flex items-center gap-2 card-title text-xl text-ink">
                     <LayoutGrid className="size-5 text-gold" /> الصفحات
                   </h2>
                   <ul className="mt-4 grid grid-cols-3 gap-3">
                     {Array.from({ length: count }, (_, i) => (
                       <li key={i}>
-                        <button type="button" onClick={() => jump(i)} className={`group block w-full rounded-md p-1 transition ${visible.includes(i) ? "bg-gold-soft ring-2 ring-gold" : "hover:bg-paper-2"}`}>
+                        <button type="button" onClick={() => jump(i)} className={`group block w-full rounded-lg p-1 transition ${visible.includes(i) ? "bg-gold-soft ring-2 ring-gold" : "hover:bg-paper-2"}`}>
                           {/* eslint-disable-next-line @next/next/no-img-element */}
                           <img src={thumb(i)} alt="" loading="lazy" className="aspect-[3/4] w-full rounded-sm bg-white object-contain shadow-sm" />
-                          <span className="mt-1 block text-center text-[0.68rem] text-ink-3 num">{label(i)}</span>
+                          <span className="mt-1 block text-center text-xs text-ink-3 num">{label(i)}</span>
                         </button>
                       </li>
                     ))}
@@ -486,16 +462,6 @@ export default function Reader({ book }: { book: ReaderBook }) {
         <ProgressBar count={count} index={current} onChange={jump} label={label} thumb={thumb} marks={book.toc.filter((t) => t.l === 1 && t.p).map((t) => ({ i: indexOfPrinted(t.p!), t: t.t }))} />
         <span className="shrink-0 text-sm text-ink-2 sm:hidden num">{label(current)}</span>
       </div>
-    </div>
-  );
-}
-
-function FlipFace({ srcUrl, night }: { srcUrl: string; night: boolean }) {
-  return (
-    <div className="relative h-full w-full overflow-hidden bg-[#fbf8f1]">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={srcUrl} alt="" className={`h-full w-full object-contain ${night ? "[filter:invert(.9)_sepia(.25)_hue-rotate(180deg)_brightness(.95)]" : ""}`} draggable={false} />
-      <div className="absolute inset-0 bg-gradient-to-l from-black/10 via-transparent to-black/10" />
     </div>
   );
 }

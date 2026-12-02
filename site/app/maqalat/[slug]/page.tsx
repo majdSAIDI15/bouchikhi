@@ -93,7 +93,7 @@ export default async function ArticlePage({ params }: PageProps<"/maqalat/[slug]
           {a.series && <span className="rounded-full bg-gold-soft px-2.5 py-0.5 text-gold">الحلقة {ar(a.series.part)}</span>}
         </p>
         <h1 className="mx-auto mt-5 max-w-4xl text-balance font-kufi text-4xl leading-[1.3] text-ink md:text-6xl">{a.title}</h1>
-        <p className="mt-5 text-lg text-ink-3">أ.د. الشاهد البوشيخي</p>
+        <p className="mt-5 text-xl text-ink-3">أ.د. الشاهد البوشيخي</p>
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3 text-sm text-ink-3">
           <span className="inline-flex items-center gap-1.5">
             <Clock className="size-4 text-gold" /> {ar(a.minutes)} دقائق قراءة · {ar(a.words.toLocaleString("en-US"))} كلمة
@@ -136,7 +136,7 @@ export default async function ArticlePage({ params }: PageProps<"/maqalat/[slug]
       </ArticleReader>
 
       <div className="mx-auto mt-16 max-w-[52rem] px-5 md:px-8">
-        <div className="rounded-[24px] bg-card p-6 ring-1 ring-line md:p-8">
+        <div className="rounded-[28px] bg-card p-6 ring-1 ring-line md:p-8">
           <p className="text-xs text-ink-3">مصدر النص</p>
           <p className="mt-2 text-ink-2">
             نُشرت هذه المقالة في <strong className="text-ink">{src.name}</strong>
@@ -158,7 +158,7 @@ export default async function ArticlePage({ params }: PageProps<"/maqalat/[slug]
 
         {seriesParts.length > 1 && (
           <section className="mt-12">
-            <h2 className="font-kufi text-2xl text-ink">حلقات «{a.series!.title}»</h2>
+            <h2 className="card-title text-2xl text-ink">حلقات «{a.series!.title}»</h2>
             <ol className="mt-5 space-y-2">
               {seriesParts.map((x) => (
                 <li key={x.slug}>
@@ -167,7 +167,7 @@ export default async function ArticlePage({ params }: PageProps<"/maqalat/[slug]
                     aria-current={x.slug === a.slug ? "page" : undefined}
                     className={`flex items-center gap-4 rounded-2xl p-4 ring-1 transition ${x.slug === a.slug ? "bg-accent text-accent-ink ring-accent" : "bg-card ring-line hover:ring-gold/50"}`}
                   >
-                    <span className="font-kufi text-xl num">{ar(x.series!.part)}</span>
+                    <span className="card-title text-xl num">{ar(x.series!.part)}</span>
                     <span className="line-clamp-1">{x.title}</span>
                   </Link>
                 </li>
@@ -178,7 +178,7 @@ export default async function ArticlePage({ params }: PageProps<"/maqalat/[slug]
 
         {(similar.length > 0 || relVideos.length > 0) && (
           <section className="mt-14">
-            <h2 className="font-kufi text-2xl text-ink">في الموضوع نفسه</h2>
+            <h2 className="card-title text-2xl text-ink">في الموضوع نفسه</h2>
             <ul className="mt-5 grid gap-3">
               {similar.map((x) => (
                 <li key={x.slug}>

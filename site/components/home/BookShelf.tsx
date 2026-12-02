@@ -28,7 +28,7 @@ export default function BookShelf({ books }: { books: ShelfBook[] }) {
                   </div>
                 </ViewTransition>
                 <div className="mt-7 w-[176px]">
-                  <p className="line-clamp-2 font-kufi text-[1.02rem] leading-snug text-ink transition-colors group-hover:text-gold">{b.title}</p>
+                  <p className="line-clamp-2 card-title text-base leading-snug text-ink transition-colors group-hover:text-gold">{b.title}</p>
                   <p className="mt-1 text-xs text-ink-3">
                     {ar(b.year)} · {ar(b.pages)} صفحة
                   </p>

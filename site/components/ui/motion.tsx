@@ -42,6 +42,7 @@ export function SplitWords({
   stagger = 0.045,
   once = true,
   trigger,
+  instant = false,
 }: {
   text: string;
   className?: string;
@@ -49,6 +50,8 @@ export function SplitWords({
   stagger?: number;
   once?: boolean;
   trigger?: boolean;
+  /** Affiché tel quel, sans animation d'entrée (ex. premier rendu du hero). */
+  instant?: boolean;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once, margin: "0px 0px -10% 0px" });
@@ -65,7 +68,7 @@ export function SplitWords({
           <span key={i} aria-hidden className="inline-block overflow-hidden pb-[0.12em] align-bottom">
             <motion.span
               className="inline-block"
-              initial={reduce ? false : { y: "105%", opacity: 0, filter: "blur(6px)" }}
+              initial={reduce || instant ? false : { y: "105%", opacity: 0, filter: "blur(6px)" }}
               animate={show ? { y: "0%", opacity: 1, filter: "blur(0px)" } : undefined}
               transition={{ duration: 0.85, delay: delay + idx * stagger, ease: EASE }}
             >

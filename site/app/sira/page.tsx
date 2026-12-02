@@ -80,7 +80,7 @@ export default function BioPage() {
 
       <section className="mx-auto mt-24 max-w-[860px] px-5 md:px-8">
         <Ornament />
-        <div className="mt-12 space-y-7 font-read text-[1.32rem] leading-[2.15] text-ink-2">
+        <div className="mt-12 space-y-7 font-read text-xl leading-[2.15] text-ink-2">
           {bio.narrative.map((p, i) => (
             <Reveal key={i} delay={0.04}>
               <p className={i === 0 ? "text-ink" : ""}>{ar(p)}</p>
@@ -95,7 +95,7 @@ export default function BioPage() {
       <section className="mx-auto mt-20 max-w-[1320px] px-5 md:px-8">
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {bio.stats.map((s, i) => (
-            <Reveal key={s.label} delay={i * 0.07} className="rounded-[22px] bg-card p-6 text-center ring-1 ring-line">
+            <Reveal key={s.label} delay={i * 0.07} className="rounded-2xl bg-card p-6 text-center ring-1 ring-line">
               <p className="font-kufi text-5xl text-ink">
                 {s.prefix && <span className="text-2xl text-ink-3">{s.prefix} </span>}
                 <Counter value={s.value} plain={"plain" in s && !!s.plain} />
@@ -119,7 +119,7 @@ export default function BioPage() {
         <SectionTitle eyebrow="المسؤوليات" title="العضويات والمسؤوليات العلمية" />
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {bio.roles.map((r, i) => (
-            <Reveal as="li" key={r.title} delay={(i % 3) * 0.06} className="flex gap-4 rounded-[20px] bg-card p-5 ring-1 ring-line">
+            <Reveal as="li" key={r.title} delay={(i % 3) * 0.06} className="flex gap-4 rounded-2xl bg-card p-5 ring-1 ring-line">
               <Landmark className="mt-1 size-5 shrink-0 text-gold" />
               <span>
                 <span className="block text-ink">{r.title}</span>
@@ -130,10 +130,10 @@ export default function BioPage() {
         </ul>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           {bio.projects.map((p) => (
-            <Reveal key={p.title} className="relative overflow-hidden rounded-[24px] bg-deep p-7 text-deep-ink">
+            <Reveal key={p.title} className="relative overflow-hidden rounded-[28px] bg-deep p-7 text-deep-ink">
               <ZelligePattern id={`pj-${p.title.length}`} className="absolute inset-0 text-gold-2" size={48} opacity={0.12} />
               <p className="relative text-sm text-gold-2">مشروع علمي</p>
-              <h3 className="relative mt-2 font-kufi text-2xl">{p.title}</h3>
+              <h3 className="relative mt-2 card-title text-2xl">{p.title}</h3>
               <p className="relative mt-2 text-deep-ink/75">{p.text}</p>
             </Reveal>
           ))}
@@ -148,13 +148,13 @@ export default function BioPage() {
         <div className="mt-10 space-y-10">
           {bio.bibliography.map((g) => (
             <div key={g.group}>
-              <h3 className="flex items-center gap-2 font-kufi text-xl text-gold">
+              <h3 className="flex items-center gap-2 card-title text-xl text-gold">
                 <Library className="size-5" /> {g.group}
               </h3>
-              <ol className="mt-4 divide-y divide-line rounded-[22px] bg-card px-5 ring-1 ring-line">
+              <ol className="mt-4 divide-y divide-line rounded-2xl bg-card px-5 ring-1 ring-line">
                 {g.items.map((it, i) => (
                   <li key={i} className="flex items-baseline gap-4 py-4">
-                    <span className="w-12 shrink-0 font-kufi text-gold num">{it.year ? ar(it.year) : "—"}</span>
+                    <span className="w-12 shrink-0 card-title text-gold num">{it.year ? ar(it.year) : "—"}</span>
                     <span className="flex-1">
                       {"slug" in it && it.slug ? (
                         <Link href={`/kutub/${it.slug}/`} className="ink-link text-ink">
@@ -172,7 +172,7 @@ export default function BioPage() {
             </div>
           ))}
         </div>
-        <div className="mt-10 rounded-[20px] bg-paper-2/60 p-5 text-sm text-ink-3 ring-1 ring-line">
+        <div className="mt-10 rounded-2xl bg-paper-2/60 p-5 text-sm text-ink-3 ring-1 ring-line">
           <p className="text-ink-2">المصادر</p>
           <ul className="mt-2 space-y-1">
             {bio.sources.map((s) => (

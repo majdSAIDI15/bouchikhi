@@ -37,7 +37,7 @@ export default function AboutPage() {
       />
       <div className="mx-auto grid max-w-[1320px] gap-6 px-5 md:px-8 lg:grid-cols-2">
         <Reveal className="rounded-[28px] bg-card p-7 ring-1 ring-line md:p-10">
-          <h2 className="font-kufi text-2xl text-ink">ما يتضمنه هذا النموذج</h2>
+          <h2 className="card-title text-2xl text-ink">ما يتضمنه هذا النموذج</h2>
           <ul className="mt-6 space-y-4">
             {DONE.map((d) => (
               <li key={d} className="flex gap-3 text-ink-2">
@@ -48,7 +48,7 @@ export default function AboutPage() {
           </ul>
         </Reveal>
         <Reveal delay={0.08} className="rounded-[28px] bg-deep p-7 text-deep-ink md:p-10">
-          <h2 className="font-kufi text-2xl">المراحل القادمة</h2>
+          <h2 className="card-title text-2xl">المراحل القادمة</h2>
           <ul className="mt-6 space-y-4">
             {NEXT.map((d) => (
               <li key={d} className="flex gap-3 text-deep-ink/80">
@@ -105,7 +105,7 @@ export default function AboutPage() {
           </p>
           <ul className="mt-5 grid gap-2 text-sm sm:grid-cols-2">
             {photoSources.map((p) => (
-              <li key={p.name} className="flex items-center gap-3 rounded-xl bg-card p-2 ring-1 ring-line">
+              <li key={p.name} className="flex items-center gap-3 rounded-lg bg-card p-2 ring-1 ring-line">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={`/photos/${p.name}-ink.webp`} alt="" loading="lazy" className="h-12 w-16 rounded-lg bg-deep object-cover object-top" />
                 <a href={p.url} target="_blank" rel="noreferrer" className="ink-link line-clamp-2 text-ink-2">
@@ -116,8 +116,8 @@ export default function AboutPage() {
           </ul>
         </Reveal>
 
-        <Reveal className="rounded-[24px] bg-gold-soft p-6 text-ink-2 ring-1 ring-gold/30">
-          <h2 className="font-kufi text-xl text-ink">الحقوق</h2>
+        <Reveal className="rounded-[28px] bg-gold-soft p-6 text-ink-2 ring-1 ring-gold/30">
+          <h2 className="card-title text-xl text-ink">الحقوق</h2>
           <p className="mt-2 leading-8">
             هذا النموذج غير منشور للعموم. حقوق النصوص والتسجيلات والصور محفوظة لأصحابها، ونشر المنصة للعموم مشروط بموافقة الدكتور البوشيخي ومحيطه والناشرين المعنيين.
           </p>

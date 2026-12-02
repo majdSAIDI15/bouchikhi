@@ -27,8 +27,8 @@ export default function ResumeBlock() {
   if (!items.length) return null;
   return (
     <section className="mx-auto mt-16 max-w-[1320px] px-5 md:px-8" aria-labelledby="resume-title">
-      <div className="rounded-[26px] bg-card p-6 shadow-paper ring-1 ring-line md:p-8">
-        <h2 id="resume-title" className="flex items-center gap-3 font-kufi text-2xl text-ink">
+      <div className="rounded-[28px] bg-card p-6 shadow-paper ring-1 ring-line md:p-8">
+        <h2 id="resume-title" className="flex items-center gap-3 card-title text-2xl text-ink">
           <RotateCcw className="size-5 text-gold" />
           تابع من حيث توقفت
         </h2>
@@ -39,7 +39,7 @@ export default function ResumeBlock() {
             return (
               <motion.li key={e.key} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.08 }} className="group relative">
                 <Link href={d.href} className="flex items-center gap-4 rounded-2xl bg-paper-2/70 p-4 ring-1 ring-line transition hover:bg-paper-2 hover:ring-gold/50">
-                  <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-accent text-accent-ink">
+                  <span className="grid size-11 shrink-0 place-items-center rounded-lg bg-accent text-accent-ink">
                     <Icon className="size-5" />
                   </span>
                   <span className="min-w-0 flex-1">
@@ -57,9 +57,11 @@ export default function ResumeBlock() {
                     clearProgress(e.key);
                     setItems(readProgress().slice(0, 3));
                   }}
-                  className="absolute -top-2 -left-2 grid size-6 place-items-center rounded-full bg-card text-ink-3 opacity-0 ring-1 ring-line transition group-hover:opacity-100"
+                  className="group/x absolute -top-5 -left-5 grid size-11 place-items-center transition focus-visible:opacity-100 group-hover:opacity-100 [@media(hover:hover)]:opacity-0"
                 >
-                  <X className="size-3.5" />
+                  <span className="grid size-6 place-items-center rounded-full bg-card text-ink-3 ring-1 ring-line group-hover/x:text-ink">
+                    <X className="size-3.5" />
+                  </span>
                 </button>
               </motion.li>
             );

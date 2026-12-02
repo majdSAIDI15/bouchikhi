@@ -78,7 +78,7 @@ export default async function BookPage({ params }: PageProps<"/kutub/[slug]">) {
                 {b.series ?? b.kind}
               </p>
               <h1 className="mt-4 text-balance font-kufi text-5xl leading-[1.25] text-ink md:text-6xl">{b.title}</h1>
-              <p className="mt-3 text-lg text-ink-3">أ.د. الشاهد البوشيخي</p>
+              <p className="mt-3 text-xl text-ink-3">أ.د. الشاهد البوشيخي</p>
               <dl className="mt-9 grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2">
                 {facts
                   .filter(([, v]) => v)
@@ -130,24 +130,24 @@ export default async function BookPage({ params }: PageProps<"/kutub/[slug]">) {
               <span className="group relative inline-flex items-center gap-1 rounded-full bg-gold-soft px-3 py-1 font-ui text-xs text-gold">
                 <Info className="size-3.5" />
                 تعريف تحريري
-                <span className="pointer-events-none absolute top-full z-10 mt-2 w-64 rounded-xl bg-deep p-3 text-xs leading-6 text-deep-ink opacity-0 shadow-lift transition group-hover:opacity-100">
+                <span className="pointer-events-none absolute top-full z-10 mt-2 w-64 rounded-lg bg-deep p-3 text-xs leading-6 text-deep-ink opacity-0 shadow-lift transition group-hover:opacity-100">
                   نص تعريفي كتبه فريق المنصة اعتمادًا على فهرس الكتاب وغلافه، وليس من كلام المؤلف.
                 </span>
               </span>
             </h2>
-            <p className="mt-6 font-read text-[1.3rem] leading-[2.1] text-ink-2">{b.intro}</p>
+            <p className="mt-6 font-read text-xl leading-[2.1] text-ink-2">{b.intro}</p>
           </Reveal>
 
           {b.back && (
             <Reveal as="section" id="back" className="scroll-mt-28">
               <h2 className="font-kufi text-3xl text-ink">من ظهر الغلاف</h2>
               <p className="mt-1 text-sm text-ink-3">نص المؤلف كما ورد على الغلاف الخلفي</p>
-              <figure className="relative mt-7 overflow-hidden rounded-[26px] bg-card p-7 shadow-paper ring-1 ring-line md:p-10">
+              <figure className="relative mt-7 overflow-hidden rounded-[28px] bg-card p-7 shadow-paper ring-1 ring-line md:p-10">
                 <span aria-hidden className="absolute -top-6 start-5 font-quran text-[7rem] leading-none text-gold/15">
                   «
                 </span>
-                {b.back.title && <p className="relative mb-4 font-kufi text-2xl text-gold">{b.back.title}</p>}
-                <blockquote className="relative space-y-4 font-read text-[1.28rem] leading-[2.15] text-ink">
+                {b.back.title && <p className="relative mb-4 card-title text-2xl text-gold">{b.back.title}</p>}
+                <blockquote className="relative space-y-4 font-read text-xl leading-[2.15] text-ink">
                   {b.back.text.split("\n").map((l, i) => (
                     <p key={i}>
                       {l.split(/(﴿[^﴾]+﴾)/).map((part, k) =>
@@ -190,8 +190,8 @@ export default async function BookPage({ params }: PageProps<"/kutub/[slug]">) {
 
         <aside>
           <Reveal className="lg:sticky lg:top-24">
-            <section className="rounded-[26px] bg-card p-6 ring-1 ring-line md:p-8">
-              <h2 className="flex items-center justify-between font-kufi text-2xl text-ink">
+            <section className="rounded-[28px] bg-card p-6 ring-1 ring-line md:p-8">
+              <h2 className="flex items-center justify-between card-title text-2xl text-ink">
                 الفهرس
                 <span className="font-ui text-xs text-ink-3">الصفحة</span>
               </h2>
@@ -200,9 +200,9 @@ export default async function BookPage({ params }: PageProps<"/kutub/[slug]">) {
                   const idx = t.p ? scanIndex(b, t.p) : null;
                   const inner = (
                     <>
-                      <span className={`flex-1 ${t.l === 1 ? "text-ink" : "text-ink-2 text-[0.95rem]"}`}>{t.t}</span>
+                      <span className={`flex-1 ${t.l === 1 ? "text-ink" : "text-ink-2 text-base"}`}>{t.t}</span>
                       <span className="mx-2 hidden flex-1 border-b border-dotted border-line-2 sm:block" />
-                      <span className="w-10 shrink-0 text-left font-kufi text-gold num">{t.p ? ar(t.p) : "—"}</span>
+                      <span className="w-10 shrink-0 text-left card-title text-gold num">{t.p ? ar(t.p) : "—"}</span>
                     </>
                   );
                   return (
@@ -212,7 +212,7 @@ export default async function BookPage({ params }: PageProps<"/kutub/[slug]">) {
                           {inner}
                           <span className="pointer-events-none absolute end-full top-1/2 z-20 me-3 hidden -translate-y-1/2 scale-95 opacity-0 transition duration-300 group-hover:scale-100 group-hover:opacity-100 lg:block">
                             {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img src={`/kutub/${b.slug}/t/${String(idx + 1).padStart(3, "0")}.webp`} alt="" loading="lazy" className="h-48 w-auto rounded-md bg-white shadow-lift ring-1 ring-line" />
+                            <img src={`/kutub/${b.slug}/t/${String(idx + 1).padStart(3, "0")}.webp`} alt="" loading="lazy" className="h-48 w-auto rounded-lg bg-white shadow-lift ring-1 ring-line" />
                           </span>
                         </Link>
                       ) : (
@@ -244,7 +244,7 @@ export default async function BookPage({ params }: PageProps<"/kutub/[slug]">) {
                     src={`/kutub/${b.slug}/t/${String(i + 1).padStart(3, "0")}.webp`}
                     alt={`صفحة ${ar(i + 1)}`}
                     loading="lazy"
-                    className="h-56 w-auto rounded-md bg-white shadow-paper ring-1 ring-line transition duration-500 group-hover:-translate-y-2 group-hover:shadow-lift"
+                    className="h-56 w-auto rounded-lg bg-white shadow-paper ring-1 ring-line transition duration-500 group-hover:-translate-y-2 group-hover:shadow-lift"
                   />
                 </Link>
               </li>

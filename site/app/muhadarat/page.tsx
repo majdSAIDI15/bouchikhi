@@ -18,7 +18,7 @@ export default function LecturesPage() {
         id="lect-z"
         eyebrow="المحاضرات"
         title="المحاضرات والدروس"
-        lead={`${ar(totals.videos)} تسجيلًا، نحو ${ar(totals.hours)} ساعة، جُمعت من القناة ورُتّبت في ${ar(series.length)} سلسلة و${ar(themes.length)} محاور. يُحمَّل المشغّل عند الطلب فقط، ويُستأنف الاستماع من حيث توقفت.`}
+        lead={`${ar(totals.videos)} تسجيلًا، نحو ${ar(totals.hours)} ساعة، جُمعت من القناة ورُتّبت في ${ar(series.length)} سلسلة و${ar(themes.length)} محاور. ويُستأنف الاستماع من حيث توقفت.`}
         crumbs={[{ label: "المحاضرات" }]}
       />
       <VideoCatalog videos={data} series={series} themes={themes} />

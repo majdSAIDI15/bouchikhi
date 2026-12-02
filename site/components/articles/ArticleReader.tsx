@@ -174,7 +174,7 @@ export default function ArticleReader({
                   >
                     <Quote className="size-4" />
                   </button>
-                  <span className="mt-1 text-center text-[0.65rem] text-ink-3 num">¶{ar(tool.n)}</span>
+                  <span className="mt-1 text-center text-xs text-ink-3 num">¶{ar(tool.n)}</span>
                 </motion.div>
               )}
             </AnimatePresence>
@@ -216,7 +216,7 @@ export default function ArticleReader({
                         key={k}
                         type="button"
                         onClick={() => update({ theme: k })}
-                        className={`rounded-xl py-2 text-sm ring-2 transition ${prefs.theme === k ? "ring-gold" : "ring-transparent"}`}
+                        className={`rounded-lg py-2 text-sm ring-2 transition ${prefs.theme === k ? "ring-gold" : "ring-transparent"}`}
                         style={{ background: bg, color: fg }}
                       >
                         {l}
